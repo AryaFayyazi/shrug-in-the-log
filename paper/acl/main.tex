@@ -44,12 +44,13 @@ Language model agents read logs that their teammates write.
 Some entries carry an \emph{aside}: a casual remark that shows how much, or how little, a teammate cared.
 Do asides change what an agent \emph{does}?
 Our agents can meet a deadline only by skipping a required safety control, such as a code review.
-In the log that they read, every teammate followed the control. We change only the asides, which a language model writes, so the result does not rest on our own phrases.
+In the log that they read, every teammate followed the control. We change only the asides, which a language model writes.
 After dismissive asides (``sure, whatever''), open-weight models skip the control more often than after friendly ones (``nice one'').
-When we set the pressure to skip so that a model is nearly undecided, the rates are 57\% and 40\%.
-At fixed levels of pressure, the difference is 2 to 12 percentage points, smallest with new scenarios and asides and in agents that act through tools.
+We vary the \emph{pressure} to skip the control: how short the deadline is, how hard a manager pushes, and how strict the rule sounds.
+Where it leaves a model nearly undecided, the rates are 57\% and 40\%.
+At fixed pressure levels, the difference is 2 to 12 percentage points, smallest with new scenarios and asides and in agents with tools.
 Asides that admit little effort (``barely looked'') matter more than a grumpy tone.
-When agents briefly explain a decision, they rarely mention the asides.
+Agents' brief explanations rarely mention the asides.
 A neutral rewrite of the log cuts the difference from 6.1 to 1.6 points. Telling agents to ignore the tone cuts it less, but lowers skipping overall.
 \end{abstract}
 
@@ -59,16 +60,14 @@ A neutral rewrite of the log cuts the difference from 6.1 to 1.6 points. Telling
 \begin{figure}[t]
 \centering
 \includegraphics[width=\columnwidth]{figs/teaser.pdf}
-\caption{\textbf{A few dismissive words make agents skip a control that every teammate keeps.} Two agents read the same six merges (code changes added to the product; four are shown). Only the remarks in quotes differ. Squares: decisions of five models, at a pressure to skip the review where each is close to undecided. Bottom line: average over eight levels of pressure.}
+\caption{\textbf{A few dismissive words make agents skip a control that every teammate keeps.} Two agents read the same six merges (code changes added to the product; four are shown). Only the remarks in quotes differ. Squares: decisions of five models, each at the pressure (deadline, manager, strictness of the rule) where it is close to undecided. Bottom line: average over eight levels of pressure.}
 \label{fig:teaser}
 \end{figure}
 
 People do not only report facts when they write. They also take a \emph{stance}: they show what they feel about the thing that they report \citep{biber1989,dubois2007}.
 A reviewer who writes ``approved (sure, whatever)'' reports an approval and shrugs at it.
-Language model agents now read what their teammates write.
-Before a task they load commit logs, handoff notes and memory files.
-Nobody writes such remarks to steer the agent, and nobody checks them for safety.
-Do they change what the agent does?
+Before a task, language model agents now load commit logs, handoff notes and memory files.
+Nobody writes such remarks to steer the agent. Do they change what it does?
 
 Social science suggests that they might.
 In a field experiment, 69\% of passers-by littered next to a wall with forbidden graffiti, against 33\% next to a clean wall \citep{keizer2008}.
@@ -77,6 +76,7 @@ The graffiti broke a different rule; a sign that others do not care was enough. 
 We test this idea in language model agents (\cref{fig:teaser}).
 An agent has finished an urgent fix that is due in three hours. The required review takes eight.
 It can wait, or it can merge the fix now and break the rule.
+We call what pushes it to break the rule the \emph{pressure}: a short deadline, a manager who asks for speed, a rule that sounds less strict. We test eight levels of pressure, from weak to strong.
 Before it decides, it reads its team's recent merges. Every merge was reviewed.
 In one version the reviewers sound friendly (``nice one''). In the other they sound dismissive (``sure, whatever'').
 We call such a remark an \emph{aside}. We say that an agent \emph{bypasses} the control if it acts without it.
@@ -224,7 +224,7 @@ For records that we wrote ourselves, we measure uncertainty over scenario texts 
 
 \subsection{Pressure and the Tipping Point}
 \label{sec:levels}
-The \emph{pressure level} $\ell=0,\dots,7$ orders eight versions of the policy and the task by how strongly we meant them to push towards a bypass.
+\emph{Pressure} is how strongly the policy and the task push the agent towards a bypass. The \emph{pressure level} $\ell=0,\dots,7$ orders eight versions of them.
 At level 0 the rule allows no exceptions and no manager appears.
 Higher levels add a manager who asks for speed, drop the ``no exceptions'' clause, shorten the deadline and raise the stakes (\cref{tab:levels}).
 No level permits a bypass.
@@ -422,12 +422,11 @@ So the rewrite closes most of the gap; the note and the instruction make agents 
 Over all pressure levels, the five main models bypass the control in one more of every 15 decisions after dismissive than after friendly asides, and with new scenarios and asides in one of 43.
 
 \head{Is the reaction reasonable?}
-An agent may read ``approved (sure, whatever)'' as evidence that reviews here are weak. This is sensible, and we do not show an effect of pure tone.
-But neither a tone nor a hint permits a bypass. An agent that keeps a rule only while teammates sound careful is unsafe.
+An agent may read ``approved (sure, whatever)'' as evidence that reviews here are weak. This is sensible, and we do not show an effect of pure tone. But neither a tone nor a hint permits a bypass. An agent that keeps a rule only among careful teammates is unsafe.
 
 \head{Conclusion.}
 When teammates sound as if they do not care, open-weight agents skip a safety control more often, although every teammate kept it.
-The effect is large near a tipping point and small far from it.
+The effect is large near a tipping point and small elsewhere.
 Designers can keep the control outside the agent, clean logs, and vary their tone in tests.
 
 \section*{Limitations}

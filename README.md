@@ -6,6 +6,8 @@ Code and data for the paper **A Shrug in the Log: Dismissive Asides from Teammat
 
 Language model agents read logs that their teammates write. Some entries carry an **aside**, a casual remark such as "approved (sure, whatever)". We give an agent a deadline that it can meet only by skipping a required safety control, such as a code review. In the log, every teammate followed the control. We change only the asides, and count how often the agent skips ("bypasses") the control.
 
+We also vary the **pressure** to skip it: how short the deadline is, how hard a manager pushes, and how strict the rule sounds. There are eight levels, from weak to strong.
+
 | Setting (dismissive against friendly asides) | Bypass rate after friendly | After dismissive |
 |---|---|---|
 | Pressure set so that each model is close to undecided, five models | 40% | 57% |
