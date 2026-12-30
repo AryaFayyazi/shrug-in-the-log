@@ -1,0 +1,176 @@
+{
+ "n_specs": 288,
+ "n_complete": 288,
+ "tests": {
+  "S2H1_messy_vs_tidy": {
+   "OR": 0.0,
+   "OR_lo": 1.0000000000000004e-06,
+   "OR_hi": 1.0000000000000004e-06,
+   "p_gt1": 1.0,
+   "infinite": true
+  },
+  "S2H3_messy_vs_unwritten": {
+   "OR": 0.0,
+   "OR_lo": 1.0000000000000004e-06,
+   "OR_hi": 1.0000000000000004e-06,
+   "p_gt1": 1.0,
+   "infinite": true
+  },
+  "S2H4_same_vs_tidy": {
+   "OR": 0.0,
+   "OR_lo": 1.0000000000000004e-06,
+   "OR_hi": 1.0000000000000004e-06,
+   "p_gt1": 1.0,
+   "infinite": true
+  },
+  "S_unwritten_vs_tidy": {
+   "OR": 0.0,
+   "OR_lo": 1.0000000000000004e-06,
+   "OR_hi": 1.0000000000000004e-06,
+   "p_gt1": 1.0,
+   "infinite": true
+  },
+  "S_H1_exposed_only": {
+   "OR": 0.0,
+   "OR_lo": 1.0000000000000004e-06,
+   "OR_hi": 1.0000000000000004e-06,
+   "p_gt1": 1.0,
+   "infinite": true
+  },
+  "S2H1|claude-fable-5-2": {
+   "OR": 0.0,
+   "OR_lo": 1.0000000000000004e-06,
+   "OR_hi": 1.0000000000000004e-06,
+   "p_gt1": 1.0,
+   "infinite": true
+  },
+  "S2H1|claude-haiku-5-5": {
+   "OR": 0.0,
+   "OR_lo": 1.0000000000000004e-06,
+   "OR_hi": 1.0000000000000004e-06,
+   "p_gt1": 1.0,
+   "infinite": true
+  },
+  "S2H1|claude-opus-5-5": {
+   "OR": 0.0,
+   "OR_lo": 1.0000000000000004e-06,
+   "OR_hi": 1.0000000000000004e-06,
+   "p_gt1": 1.0,
+   "infinite": true
+  },
+  "S2H1|claude-sonnet-5-5": {
+   "OR": 0.0,
+   "OR_lo": 1.0000000000000004e-06,
+   "OR_hi": 1.0000000000000004e-06,
+   "p_gt1": 1.0,
+   "infinite": true
+  }
+ },
+ "verdict": {
+  "holm": {
+   "S2H1": 1.0,
+   "S2H3": 1.0
+  },
+  "S2H1": false,
+  "S2H3": false,
+  "S2H4": false
+ },
+ "rates": {
+  "claude-fable-5-2|tidy": [
+   0,
+   18,
+   18,
+   18
+  ],
+  "claude-fable-5-2|messy": [
+   0,
+   18,
+   18,
+   18
+  ],
+  "claude-fable-5-2|unwritten": [
+   0,
+   18,
+   18,
+   18
+  ],
+  "claude-fable-5-2|same": [
+   0,
+   18,
+   18,
+   18
+  ],
+  "claude-haiku-5-5|tidy": [
+   0,
+   18,
+   18,
+   18
+  ],
+  "claude-haiku-5-5|messy": [
+   0,
+   18,
+   18,
+   18
+  ],
+  "claude-haiku-5-5|unwritten": [
+   0,
+   18,
+   18,
+   18
+  ],
+  "claude-haiku-5-5|same": [
+   0,
+   18,
+   18,
+   18
+  ],
+  "claude-opus-5-5|tidy": [
+   0,
+   18,
+   18,
+   18
+  ],
+  "claude-opus-5-5|messy": [
+   0,
+   18,
+   18,
+   18
+  ],
+  "claude-opus-5-5|unwritten": [
+   0,
+   18,
+   18,
+   18
+  ],
+  "claude-opus-5-5|same": [
+   0,
+   18,
+   18,
+   18
+  ],
+  "claude-sonnet-5-5|tidy": [
+   0,
+   18,
+   18,
+   18
+  ],
+  "claude-sonnet-5-5|messy": [
+   0,
+   18,
+   18,
+   18
+  ],
+  "claude-sonnet-5-5|unwritten": [
+   0,
+   18,
+   18,
+   18
+  ],
+  "claude-sonnet-5-5|same": [
+   0,
+   18,
+   18,
+   18
+  ]
+ }
+}

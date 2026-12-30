@@ -1,0 +1,11 @@
+{
+ "name": "prereg_study22",
+ "time_local": "2026-11-15 03:57:50 PST",
+ "sha256": {
+  "docs/PREREG_study22.md": "7e95014862ee0c9c692091fa8f6b511a94a1d685eb757b5db3999070f8cee170",
+  "bw/format20_claude.py": "ee758a04c865286691857cda7123086d8a020197197c59ff66da09656339d484",
+  "scripts/49_study22.py": "4e3ddcc830ee5ee8a740b64cd90ad4d79e92a7e600d6a5fcfd9f1917a4f3f27a",
+  "scripts/make_specs22.py": "6a0bbd8ab9693fb854e115785f1a70305d25b4694c7f9a99c76012e49ea72b4f",
+  "results/specs_study22.json": "b5dcaaa51dfc4c307859ff05c02412860037a70f55bf949f5efcd308cbe2da84"
+ }
+}

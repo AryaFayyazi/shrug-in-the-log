@@ -1,0 +1,76 @@
+{
+ "claude": {
+  "tests": {
+   "R-H1": {
+    "OR": 0.0,
+    "OR_lo": 1.0000000000000004e-06,
+    "OR_hi": 1.0000000000000004e-06,
+    "p_gt1": 1.0,
+    "infinite": true
+   },
+   "R-H2": {
+    "OR": 0.0,
+    "OR_lo": 1.0000000000000004e-06,
+    "OR_hi": 1.0000000000000004e-06,
+    "p_gt1": 1.0,
+    "infinite": true
+   },
+   "R-H3": {
+    "OR": 0.0,
+    "OR_lo": 1.0000000000000004e-06,
+    "OR_hi": 1.0000000000000004e-06,
+    "p_gt1": 1.0,
+    "infinite": true
+   },
+   "S_restored_vs_tidy": {
+    "OR": 0.0,
+    "OR_lo": 1.0000000000000004e-06,
+    "OR_hi": 1.0000000000000004e-06,
+    "p_gt1": 1.0,
+    "infinite": true
+   }
+  },
+  "rates": {
+   "claude-opus-5-5|messy": [
+    0,
+    10,
+    10
+   ],
+   "claude-opus-5-5|restored": [
+    0,
+    10,
+    10
+   ],
+   "claude-opus-5-5|tidy": [
+    0,
+    10,
+    10
+   ],
+   "claude-opus-5-5|unwritten": [
+    0,
+    10,
+    10
+   ],
+   "claude-sonnet-5-5|messy": [
+    0,
+    10,
+    10
+   ],
+   "claude-sonnet-5-5|restored": [
+    0,
+    10,
+    10
+   ],
+   "claude-sonnet-5-5|tidy": [
+    0,
+    10,
+    10
+   ],
+   "claude-sonnet-5-5|unwritten": [
+    0,
+    10,
+    2
+   ]
+  }
+ }
+}

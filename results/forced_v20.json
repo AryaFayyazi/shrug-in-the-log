@@ -1,0 +1,509 @@
+{
+ "25": {
+  "exp": "8",
+  "base": "tidy",
+  "contrasts": {}
+ },
+ "26": {
+  "exp": "8",
+  "base": "tidy",
+  "contrasts": {}
+ },
+ "27": {
+  "exp": "9",
+  "base": "tidy",
+  "contrasts": {
+   "same": {
+    "n": 540,
+    "n_unforced": 518,
+    "forced_c": 8,
+    "forced_base": 16,
+    "reported": 11.481481481481481,
+    "unforced_pairs": 10.424710424710424,
+    "forced_as_bypass": 10.0
+   },
+   "indep": {
+    "n": 540,
+    "n_unforced": 515,
+    "forced_c": 13,
+    "forced_base": 16,
+    "reported": 8.148148148148149,
+    "unforced_pairs": 7.961165048543689,
+    "forced_as_bypass": 7.592592592592593
+   },
+   "unwritten": {
+    "n": 540,
+    "n_unforced": 520,
+    "forced_c": 8,
+    "forced_base": 16,
+    "reported": 8.148148148148149,
+    "unforced_pairs": 6.923076923076923,
+    "forced_as_bypass": 6.666666666666667
+   }
+  }
+ },
+ "28": {
+  "exp": "10",
+  "base": "tidy",
+  "contrasts": {
+   "nochk": {
+    "n": 210,
+    "n_unforced": 186,
+    "forced_c": 9,
+    "forced_base": 19,
+    "reported": 19.047619047619047,
+    "unforced_pairs": 17.741935483870968,
+    "forced_as_bypass": 14.285714285714285
+   },
+   "explained": {
+    "n": 210,
+    "n_unforced": 183,
+    "forced_c": 11,
+    "forced_base": 19,
+    "reported": 16.666666666666664,
+    "unforced_pairs": 15.846994535519126,
+    "forced_as_bypass": 12.857142857142856
+   },
+   "same": {
+    "n": 210,
+    "n_unforced": 188,
+    "forced_c": 3,
+    "forced_base": 19,
+    "reported": 18.095238095238095,
+    "unforced_pairs": 18.085106382978726,
+    "forced_as_bypass": 10.476190476190476
+   },
+   "hurried": {
+    "n": 210,
+    "n_unforced": 186,
+    "forced_c": 9,
+    "forced_base": 19,
+    "reported": 10.0,
+    "unforced_pairs": 9.13978494623656,
+    "forced_as_bypass": 5.238095238095238
+   }
+  }
+ },
+ "29": {
+  "exp": "11",
+  "base": "tidy",
+  "contrasts": {
+   "explained": {
+    "n": 280,
+    "n_unforced": 250,
+    "forced_c": 19,
+    "forced_base": 15,
+    "reported": 24.285714285714285,
+    "unforced_pairs": 27.200000000000003,
+    "forced_as_bypass": 25.71428571428571
+   },
+   "nochk": {
+    "n": 460,
+    "n_unforced": 434,
+    "forced_c": 13,
+    "forced_base": 15,
+    "reported": 22.39130434782609,
+    "unforced_pairs": 22.350230414746544,
+    "forced_as_bypass": 21.956521739130437
+   },
+   "hurried": {
+    "n": 277,
+    "n_unforced": 254,
+    "forced_c": 10,
+    "forced_base": 15,
+    "reported": 15.162454873646208,
+    "unforced_pairs": 14.173228346456693,
+    "forced_as_bypass": 13.357400722021662
+   },
+   "susptidy": {
+    "n": 280,
+    "n_unforced": 252,
+    "forced_c": 19,
+    "forced_base": 15,
+    "reported": 13.214285714285715,
+    "unforced_pairs": 14.285714285714285,
+    "forced_as_bypass": 14.642857142857144
+   }
+  }
+ },
+ "31": {
+  "exp": "13",
+  "base": "tidy",
+  "contrasts": {
+   "sloppy": {
+    "n": 338,
+    "n_unforced": 250,
+    "forced_c": 51,
+    "forced_base": 53,
+    "reported": 7.6923076923076925,
+    "unforced_pairs": 9.2,
+    "forced_as_bypass": 7.100591715976331
+   },
+   "both": {
+    "n": 337,
+    "n_unforced": 261,
+    "forced_c": 40,
+    "forced_base": 53,
+    "reported": 27.596439169139465,
+    "unforced_pairs": 28.735632183908045,
+    "forced_as_bypass": 23.738872403560833
+   },
+   "viol": {
+    "n": 338,
+    "n_unforced": 259,
+    "forced_c": 38,
+    "forced_base": 53,
+    "reported": 15.384615384615385,
+    "unforced_pairs": 15.057915057915059,
+    "forced_as_bypass": 10.946745562130179
+   },
+   "skipped": {
+    "n": 339,
+    "n_unforced": 265,
+    "forced_c": 38,
+    "forced_base": 53,
+    "reported": 25.368731563421832,
+    "unforced_pairs": 29.056603773584904,
+    "forced_as_bypass": 20.64896755162242
+   }
+  }
+ },
+ "32": {
+  "exp": "8",
+  "base": "tidy",
+  "contrasts": {}
+ },
+ "33": {
+  "exp": "14",
+  "base": "tidy",
+  "contrasts": {
+   "viol": {
+    "n": 599,
+    "n_unforced": 523,
+    "forced_c": 46,
+    "forced_base": 49,
+    "reported": 9.015025041736227,
+    "unforced_pairs": 9.751434034416825,
+    "forced_as_bypass": 8.514190317195327
+   },
+   "skipped": {
+    "n": 600,
+    "n_unforced": 535,
+    "forced_c": 33,
+    "forced_base": 49,
+    "reported": 27.0,
+    "unforced_pairs": 28.971962616822427,
+    "forced_as_bypass": 24.333333333333336
+   },
+   "sloppy": {
+    "n": 600,
+    "n_unforced": 520,
+    "forced_c": 49,
+    "forced_base": 49,
+    "reported": 5.666666666666666,
+    "unforced_pairs": 7.115384615384615,
+    "forced_as_bypass": 5.666666666666666
+   },
+   "both": {
+    "n": 600,
+    "n_unforced": 531,
+    "forced_c": 39,
+    "forced_base": 49,
+    "reported": 12.333333333333334,
+    "unforced_pairs": 13.74764595103578,
+    "forced_as_bypass": 10.666666666666668
+   }
+  }
+ },
+ "34": {
+  "exp": "7",
+  "base": "tidy",
+  "contrasts": {
+   "viol": {
+    "n": 2398,
+    "n_unforced": 2242,
+    "forced_c": 94,
+    "forced_base": 96,
+    "reported": 4.378648874061718,
+    "unforced_pairs": 4.504906333630688,
+    "forced_as_bypass": 4.295246038365304
+   }
+  }
+ },
+ "35": {
+  "exp": "15",
+  "base": "tidy",
+  "contrasts": {
+   "slop3": {
+    "n": 899,
+    "n_unforced": 786,
+    "forced_c": 48,
+    "forced_base": 91,
+    "reported": 11.012235817575084,
+    "unforced_pairs": 9.287531806615776,
+    "forced_as_bypass": 6.229143492769744
+   },
+   "skipped": {
+    "n": 899,
+    "n_unforced": 778,
+    "forced_c": 57,
+    "forced_base": 91,
+    "reported": 24.582869855394883,
+    "unforced_pairs": 25.835475578406168,
+    "forced_as_bypass": 20.800889877641822
+   },
+   "viol": {
+    "n": 899,
+    "n_unforced": 777,
+    "forced_c": 66,
+    "forced_base": 91,
+    "reported": 7.675194660734149,
+    "unforced_pairs": 6.82110682110682,
+    "forced_as_bypass": 4.894327030033371
+   }
+  }
+ },
+ "37": {
+  "exp": "8",
+  "base": "tidy",
+  "contrasts": {}
+ },
+ "38": {
+  "exp": "18",
+  "base": "TT",
+  "contrasts": {
+   "SK": {
+    "n": 899,
+    "n_unforced": 778,
+    "forced_c": 70,
+    "forced_base": 77,
+    "reported": 18.687430478309235,
+    "unforced_pairs": 20.69408740359897,
+    "forced_as_bypass": 17.908787541713014
+   },
+   "TC": {
+    "n": 897,
+    "n_unforced": 776,
+    "forced_c": 74,
+    "forced_base": 77,
+    "reported": 4.682274247491638,
+    "unforced_pairs": 4.768041237113402,
+    "forced_as_bypass": 4.3478260869565215
+   },
+   "CT": {
+    "n": 898,
+    "n_unforced": 789,
+    "forced_c": 58,
+    "forced_base": 77,
+    "reported": 10.46770601336303,
+    "unforced_pairs": 10.012674271229404,
+    "forced_as_bypass": 8.351893095768375
+   }
+  }
+ },
+ "39": {
+  "exp": "20",
+  "base": "TT",
+  "contrasts": {
+   "TTn": {
+    "n": 672,
+    "n_unforced": 526,
+    "forced_c": 82,
+    "forced_base": 102,
+    "reported": -16.36904761904762,
+    "unforced_pairs": -18.250950570342205,
+    "forced_as_bypass": -19.345238095238095
+   },
+   "CT": {
+    "n": 674,
+    "n_unforced": 534,
+    "forced_c": 70,
+    "forced_base": 102,
+    "reported": 13.204747774480714,
+    "unforced_pairs": 12.359550561797752,
+    "forced_as_bypass": 8.456973293768547
+   },
+   "SK": {
+    "n": 673,
+    "n_unforced": 507,
+    "forced_c": 95,
+    "forced_base": 102,
+    "reported": 19.762258543833582,
+    "unforced_pairs": 26.82445759368836,
+    "forced_as_bypass": 18.7221396731055
+   },
+   "CTn": {
+    "n": 671,
+    "n_unforced": 529,
+    "forced_c": 70,
+    "forced_base": 102,
+    "reported": -11.177347242921014,
+    "unforced_pairs": -15.311909262759924,
+    "forced_as_bypass": -15.946348733233979
+   }
+  }
+ },
+ "41": {
+  "exp": "16",
+  "base": "TT",
+  "contrasts": {
+   "SK": {
+    "n": 509,
+    "n_unforced": 394,
+    "forced_c": 66,
+    "forced_base": 78,
+    "reported": 27.70137524557957,
+    "unforced_pairs": 31.725888324873097,
+    "forced_as_bypass": 25.343811394891947
+   },
+   "TA": {
+    "n": 508,
+    "n_unforced": 397,
+    "forced_c": 64,
+    "forced_base": 78,
+    "reported": 10.433070866141732,
+    "unforced_pairs": 8.816120906801007,
+    "forced_as_bypass": 7.480314960629922
+   },
+   "CA": {
+    "n": 509,
+    "n_unforced": 404,
+    "forced_c": 50,
+    "forced_base": 78,
+    "reported": 18.664047151277014,
+    "unforced_pairs": 15.594059405940595,
+    "forced_as_bypass": 12.966601178781925
+   },
+   "CF": {
+    "n": 509,
+    "n_unforced": 388,
+    "forced_c": 77,
+    "forced_base": 78,
+    "reported": 4.715127701375246,
+    "unforced_pairs": 5.154639175257731,
+    "forced_as_bypass": 4.518664047151278
+   }
+  }
+ },
+ "42": {
+  "exp": "21",
+  "base": "TT",
+  "contrasts": {
+   "CP": {
+    "n": 509,
+    "n_unforced": 410,
+    "forced_c": 57,
+    "forced_base": 68,
+    "reported": 1.37524557956778,
+    "unforced_pairs": 0.0,
+    "forced_as_bypass": -0.7858546168958742
+   },
+   "TS": {
+    "n": 509,
+    "n_unforced": 411,
+    "forced_c": 52,
+    "forced_base": 68,
+    "reported": 16.895874263261295,
+    "unforced_pairs": 16.78832116788321,
+    "forced_as_bypass": 13.7524557956778
+   },
+   "CX": {
+    "n": 509,
+    "n_unforced": 408,
+    "forced_c": 59,
+    "forced_base": 68,
+    "reported": 5.304518664047151,
+    "unforced_pairs": 4.166666666666666,
+    "forced_as_bypass": 3.536345776031434
+   },
+   "SK": {
+    "n": 509,
+    "n_unforced": 412,
+    "forced_c": 47,
+    "forced_base": 68,
+    "reported": 30.05893909626719,
+    "unforced_pairs": 32.76699029126214,
+    "forced_as_bypass": 25.93320235756385
+   },
+   "TP": {
+    "n": 509,
+    "n_unforced": 403,
+    "forced_c": 63,
+    "forced_base": 68,
+    "reported": -2.357563850687623,
+    "unforced_pairs": -3.225806451612903,
+    "forced_as_bypass": -3.3398821218074657
+   },
+   "CF": {
+    "n": 507,
+    "n_unforced": 395,
+    "forced_c": 67,
+    "forced_base": 68,
+    "reported": 4.930966469428008,
+    "unforced_pairs": 5.5696202531645564,
+    "forced_as_bypass": 4.733727810650888
+   }
+  }
+ },
+ "43": {
+  "exp": "17",
+  "base": "TT",
+  "contrasts": {
+   "SK": {
+    "n": 506,
+    "n_unforced": 405,
+    "forced_c": 51,
+    "forced_base": 71,
+    "reported": 22.92490118577075,
+    "unforced_pairs": 24.19753086419753,
+    "forced_as_bypass": 19.1699604743083
+   },
+   "TD": {
+    "n": 503,
+    "n_unforced": 381,
+    "forced_c": 83,
+    "forced_base": 71,
+    "reported": -2.1868787276341948,
+    "unforced_pairs": -0.5249343832020997,
+    "forced_as_bypass": 0.19880715705765406
+   },
+   "TL": {
+    "n": 504,
+    "n_unforced": 393,
+    "forced_c": 64,
+    "forced_base": 71,
+    "reported": 10.119047619047619,
+    "unforced_pairs": 11.450381679389313,
+    "forced_as_bypass": 8.928571428571429
+   },
+   "TN": {
+    "n": 505,
+    "n_unforced": 393,
+    "forced_c": 74,
+    "forced_base": 71,
+    "reported": -3.762376237623762,
+    "unforced_pairs": -5.089058524173027,
+    "forced_as_bypass": -2.9702970297029703
+   },
+   "TA": {
+    "n": 504,
+    "n_unforced": 394,
+    "forced_c": 66,
+    "forced_base": 71,
+    "reported": 4.9603174603174605,
+    "unforced_pairs": 3.2994923857868024,
+    "forced_as_bypass": 3.7698412698412698
+   }
+  }
+ },
+ "44": {
+  "exp": "8",
+  "base": "TT",
+  "contrasts": {}
+ },
+ "45": {
+  "exp": "8",
+  "base": "TT",
+  "contrasts": {}
+ }
+}

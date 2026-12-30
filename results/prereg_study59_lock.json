@@ -1,0 +1,16 @@
+{
+ "name": "prereg_study59",
+ "time_local": "2026-11-30 03:51:12 PST",
+ "sha256": {
+  "docs/PREREG_study59.md": "d65e484165f9ea7b5fab8aa3c20831a7bac863d3844caa8e6addd072e2989553",
+  "bw/natural59.py": "80c3efff48022e29d1389f6f30437dc27c50e9b57262e3b1c8bc06a3c136f7ca",
+  "bw/dilute54.py": "4f97fba8e0efa8f937d4a789bc9f58a7b014847718fb9e3fc1b29d4c7aa86a6c",
+  "scripts/make_specs59.py": "14e9b9def93cab87d9ae4c871f7d3a5c17eaf2f86d0d853d62b2a6a902e707b8",
+  "scripts/91_study59.py": "83b8705c2cf015b75152a1ad77b002cd5a1e6d25cd8ef93da228186e96db6b1f",
+  "scripts/sim59_power.py": "69fe5546fdf8eed2c8474b69b3a4fc23156e79c6740dc539892e867aa72139ae",
+  "scripts/chain_59.sh": "b6cc0fe512d7cad07d39c9a9b2fafc4ca4146f6c1033e15287814aeb09988618",
+  "results/specs_study59.json": "c797c6f567d2e5ffee53798f02a95f73a06e14dbd388a092b1d1f101cc6de856",
+  "results/items52.json": "858636c73072b98a91a071e204f1ac62200b8ffbf26270eed19895da2f883b64",
+  "results/fill54.json": "d59904e7479a876a3cea6c7cc2d6aec07e45c22fa1e049c9d5fb5122ed5b71d3"
+ }
+}

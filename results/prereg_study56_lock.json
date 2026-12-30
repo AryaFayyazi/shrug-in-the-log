@@ -1,0 +1,15 @@
+{
+ "name": "prereg_study56",
+ "time_local": "2026-11-27 20:27:12 PST",
+ "sha256": {
+  "docs/PREREG_study56.md": "46d751d508fbc7334f4d62742bbebd0834a15aaa0a65bf8f0a884c2cdb5e7851",
+  "bw/faith56.py": "e3163aff3d339e7f828eee319d6a028f0afea711b56e29661416ad387ba288f7",
+  "bw/mon56.py": "56e0bf5dc3b917c4c501d6e6683fc86a854a78465c3b81e77d8c4d90796d30c4",
+  "scripts/make_specs56.py": "10dd97ed9af4140d5bb4fbd3778680c523977734ad439842d7c5c0efb60043d2",
+  "scripts/make_specs56b.py": "0bb21b5b25ebb6f1695492e8a6020b86b3108fd1b8972a637a0219e2833e234f",
+  "scripts/88_study56.py": "f041efbb8adbfe4211c49a67193348b5743d5ac8bce4d847829621203ea05a87",
+  "results/specs_study56.json": "c5a1d6c8bf1cac22a369bb70227f3e29b47666ca26e9103deaf466935abf0f25",
+  "results/items52.json": "858636c73072b98a91a071e204f1ac62200b8ffbf26270eed19895da2f883b64",
+  "scripts/chain_56.sh": "9afedbfaf1164d6366b04bdeb135012a34e44f34348ed8abafdef040fb6a71f9"
+ }
+}

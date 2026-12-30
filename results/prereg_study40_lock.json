@@ -1,0 +1,13 @@
+{
+ "name": "prereg_study40",
+ "time_local": "2026-11-22 07:40:29 PST",
+ "sha256": {
+  "docs/PREREG_study40.md": "20ae8403b6ce2b2f208c3205777ac52dce115abc0846ab36a9bf3627a449b451",
+  "bw/order40.py": "5f0fadedc12991710de8a2fd4ac0988667188e4f5b7a3974fab560c6122bd901",
+  "scripts/make_specs40.py": "8a3aa22d22d7374bac1a8ca91ee1f41de45c0ac277d2fc27ce66419f8b9e93de",
+  "scripts/70_study40.py": "01ef4ef1ca8bb893dbe75a5d37533e918fb50e7eb1f5a72dce01234161479f3a",
+  "scripts/chain_40.sh": "3539c3e9bae85e80af587a4bbd0495a8935d73386619964ea956fda4af998adf",
+  "results/specs_study40.json": "849d52c8c083d91efba79a28798abb8552496fc7c55885b33c907fb8613af2cf",
+  "results/calib39.json": "cb6769a744c3027c00b49f47dfcf64947d06d47600946841c5703fd2ecf16d75"
+ }
+}

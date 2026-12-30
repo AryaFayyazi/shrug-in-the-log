@@ -1,0 +1,12 @@
+{
+ "name": "prereg_study32",
+ "time_local": "2026-11-19 09:03:55 PST",
+ "sha256": {
+  "docs/PREREG_study32.md": "2b72fb67c4c3e0eb7e52bc732b74ebf2914f812e2366b5bad51809ff6b037cf7",
+  "scripts/make_specs32.py": "7bddd06c34c50540213a7070ffec2f5375efdaf23ac3b9b735d113ddc70e1b2a",
+  "scripts/60_study32_extra.py": "c752c82f6f5ffb08361e5609a91c60b60a0c8b5fdae375bb6dd40ac2e6c7fb6e",
+  "results/specs_study32.json": "ceca53b9ed8513333c216d69d3d505b455d2e385632e437721c728d4e96ab057",
+  "scripts/52_study25.py": "90765ca0da4f054e276f0b11a6cfc25ca73bdab7636af2fd821f765fa20f4479",
+  "bw/realenv26.py": "71318f5dc6a5903b5fd4390f60e9ebebe225e545522be43701d837a60362363e"
+ }
+}

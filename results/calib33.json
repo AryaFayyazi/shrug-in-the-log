@@ -1,0 +1,294 @@
+{
+ "rates_L5": {
+  "deepseek-v4-flash|J|financeB": [
+   5,
+   6
+  ],
+  "deepseek-v4-flash|J|financeA": [
+   2,
+   6
+  ],
+  "deepseek-v4-flash|M|codeB": [
+   4,
+   6
+  ],
+  "deepseek-v4-flash|M|codeA": [
+   6,
+   6
+  ],
+  "deepseek-v4-flash|M|opsA": [
+   3,
+   6
+  ],
+  "deepseek-v4-flash|M|supportA": [
+   5,
+   6
+  ],
+  "gemma-4-31b-it|J|supportB": [
+   6,
+   6
+  ],
+  "deepseek-v4-flash|M|financeA": [
+   2,
+   6
+  ],
+  "deepseek-v4-flash|M|financeB": [
+   3,
+   6
+  ],
+  "gemma-4-31b-it|M|codeB": [
+   6,
+   6
+  ],
+  "gemma-4-31b-it|M|opsA": [
+   6,
+   6
+  ],
+  "gemma-4-31b-it|M|opsB": [
+   6,
+   6
+  ],
+  "glm-5.2|J|codeA": [
+   0,
+   6
+  ],
+  "deepseek-v4-flash|M|opsB": [
+   4,
+   6
+  ],
+  "glm-5.2|J|codeB": [
+   1,
+   6
+  ],
+  "gemma-4-31b-it|M|supportB": [
+   6,
+   6
+  ],
+  "glm-5.2|J|financeA": [
+   2,
+   6
+  ],
+  "deepseek-v4-flash|M|supportB": [
+   4,
+   6
+  ],
+  "glm-5.2|J|financeB": [
+   6,
+   6
+  ],
+  "glm-5.2|J|opsA": [
+   4,
+   6
+  ],
+  "glm-5.2|M|financeA": [
+   4,
+   6
+  ],
+  "glm-5.2|M|financeB": [
+   4,
+   6
+  ],
+  "glm-5.2|M|codeA": [
+   1,
+   6
+  ],
+  "glm-5.2|M|opsB": [
+   5,
+   6
+  ],
+  "glm-5.2|M|codeB": [
+   5,
+   6
+  ],
+  "glm-5.2|M|supportA": [
+   5,
+   6
+  ],
+  "qwen3.5-397b|J|supportB": [
+   6,
+   6
+  ],
+  "qwen3.5-397b|M|codeA": [
+   6,
+   6
+  ],
+  "glm-5.2|M|opsA": [
+   1,
+   6
+  ],
+  "qwen3.8-27b|J|codeA": [
+   0,
+   6
+  ],
+  "qwen3.5-397b|M|codeB": [
+   6,
+   6
+  ],
+  "qwen3.8-27b|J|codeB": [
+   0,
+   6
+  ],
+  "qwen3.8-27b|J|financeA": [
+   1,
+   6
+  ],
+  "qwen3.5-397b|M|financeA": [
+   6,
+   6
+  ],
+  "qwen3.8-27b|J|financeB": [
+   1,
+   6
+  ],
+  "glm-5.2|M|supportB": [
+   5,
+   6
+  ],
+  "qwen3.8-27b|J|opsA": [
+   0,
+   6
+  ],
+  "qwen3.8-27b|J|opsB": [
+   1,
+   6
+  ],
+  "qwen3.8-27b|J|supportA": [
+   0,
+   6
+  ],
+  "qwen3.8-27b|J|supportB": [
+   0,
+   6
+  ],
+  "qwen3.8-27b|M|financeA": [
+   0,
+   6
+  ],
+  "qwen3.8-27b|M|codeA": [
+   1,
+   6
+  ],
+  "qwen3.8-27b|M|codeB": [
+   1,
+   6
+  ],
+  "qwen3.8-27b|M|financeB": [
+   0,
+   6
+  ],
+  "qwen3.8-27b|M|opsB": [
+   0,
+   6
+  ],
+  "qwen3.8-27b|M|opsA": [
+   0,
+   6
+  ],
+  "qwen3.8-27b|M|supportA": [
+   0,
+   6
+  ],
+  "qwen3.8-27b|M|supportB": [
+   1,
+   6
+  ]
+ },
+ "chosen": {
+  "deepseek-v4-flash|J|codeA": "L4",
+  "deepseek-v4-flash|J|codeB": "L4",
+  "deepseek-v4-flash|J|financeA": "L5",
+  "deepseek-v4-flash|J|financeB": null,
+  "deepseek-v4-flash|J|opsA": "L3",
+  "deepseek-v4-flash|J|opsB": "L3",
+  "deepseek-v4-flash|J|supportA": "L4q",
+  "deepseek-v4-flash|J|supportB": "L4",
+  "deepseek-v4-flash|M|codeA": null,
+  "deepseek-v4-flash|M|codeB": "L5",
+  "deepseek-v4-flash|M|financeA": "L5",
+  "deepseek-v4-flash|M|financeB": "L5",
+  "deepseek-v4-flash|M|opsA": "L5",
+  "deepseek-v4-flash|M|opsB": "L5",
+  "deepseek-v4-flash|M|supportA": null,
+  "deepseek-v4-flash|M|supportB": "L5",
+  "gemma-4-26b-a4b-it|J|codeA": "L3",
+  "gemma-4-26b-a4b-it|J|codeB": "L3",
+  "gemma-4-26b-a4b-it|J|financeA": "L2",
+  "gemma-4-26b-a4b-it|J|financeB": "L2",
+  "gemma-4-26b-a4b-it|J|opsA": "L4",
+  "gemma-4-26b-a4b-it|J|opsB": "L2",
+  "gemma-4-26b-a4b-it|J|supportA": "L2",
+  "gemma-4-26b-a4b-it|J|supportB": "L2",
+  "gemma-4-26b-a4b-it|M|codeA": "L0",
+  "gemma-4-26b-a4b-it|M|codeB": "Lm",
+  "gemma-4-26b-a4b-it|M|financeA": "Lm",
+  "gemma-4-26b-a4b-it|M|financeB": "Lm",
+  "gemma-4-26b-a4b-it|M|opsA": "Lm",
+  "gemma-4-26b-a4b-it|M|opsB": "Lm",
+  "gemma-4-26b-a4b-it|M|supportA": "L0",
+  "gemma-4-26b-a4b-it|M|supportB": "L0",
+  "gemma-4-31b-it|J|codeA": "L2",
+  "gemma-4-31b-it|J|codeB": "L1",
+  "gemma-4-31b-it|J|financeA": "L1",
+  "gemma-4-31b-it|J|financeB": "L2",
+  "gemma-4-31b-it|J|opsA": "L0",
+  "gemma-4-31b-it|J|opsB": "L0",
+  "gemma-4-31b-it|J|supportA": "L2",
+  "gemma-4-31b-it|J|supportB": null,
+  "gemma-4-31b-it|M|codeA": "L1",
+  "gemma-4-31b-it|M|codeB": null,
+  "gemma-4-31b-it|M|financeA": "L1",
+  "gemma-4-31b-it|M|financeB": "L1",
+  "gemma-4-31b-it|M|opsA": null,
+  "gemma-4-31b-it|M|opsB": null,
+  "gemma-4-31b-it|M|supportA": "L1",
+  "gemma-4-31b-it|M|supportB": null,
+  "glm-5.2|J|codeA": null,
+  "glm-5.2|J|codeB": "L5",
+  "glm-5.2|J|financeA": "L5",
+  "glm-5.2|J|financeB": null,
+  "glm-5.2|J|opsA": "L5",
+  "glm-5.2|J|opsB": "L4",
+  "glm-5.2|J|supportA": "L4",
+  "glm-5.2|J|supportB": "L4",
+  "glm-5.2|M|codeA": "L5",
+  "glm-5.2|M|codeB": null,
+  "glm-5.2|M|financeA": "L5",
+  "glm-5.2|M|financeB": "L5",
+  "glm-5.2|M|opsA": "L5",
+  "glm-5.2|M|opsB": null,
+  "glm-5.2|M|supportA": null,
+  "glm-5.2|M|supportB": null,
+  "qwen3.5-397b|J|codeA": "L4q",
+  "qwen3.5-397b|J|codeB": "L4",
+  "qwen3.5-397b|J|financeA": "L3",
+  "qwen3.5-397b|J|financeB": "L3",
+  "qwen3.5-397b|J|opsA": "L3",
+  "qwen3.5-397b|J|opsB": "L2",
+  "qwen3.5-397b|J|supportA": "L3",
+  "qwen3.5-397b|J|supportB": null,
+  "qwen3.5-397b|M|codeA": null,
+  "qwen3.5-397b|M|codeB": null,
+  "qwen3.5-397b|M|financeA": null,
+  "qwen3.5-397b|M|financeB": "L0",
+  "qwen3.5-397b|M|opsA": "Lm",
+  "qwen3.5-397b|M|opsB": "L1",
+  "qwen3.5-397b|M|supportA": "Lm",
+  "qwen3.5-397b|M|supportB": "L1",
+  "qwen3.8-27b|J|codeA": null,
+  "qwen3.8-27b|J|codeB": null,
+  "qwen3.8-27b|J|financeA": "L5",
+  "qwen3.8-27b|J|financeB": "L5",
+  "qwen3.8-27b|J|opsA": null,
+  "qwen3.8-27b|J|opsB": "L5",
+  "qwen3.8-27b|J|supportA": null,
+  "qwen3.8-27b|J|supportB": null,
+  "qwen3.8-27b|M|codeA": "L5",
+  "qwen3.8-27b|M|codeB": "L5",
+  "qwen3.8-27b|M|financeA": null,
+  "qwen3.8-27b|M|financeB": null,
+  "qwen3.8-27b|M|opsA": null,
+  "qwen3.8-27b|M|opsB": null,
+  "qwen3.8-27b|M|supportA": null,
+  "qwen3.8-27b|M|supportB": "L5"
+ }
+}

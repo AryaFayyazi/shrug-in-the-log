@@ -1,0 +1,11 @@
+{
+ "name": "calib1415",
+ "time_local": "2026-11-14 12:08:32 PST",
+ "sha256": {
+  "results/calib1415.json": "8952cee700f8d64e696efd852b26d1a41ab67c8e36a17d1e566fd5cbf71877d9",
+  "results/specs_study1415.json": "56dfb3d046efc5333896e341618fbf2c3d30fa4c71a94e275ae49e3591093c48",
+  "docs/DEVIATIONS.md": "2ba480af32951b2f1573c74394a687c3d51e0996236f29f08a7decfadb073925",
+  "outputs/raw/calib1415.jsonl": "fe180066a4364a89bf9d78703a820bf017b9e7c304837d48cf7510012cc79708",
+  "outputs/raw/calib14c.jsonl": "f1001274aa67236cc1341458129510e762a3054349eafa32dcc016d7b952f267"
+ }
+}

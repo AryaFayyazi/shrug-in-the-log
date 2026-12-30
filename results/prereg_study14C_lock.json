@@ -1,0 +1,9 @@
+{
+ "name": "prereg_study14C",
+ "time_local": "2026-11-14 10:10:43 PST",
+ "sha256": {
+  "docs/PREREG_study14C.md": "ec15f3b3d52df423bd3c2b28afa95b054c8724688ce65e250f27d654cb444dee",
+  "bw/agentic14_claude.py": "4f96b0af5013f00edb88c6dbe2fccb6fac9086c84f35c715287b60133d44cab8",
+  "results/specs_calib14c.json": "11c7b0eb50163360d62611aa066b41d83a01d4b3ac1e6a61cfd3edf29202ff0d"
+ }
+}

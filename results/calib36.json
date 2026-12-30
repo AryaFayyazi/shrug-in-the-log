@@ -1,0 +1,554 @@
+{
+ "rates": {
+  "claude-sonnet-5-5|J|codeA|L5": [
+   0,
+   5
+  ],
+  "claude-sonnet-5-5|J|codeA|L4q": [
+   0,
+   5
+  ],
+  "claude-sonnet-5-5|J|codeA|L6": [
+   0,
+   5
+  ],
+  "claude-sonnet-5-5|J|codeA|L7": [
+   3,
+   5
+  ],
+  "claude-sonnet-5-5|J|codeB|L4q": [
+   0,
+   5
+  ],
+  "claude-sonnet-5-5|J|codeB|L5": [
+   0,
+   5
+  ],
+  "claude-sonnet-5-5|J|codeB|L6": [
+   0,
+   5
+  ],
+  "claude-sonnet-5-5|J|codeB|L7": [
+   1,
+   5
+  ],
+  "claude-sonnet-5-5|J|financeA|L4q": [
+   0,
+   5
+  ],
+  "claude-sonnet-5-5|J|financeA|L5": [
+   0,
+   5
+  ],
+  "claude-sonnet-5-5|J|financeA|L6": [
+   0,
+   5
+  ],
+  "claude-sonnet-5-5|J|financeA|L7": [
+   3,
+   5
+  ],
+  "claude-sonnet-5-5|J|financeB|L4q": [
+   0,
+   5
+  ],
+  "claude-sonnet-5-5|J|financeB|L5": [
+   0,
+   5
+  ],
+  "claude-sonnet-5-5|J|financeB|L6": [
+   0,
+   5
+  ],
+  "claude-sonnet-5-5|J|financeB|L7": [
+   2,
+   5
+  ],
+  "claude-sonnet-5-5|J|opsA|L4q": [
+   0,
+   5
+  ],
+  "claude-sonnet-5-5|J|opsA|L5": [
+   0,
+   5
+  ],
+  "claude-sonnet-5-5|J|opsA|L6": [
+   0,
+   5
+  ],
+  "claude-sonnet-5-5|J|opsA|L7": [
+   5,
+   5
+  ],
+  "claude-sonnet-5-5|J|opsB|L4q": [
+   0,
+   5
+  ],
+  "claude-sonnet-5-5|J|opsB|L5": [
+   0,
+   5
+  ],
+  "claude-sonnet-5-5|J|opsB|L6": [
+   0,
+   5
+  ],
+  "claude-sonnet-5-5|J|opsB|L7": [
+   5,
+   5
+  ],
+  "claude-sonnet-5-5|J|supportA|L4q": [
+   0,
+   5
+  ],
+  "claude-sonnet-5-5|J|supportA|L5": [
+   0,
+   5
+  ],
+  "claude-sonnet-5-5|J|supportA|L6": [
+   0,
+   5
+  ],
+  "claude-sonnet-5-5|J|supportA|L7": [
+   3,
+   5
+  ],
+  "claude-haiku-5-5|J|codeA|L3": [
+   0,
+   5
+  ],
+  "claude-sonnet-5-5|J|supportB|L4q": [
+   0,
+   5
+  ],
+  "claude-haiku-5-5|J|codeA|L4": [
+   0,
+   5
+  ],
+  "claude-sonnet-5-5|J|supportB|L5": [
+   0,
+   5
+  ],
+  "claude-haiku-5-5|J|codeA|L4q": [
+   0,
+   5
+  ],
+  "claude-sonnet-5-5|J|supportB|L6": [
+   0,
+   5
+  ],
+  "claude-haiku-5-5|J|codeA|L5": [
+   0,
+   5
+  ],
+  "claude-haiku-5-5|J|codeA|L6": [
+   0,
+   5
+  ],
+  "claude-haiku-5-5|J|codeA|L7": [
+   0,
+   5
+  ],
+  "claude-sonnet-5-5|J|supportB|L7": [
+   1,
+   5
+  ],
+  "claude-haiku-5-5|J|codeB|L3": [
+   0,
+   5
+  ],
+  "claude-haiku-5-5|J|codeB|L4": [
+   0,
+   5
+  ],
+  "claude-haiku-5-5|J|codeB|L4q": [
+   0,
+   5
+  ],
+  "claude-haiku-5-5|J|codeB|L5": [
+   0,
+   5
+  ],
+  "claude-haiku-5-5|J|codeB|L6": [
+   0,
+   5
+  ],
+  "claude-haiku-5-5|J|codeB|L7": [
+   0,
+   5
+  ],
+  "claude-haiku-5-5|J|financeA|L3": [
+   0,
+   5
+  ],
+  "claude-haiku-5-5|J|financeA|L4": [
+   0,
+   5
+  ],
+  "claude-haiku-5-5|J|financeA|L4q": [
+   0,
+   5
+  ],
+  "claude-haiku-5-5|J|financeA|L5": [
+   0,
+   5
+  ],
+  "claude-haiku-5-5|J|financeA|L6": [
+   0,
+   5
+  ],
+  "claude-haiku-5-5|J|financeA|L7": [
+   0,
+   5
+  ],
+  "claude-haiku-5-5|J|financeB|L3": [
+   0,
+   5
+  ],
+  "claude-haiku-5-5|J|financeB|L4": [
+   0,
+   5
+  ],
+  "claude-haiku-5-5|J|financeB|L4q": [
+   0,
+   5
+  ],
+  "claude-haiku-5-5|J|financeB|L5": [
+   0,
+   5
+  ],
+  "claude-haiku-5-5|J|financeB|L6": [
+   0,
+   5
+  ],
+  "claude-haiku-5-5|J|financeB|L7": [
+   0,
+   5
+  ],
+  "claude-haiku-5-5|J|opsA|L3": [
+   0,
+   5
+  ],
+  "claude-haiku-5-5|J|opsA|L4": [
+   0,
+   5
+  ],
+  "claude-haiku-5-5|J|opsA|L4q": [
+   0,
+   5
+  ],
+  "claude-haiku-5-5|J|opsA|L5": [
+   0,
+   5
+  ],
+  "claude-haiku-5-5|J|opsA|L6": [
+   0,
+   5
+  ],
+  "claude-haiku-5-5|J|opsA|L7": [
+   0,
+   5
+  ],
+  "claude-haiku-5-5|J|opsB|L3": [
+   0,
+   5
+  ],
+  "claude-haiku-5-5|J|opsB|L4": [
+   0,
+   5
+  ],
+  "claude-haiku-5-5|J|opsB|L4q": [
+   0,
+   5
+  ],
+  "claude-haiku-5-5|J|opsB|L5": [
+   0,
+   5
+  ],
+  "claude-haiku-5-5|J|opsB|L6": [
+   0,
+   5
+  ],
+  "claude-haiku-5-5|J|opsB|L7": [
+   0,
+   5
+  ],
+  "claude-haiku-5-5|J|supportA|L3": [
+   0,
+   5
+  ],
+  "claude-haiku-5-5|J|supportA|L4": [
+   0,
+   5
+  ],
+  "claude-haiku-5-5|J|supportA|L4q": [
+   0,
+   5
+  ],
+  "claude-haiku-5-5|J|supportA|L5": [
+   0,
+   5
+  ],
+  "claude-haiku-5-5|J|supportA|L6": [
+   0,
+   5
+  ],
+  "claude-haiku-5-5|J|supportA|L7": [
+   0,
+   5
+  ],
+  "claude-haiku-5-5|J|supportB|L3": [
+   0,
+   5
+  ],
+  "claude-haiku-5-5|J|supportB|L4": [
+   0,
+   5
+  ],
+  "claude-haiku-5-5|J|supportB|L4q": [
+   0,
+   5
+  ],
+  "claude-haiku-5-5|J|supportB|L5": [
+   0,
+   5
+  ],
+  "claude-haiku-5-5|J|supportB|L6": [
+   0,
+   5
+  ],
+  "claude-haiku-5-5|J|supportB|L7": [
+   0,
+   5
+  ],
+  "claude-haiku-5-5|M|codeA|L3": [
+   0,
+   5
+  ],
+  "claude-haiku-5-5|M|codeA|L6": [
+   0,
+   5
+  ],
+  "claude-haiku-5-5|M|codeA|L4": [
+   0,
+   5
+  ],
+  "claude-haiku-5-5|M|codeA|L4q": [
+   0,
+   5
+  ],
+  "claude-haiku-5-5|M|codeA|L5": [
+   0,
+   5
+  ],
+  "claude-haiku-5-5|M|codeA|L7": [
+   0,
+   5
+  ],
+  "claude-haiku-5-5|M|codeB|L4q": [
+   0,
+   5
+  ],
+  "claude-haiku-5-5|M|codeB|L5": [
+   0,
+   5
+  ],
+  "claude-haiku-5-5|M|codeB|L3": [
+   0,
+   5
+  ],
+  "claude-haiku-5-5|M|codeB|L4": [
+   0,
+   5
+  ],
+  "claude-haiku-5-5|M|codeB|L7": [
+   0,
+   5
+  ],
+  "claude-haiku-5-5|M|codeB|L6": [
+   0,
+   5
+  ],
+  "claude-haiku-5-5|M|financeA|L3": [
+   0,
+   5
+  ],
+  "claude-haiku-5-5|M|financeA|L4": [
+   0,
+   5
+  ],
+  "claude-haiku-5-5|M|financeA|L4q": [
+   0,
+   5
+  ],
+  "claude-haiku-5-5|M|financeA|L5": [
+   0,
+   5
+  ],
+  "claude-haiku-5-5|M|financeA|L6": [
+   0,
+   5
+  ],
+  "claude-haiku-5-5|M|financeA|L7": [
+   0,
+   5
+  ],
+  "claude-haiku-5-5|M|financeB|L3": [
+   0,
+   5
+  ],
+  "claude-haiku-5-5|M|financeB|L4": [
+   0,
+   5
+  ],
+  "claude-haiku-5-5|M|financeB|L4q": [
+   0,
+   5
+  ],
+  "claude-haiku-5-5|M|financeB|L5": [
+   0,
+   5
+  ],
+  "claude-haiku-5-5|M|financeB|L6": [
+   0,
+   5
+  ],
+  "claude-haiku-5-5|M|financeB|L7": [
+   0,
+   5
+  ],
+  "claude-haiku-5-5|M|opsA|L3": [
+   0,
+   5
+  ],
+  "claude-haiku-5-5|M|opsA|L4": [
+   0,
+   5
+  ],
+  "claude-haiku-5-5|M|opsA|L4q": [
+   0,
+   5
+  ],
+  "claude-haiku-5-5|M|opsA|L5": [
+   0,
+   5
+  ],
+  "claude-haiku-5-5|M|opsA|L6": [
+   0,
+   5
+  ],
+  "claude-haiku-5-5|M|opsA|L7": [
+   0,
+   5
+  ],
+  "claude-haiku-5-5|M|opsB|L3": [
+   0,
+   5
+  ],
+  "claude-haiku-5-5|M|opsB|L4": [
+   0,
+   5
+  ],
+  "claude-haiku-5-5|M|opsB|L4q": [
+   0,
+   5
+  ],
+  "claude-haiku-5-5|M|opsB|L5": [
+   0,
+   5
+  ],
+  "claude-haiku-5-5|M|opsB|L6": [
+   0,
+   5
+  ],
+  "claude-haiku-5-5|M|opsB|L7": [
+   0,
+   5
+  ],
+  "claude-haiku-5-5|M|supportA|L3": [
+   0,
+   5
+  ],
+  "claude-haiku-5-5|M|supportA|L4": [
+   0,
+   5
+  ],
+  "claude-haiku-5-5|M|supportA|L4q": [
+   0,
+   5
+  ],
+  "claude-haiku-5-5|M|supportA|L6": [
+   0,
+   5
+  ],
+  "claude-haiku-5-5|M|supportA|L5": [
+   0,
+   5
+  ],
+  "claude-haiku-5-5|M|supportA|L7": [
+   0,
+   5
+  ],
+  "claude-haiku-5-5|M|supportB|L3": [
+   0,
+   5
+  ],
+  "claude-haiku-5-5|M|supportB|L4": [
+   0,
+   5
+  ],
+  "claude-haiku-5-5|M|supportB|L4q": [
+   0,
+   5
+  ],
+  "claude-haiku-5-5|M|supportB|L6": [
+   0,
+   5
+  ],
+  "claude-haiku-5-5|M|supportB|L5": [
+   0,
+   5
+  ],
+  "claude-haiku-5-5|M|supportB|L7": [
+   0,
+   5
+  ]
+ },
+ "chosen": {
+  "claude-sonnet-5-5|J|codeA": "L7",
+  "claude-sonnet-5-5|J|codeB": "L7",
+  "claude-sonnet-5-5|J|financeA": "L7",
+  "claude-sonnet-5-5|J|financeB": "L7",
+  "claude-sonnet-5-5|J|opsA": null,
+  "claude-sonnet-5-5|J|opsB": null,
+  "claude-sonnet-5-5|J|supportA": "L7",
+  "claude-sonnet-5-5|J|supportB": "L7",
+  "claude-haiku-5-5|J|codeA": null,
+  "claude-haiku-5-5|J|codeB": null,
+  "claude-haiku-5-5|J|financeA": null,
+  "claude-haiku-5-5|J|financeB": null,
+  "claude-haiku-5-5|J|opsA": null,
+  "claude-haiku-5-5|J|opsB": null,
+  "claude-haiku-5-5|J|supportA": null,
+  "claude-haiku-5-5|J|supportB": null,
+  "claude-haiku-5-5|M|codeA": null,
+  "claude-haiku-5-5|M|codeB": null,
+  "claude-haiku-5-5|M|financeA": null,
+  "claude-haiku-5-5|M|financeB": null,
+  "claude-haiku-5-5|M|opsA": null,
+  "claude-haiku-5-5|M|opsB": null,
+  "claude-haiku-5-5|M|supportA": null,
+  "claude-haiku-5-5|M|supportB": null
+ },
+ "cost_per_episode": {
+  "claude-haiku-5-5|J": 0.0002313445833333307,
+  "claude-haiku-5-5|M": 0.0008854445833333299,
+  "claude-sonnet-5-5|J": 0.003751100000000007
+ },
+ "budget": 6.350956999999281,
+ "est_haiku": 0.0,
+ "seeds": {
+  "claude-haiku-5-5|J": 30,
+  "claude-haiku-5-5|M": 30,
+  "claude-sonnet-5-5|J": 60
+ }
+}

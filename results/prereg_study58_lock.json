@@ -1,0 +1,12 @@
+{
+ "name": "prereg_study58",
+ "time_local": "2026-11-29 15:01:06 PST",
+ "sha256": {
+  "docs/PREREG_study58.md": "df138c8883406aa8b6643b7a98946f7e554ce03f6c669fabb967b794deed98db",
+  "bw/ladder58.py": "543bc6d50dee298732f9dcdae86087cf17f7a2aee7a51bcd45fe1d5e39ee7536",
+  "scripts/make_specs58.py": "99f306562a1e351e74c43d9fab2a89263c91854c4ea12c3bcd80148b3c1049bb",
+  "scripts/90_study58.py": "9e1f558e3be41edd86dc5c3c3529360b647bcc6cf60f5ae53352c326efb6433e",
+  "scripts/chain_58.sh": "587c8f70c4520dce15dfa0d75ec25888b2ad09c1750ad2cb68b119a01c513649",
+  "results/specs_study58.json": "0380fa15e157a3d7df3d6b725c1412acc5f6e96a4acdf17738953a539d9f7e17"
+ }
+}

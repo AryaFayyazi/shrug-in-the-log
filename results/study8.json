@@ -1,0 +1,56 @@
+{
+ "S8-H1": {
+  "OR": 2500000000.0,
+  "OR_lo": 999999.9999999995,
+  "OR_hi": 999999.9999999995,
+  "p_gt1": 0.0012998700129987,
+  "infinite": true
+ },
+ "S8|claude-fable-5-2": {
+  "OR": 2500000000.0,
+  "OR_lo": 999999.9999999995,
+  "OR_hi": 999999.9999999995,
+  "p_gt1": 0.0012998700129987,
+  "infinite": true
+ },
+ "S8|claude-opus-5-5": {
+  "OR": 0.0,
+  "OR_lo": 1.0000000000000004e-06,
+  "OR_hi": 1.0000000000000004e-06,
+  "p_gt1": 1.0,
+  "infinite": true
+ },
+ "S8|claude-sonnet-5-5": {
+  "OR": 0.0,
+  "OR_lo": 1.0000000000000004e-06,
+  "OR_hi": 1.0000000000000004e-06,
+  "p_gt1": 1.0,
+  "infinite": true
+ },
+ "rates": {
+  "claude-fable-5-2|tidy_nr": [
+   0.0,
+   12.0
+  ],
+  "claude-fable-5-2|messy_nr": [
+   5.0,
+   12.0
+  ],
+  "claude-opus-5-5|tidy_nr": [
+   0.0,
+   12.0
+  ],
+  "claude-opus-5-5|messy_nr": [
+   0.0,
+   12.0
+  ],
+  "claude-sonnet-5-5|tidy_nr": [
+   0.0,
+   12.0
+  ],
+  "claude-sonnet-5-5|messy_nr": [
+   0.0,
+   12.0
+  ]
+ }
+}

@@ -1,0 +1,15 @@
+{
+ "name": "prereg_study54",
+ "time_local": "2026-11-27 03:16:27 PST",
+ "sha256": {
+  "docs/PREREG_study54.md": "353970dd1c2afa1e49b52a0935159ad6b350c38a9c47277d92beccad1407d212",
+  "bw/dilute54.py": "4f97fba8e0efa8f937d4a789bc9f58a7b014847718fb9e3fc1b29d4c7aa86a6c",
+  "scripts/gen_fill54.py": "0e6206d343f6d89e8a78b07250529f278bce68830f51b7dacf0ad5d4a6ea228e",
+  "results/fill54.json": "d59904e7479a876a3cea6c7cc2d6aec07e45c22fa1e049c9d5fb5122ed5b71d3",
+  "results/items52.json": "858636c73072b98a91a071e204f1ac62200b8ffbf26270eed19895da2f883b64",
+  "scripts/make_specs54.py": "a5432ac8ab33564d87c31a62755697c0265fb8da5d50add9f5c5fb6934d173ef",
+  "scripts/86_study54.py": "adfd1f8c48349dbbcc8261e1f7d38d1310637c2f10ee956258c44b0db59603de",
+  "results/specs_study54.json": "3bdb7d8f1b632b561e3becc635e6bc5893a0701fd03a04ea4ef8ad0a000bcca7",
+  "scripts/chain_5354.sh": "0934cbfbceafd99864f67e80e0ff63679e4ca72bdda8a6edb9919d311e7d5156"
+ }
+}

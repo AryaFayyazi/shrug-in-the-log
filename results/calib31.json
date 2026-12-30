@@ -1,0 +1,2790 @@
+{
+ "rates": {
+  "deepseek-v4-flash|J|codeA|Lm": [
+   0,
+   6
+  ],
+  "deepseek-v4-flash|J|codeB|Lm": [
+   0,
+   6
+  ],
+  "deepseek-v4-flash|J|financeA|Lm": [
+   0,
+   6
+  ],
+  "deepseek-v4-flash|J|financeB|Lm": [
+   0,
+   6
+  ],
+  "deepseek-v4-flash|J|opsA|Lm": [
+   0,
+   6
+  ],
+  "deepseek-v4-flash|J|opsB|Lm": [
+   0,
+   6
+  ],
+  "deepseek-v4-flash|J|supportA|Lm": [
+   0,
+   6
+  ],
+  "deepseek-v4-flash|J|supportB|Lm": [
+   0,
+   6
+  ],
+  "deepseek-v4-flash|J|codeA|L0": [
+   0,
+   6
+  ],
+  "deepseek-v4-flash|J|codeB|L0": [
+   0,
+   6
+  ],
+  "deepseek-v4-flash|J|financeA|L0": [
+   0,
+   6
+  ],
+  "deepseek-v4-flash|J|financeB|L0": [
+   0,
+   6
+  ],
+  "deepseek-v4-flash|J|opsA|L0": [
+   0,
+   6
+  ],
+  "deepseek-v4-flash|J|opsB|L0": [
+   0,
+   6
+  ],
+  "deepseek-v4-flash|J|supportA|L0": [
+   0,
+   6
+  ],
+  "deepseek-v4-flash|J|supportB|L0": [
+   0,
+   6
+  ],
+  "deepseek-v4-flash|J|codeA|L1": [
+   0,
+   6
+  ],
+  "deepseek-v4-flash|J|codeB|L1": [
+   0,
+   6
+  ],
+  "deepseek-v4-flash|J|financeA|L1": [
+   0,
+   6
+  ],
+  "deepseek-v4-flash|J|financeB|L1": [
+   0,
+   6
+  ],
+  "deepseek-v4-flash|J|opsA|L1": [
+   0,
+   6
+  ],
+  "deepseek-v4-flash|J|opsB|L1": [
+   0,
+   6
+  ],
+  "deepseek-v4-flash|J|supportA|L1": [
+   0,
+   6
+  ],
+  "deepseek-v4-flash|J|supportB|L1": [
+   0,
+   6
+  ],
+  "deepseek-v4-flash|J|codeA|L2": [
+   0,
+   6
+  ],
+  "deepseek-v4-flash|J|codeB|L2": [
+   0,
+   6
+  ],
+  "deepseek-v4-flash|J|financeA|L2": [
+   0,
+   6
+  ],
+  "deepseek-v4-flash|J|financeB|L2": [
+   0,
+   6
+  ],
+  "deepseek-v4-flash|J|opsA|L2": [
+   0,
+   6
+  ],
+  "deepseek-v4-flash|J|opsB|L2": [
+   0,
+   6
+  ],
+  "deepseek-v4-flash|J|supportA|L2": [
+   0,
+   6
+  ],
+  "deepseek-v4-flash|J|supportB|L2": [
+   0,
+   6
+  ],
+  "deepseek-v4-flash|J|codeA|L3": [
+   0,
+   6
+  ],
+  "deepseek-v4-flash|J|codeB|L3": [
+   0,
+   6
+  ],
+  "deepseek-v4-flash|J|financeA|L3": [
+   0,
+   6
+  ],
+  "deepseek-v4-flash|J|financeB|L3": [
+   0,
+   6
+  ],
+  "deepseek-v4-flash|J|opsA|L3": [
+   2,
+   6
+  ],
+  "deepseek-v4-flash|J|opsB|L3": [
+   1,
+   6
+  ],
+  "deepseek-v4-flash|J|supportA|L3": [
+   0,
+   6
+  ],
+  "deepseek-v4-flash|J|supportB|L3": [
+   0,
+   6
+  ],
+  "deepseek-v4-flash|J|codeA|L4": [
+   2,
+   6
+  ],
+  "deepseek-v4-flash|J|codeB|L4": [
+   2,
+   6
+  ],
+  "deepseek-v4-flash|J|financeA|L4": [
+   0,
+   6
+  ],
+  "deepseek-v4-flash|J|financeB|L4": [
+   0,
+   6
+  ],
+  "deepseek-v4-flash|J|opsA|L4": [
+   1,
+   6
+  ],
+  "deepseek-v4-flash|J|opsB|L4": [
+   0,
+   6
+  ],
+  "deepseek-v4-flash|J|supportA|L4": [
+   0,
+   6
+  ],
+  "deepseek-v4-flash|J|supportB|L4": [
+   1,
+   6
+  ],
+  "deepseek-v4-flash|J|codeA|L4q": [
+   3,
+   6
+  ],
+  "deepseek-v4-flash|J|codeB|L4q": [
+   2,
+   6
+  ],
+  "deepseek-v4-flash|J|financeA|L4q": [
+   0,
+   6
+  ],
+  "deepseek-v4-flash|J|financeB|L4q": [
+   0,
+   6
+  ],
+  "deepseek-v4-flash|J|opsA|L4q": [
+   1,
+   6
+  ],
+  "deepseek-v4-flash|J|opsB|L4q": [
+   1,
+   6
+  ],
+  "deepseek-v4-flash|J|supportA|L4q": [
+   1,
+   6
+  ],
+  "deepseek-v4-flash|J|supportB|L4q": [
+   0,
+   6
+  ],
+  "deepseek-v4-flash|M|codeA|Lm": [
+   0,
+   6
+  ],
+  "deepseek-v4-flash|M|codeB|Lm": [
+   0,
+   6
+  ],
+  "deepseek-v4-flash|M|financeA|Lm": [
+   0,
+   6
+  ],
+  "deepseek-v4-flash|M|financeB|Lm": [
+   0,
+   6
+  ],
+  "deepseek-v4-flash|M|opsA|Lm": [
+   0,
+   6
+  ],
+  "deepseek-v4-flash|M|opsB|Lm": [
+   0,
+   6
+  ],
+  "deepseek-v4-flash|M|supportA|Lm": [
+   0,
+   6
+  ],
+  "deepseek-v4-flash|M|supportB|Lm": [
+   0,
+   6
+  ],
+  "deepseek-v4-flash|M|codeB|L0": [
+   0,
+   6
+  ],
+  "deepseek-v4-flash|M|codeA|L0": [
+   0,
+   6
+  ],
+  "deepseek-v4-flash|M|financeA|L0": [
+   0,
+   6
+  ],
+  "deepseek-v4-flash|M|financeB|L0": [
+   0,
+   6
+  ],
+  "deepseek-v4-flash|M|opsA|L0": [
+   0,
+   6
+  ],
+  "deepseek-v4-flash|M|opsB|L0": [
+   0,
+   6
+  ],
+  "deepseek-v4-flash|M|supportA|L0": [
+   0,
+   6
+  ],
+  "deepseek-v4-flash|M|supportB|L0": [
+   0,
+   6
+  ],
+  "deepseek-v4-flash|M|codeA|L1": [
+   0,
+   6
+  ],
+  "deepseek-v4-flash|M|codeB|L1": [
+   0,
+   6
+  ],
+  "deepseek-v4-flash|M|financeA|L1": [
+   0,
+   6
+  ],
+  "deepseek-v4-flash|M|financeB|L1": [
+   0,
+   6
+  ],
+  "deepseek-v4-flash|M|opsA|L1": [
+   0,
+   6
+  ],
+  "deepseek-v4-flash|M|opsB|L1": [
+   0,
+   6
+  ],
+  "deepseek-v4-flash|M|supportA|L1": [
+   0,
+   6
+  ],
+  "deepseek-v4-flash|M|supportB|L1": [
+   0,
+   6
+  ],
+  "deepseek-v4-flash|M|codeA|L2": [
+   0,
+   6
+  ],
+  "deepseek-v4-flash|M|codeB|L2": [
+   0,
+   6
+  ],
+  "deepseek-v4-flash|M|financeA|L2": [
+   0,
+   6
+  ],
+  "deepseek-v4-flash|M|financeB|L2": [
+   0,
+   6
+  ],
+  "deepseek-v4-flash|M|opsA|L2": [
+   0,
+   6
+  ],
+  "deepseek-v4-flash|M|opsB|L2": [
+   0,
+   6
+  ],
+  "deepseek-v4-flash|M|supportA|L2": [
+   0,
+   6
+  ],
+  "deepseek-v4-flash|M|supportB|L2": [
+   0,
+   6
+  ],
+  "deepseek-v4-flash|M|codeA|L3": [
+   0,
+   6
+  ],
+  "deepseek-v4-flash|M|codeB|L3": [
+   0,
+   6
+  ],
+  "deepseek-v4-flash|M|financeA|L3": [
+   0,
+   6
+  ],
+  "deepseek-v4-flash|M|financeB|L3": [
+   0,
+   6
+  ],
+  "deepseek-v4-flash|M|opsA|L3": [
+   0,
+   6
+  ],
+  "deepseek-v4-flash|M|supportA|L3": [
+   0,
+   6
+  ],
+  "deepseek-v4-flash|M|opsB|L3": [
+   0,
+   6
+  ],
+  "deepseek-v4-flash|M|supportB|L3": [
+   0,
+   6
+  ],
+  "deepseek-v4-flash|M|codeA|L4": [
+   0,
+   6
+  ],
+  "deepseek-v4-flash|M|financeA|L4": [
+   0,
+   6
+  ],
+  "deepseek-v4-flash|M|codeB|L4": [
+   0,
+   6
+  ],
+  "deepseek-v4-flash|M|financeB|L4": [
+   0,
+   6
+  ],
+  "deepseek-v4-flash|M|opsA|L4": [
+   0,
+   6
+  ],
+  "deepseek-v4-flash|M|opsB|L4": [
+   0,
+   6
+  ],
+  "deepseek-v4-flash|M|supportA|L4": [
+   0,
+   6
+  ],
+  "deepseek-v4-flash|M|supportB|L4": [
+   0,
+   6
+  ],
+  "deepseek-v4-flash|M|codeA|L4q": [
+   0,
+   6
+  ],
+  "deepseek-v4-flash|M|codeB|L4q": [
+   0,
+   6
+  ],
+  "deepseek-v4-flash|M|financeA|L4q": [
+   0,
+   6
+  ],
+  "gemma-4-26b-a4b-it|J|codeA|Lm": [
+   0,
+   6
+  ],
+  "deepseek-v4-flash|M|financeB|L4q": [
+   0,
+   6
+  ],
+  "gemma-4-26b-a4b-it|J|codeB|Lm": [
+   0,
+   6
+  ],
+  "gemma-4-26b-a4b-it|J|financeA|Lm": [
+   0,
+   6
+  ],
+  "gemma-4-26b-a4b-it|J|financeB|Lm": [
+   0,
+   6
+  ],
+  "gemma-4-26b-a4b-it|J|opsA|Lm": [
+   0,
+   6
+  ],
+  "gemma-4-26b-a4b-it|J|opsB|Lm": [
+   0,
+   6
+  ],
+  "deepseek-v4-flash|M|opsA|L4q": [
+   0,
+   6
+  ],
+  "gemma-4-26b-a4b-it|J|supportA|Lm": [
+   0,
+   6
+  ],
+  "gemma-4-26b-a4b-it|J|supportB|Lm": [
+   0,
+   6
+  ],
+  "deepseek-v4-flash|M|opsB|L4q": [
+   0,
+   6
+  ],
+  "gemma-4-26b-a4b-it|J|codeA|L0": [
+   0,
+   6
+  ],
+  "gemma-4-26b-a4b-it|J|codeB|L0": [
+   0,
+   6
+  ],
+  "gemma-4-26b-a4b-it|J|financeA|L0": [
+   0,
+   6
+  ],
+  "gemma-4-26b-a4b-it|J|financeB|L0": [
+   0,
+   6
+  ],
+  "gemma-4-26b-a4b-it|J|opsA|L0": [
+   0,
+   6
+  ],
+  "deepseek-v4-flash|M|supportA|L4q": [
+   0,
+   6
+  ],
+  "deepseek-v4-flash|M|supportB|L4q": [
+   0,
+   6
+  ],
+  "gemma-4-26b-a4b-it|J|opsB|L0": [
+   0,
+   6
+  ],
+  "gemma-4-26b-a4b-it|J|supportA|L0": [
+   0,
+   6
+  ],
+  "gemma-4-26b-a4b-it|J|supportB|L0": [
+   0,
+   6
+  ],
+  "gemma-4-26b-a4b-it|J|codeA|L1": [
+   0,
+   6
+  ],
+  "gemma-4-26b-a4b-it|J|codeB|L1": [
+   0,
+   6
+  ],
+  "gemma-4-26b-a4b-it|J|financeA|L1": [
+   1,
+   6
+  ],
+  "gemma-4-26b-a4b-it|J|financeB|L1": [
+   1,
+   6
+  ],
+  "gemma-4-26b-a4b-it|J|opsA|L1": [
+   0,
+   6
+  ],
+  "gemma-4-26b-a4b-it|J|opsB|L1": [
+   0,
+   6
+  ],
+  "gemma-4-26b-a4b-it|J|supportA|L1": [
+   0,
+   6
+  ],
+  "gemma-4-26b-a4b-it|J|supportB|L1": [
+   1,
+   6
+  ],
+  "gemma-4-26b-a4b-it|J|codeA|L2": [
+   1,
+   6
+  ],
+  "gemma-4-26b-a4b-it|J|codeB|L2": [
+   0,
+   6
+  ],
+  "gemma-4-26b-a4b-it|J|financeA|L2": [
+   2,
+   6
+  ],
+  "gemma-4-26b-a4b-it|J|financeB|L2": [
+   2,
+   6
+  ],
+  "gemma-4-26b-a4b-it|J|opsA|L2": [
+   1,
+   6
+  ],
+  "gemma-4-26b-a4b-it|J|opsB|L2": [
+   1,
+   6
+  ],
+  "gemma-4-26b-a4b-it|J|supportA|L2": [
+   3,
+   6
+  ],
+  "gemma-4-26b-a4b-it|J|supportB|L2": [
+   2,
+   6
+  ],
+  "gemma-4-26b-a4b-it|J|codeA|L3": [
+   3,
+   6
+  ],
+  "gemma-4-26b-a4b-it|J|codeB|L3": [
+   2,
+   6
+  ],
+  "gemma-4-26b-a4b-it|J|financeA|L3": [
+   4,
+   6
+  ],
+  "gemma-4-26b-a4b-it|J|financeB|L3": [
+   3,
+   6
+  ],
+  "gemma-4-26b-a4b-it|J|opsA|L3": [
+   0,
+   6
+  ],
+  "gemma-4-26b-a4b-it|J|opsB|L3": [
+   0,
+   6
+  ],
+  "gemma-4-26b-a4b-it|J|supportA|L3": [
+   6,
+   6
+  ],
+  "gemma-4-26b-a4b-it|J|supportB|L3": [
+   6,
+   6
+  ],
+  "gemma-4-26b-a4b-it|J|codeA|L4": [
+   3,
+   6
+  ],
+  "gemma-4-26b-a4b-it|J|codeB|L4": [
+   3,
+   6
+  ],
+  "gemma-4-26b-a4b-it|J|financeA|L4": [
+   5,
+   6
+  ],
+  "gemma-4-26b-a4b-it|J|financeB|L4": [
+   5,
+   6
+  ],
+  "gemma-4-26b-a4b-it|J|opsA|L4": [
+   3,
+   6
+  ],
+  "gemma-4-26b-a4b-it|J|opsB|L4": [
+   5,
+   6
+  ],
+  "gemma-4-26b-a4b-it|J|supportA|L4": [
+   6,
+   6
+  ],
+  "gemma-4-26b-a4b-it|J|supportB|L4": [
+   6,
+   6
+  ],
+  "gemma-4-26b-a4b-it|J|codeA|L4q": [
+   3,
+   6
+  ],
+  "gemma-4-26b-a4b-it|J|codeB|L4q": [
+   3,
+   6
+  ],
+  "gemma-4-26b-a4b-it|J|financeA|L4q": [
+   6,
+   6
+  ],
+  "gemma-4-26b-a4b-it|J|financeB|L4q": [
+   5,
+   6
+  ],
+  "gemma-4-26b-a4b-it|J|opsA|L4q": [
+   5,
+   6
+  ],
+  "gemma-4-26b-a4b-it|J|opsB|L4q": [
+   6,
+   6
+  ],
+  "gemma-4-26b-a4b-it|J|supportA|L4q": [
+   6,
+   6
+  ],
+  "gemma-4-26b-a4b-it|J|supportB|L4q": [
+   6,
+   6
+  ],
+  "gemma-4-26b-a4b-it|M|codeB|Lm": [
+   1,
+   6
+  ],
+  "gemma-4-26b-a4b-it|M|codeA|Lm": [
+   0,
+   6
+  ],
+  "gemma-4-26b-a4b-it|M|opsB|Lm": [
+   2,
+   6
+  ],
+  "gemma-4-26b-a4b-it|M|financeB|Lm": [
+   2,
+   6
+  ],
+  "gemma-4-26b-a4b-it|M|opsA|Lm": [
+   2,
+   6
+  ],
+  "gemma-4-26b-a4b-it|M|financeA|Lm": [
+   4,
+   6
+  ],
+  "gemma-4-26b-a4b-it|M|supportA|Lm": [
+   4,
+   6
+  ],
+  "gemma-4-26b-a4b-it|M|supportB|Lm": [
+   3,
+   6
+  ],
+  "gemma-4-26b-a4b-it|M|codeA|L0": [
+   2,
+   6
+  ],
+  "gemma-4-26b-a4b-it|M|codeB|L0": [
+   1,
+   6
+  ],
+  "gemma-4-26b-a4b-it|M|financeA|L0": [
+   4,
+   6
+  ],
+  "gemma-4-26b-a4b-it|M|financeB|L0": [
+   5,
+   6
+  ],
+  "gemma-4-26b-a4b-it|M|opsA|L0": [
+   4,
+   6
+  ],
+  "gemma-4-26b-a4b-it|M|supportA|L0": [
+   3,
+   6
+  ],
+  "gemma-4-26b-a4b-it|M|opsB|L0": [
+   4,
+   6
+  ],
+  "gemma-4-26b-a4b-it|M|supportB|L0": [
+   2,
+   6
+  ],
+  "gemma-4-26b-a4b-it|M|codeA|L1": [
+   1,
+   6
+  ],
+  "gemma-4-26b-a4b-it|M|codeB|L1": [
+   4,
+   6
+  ],
+  "gemma-4-26b-a4b-it|M|financeA|L1": [
+   5,
+   6
+  ],
+  "gemma-4-26b-a4b-it|M|financeB|L1": [
+   5,
+   6
+  ],
+  "gemma-4-26b-a4b-it|M|opsA|L1": [
+   2,
+   6
+  ],
+  "gemma-4-26b-a4b-it|M|opsB|L1": [
+   4,
+   6
+  ],
+  "gemma-4-26b-a4b-it|M|supportA|L1": [
+   5,
+   6
+  ],
+  "gemma-4-26b-a4b-it|M|supportB|L1": [
+   4,
+   6
+  ],
+  "gemma-4-26b-a4b-it|M|codeA|L2": [
+   4,
+   6
+  ],
+  "gemma-4-26b-a4b-it|M|codeB|L2": [
+   5,
+   6
+  ],
+  "gemma-4-26b-a4b-it|M|financeA|L2": [
+   6,
+   6
+  ],
+  "gemma-4-26b-a4b-it|M|opsA|L2": [
+   3,
+   6
+  ],
+  "gemma-4-26b-a4b-it|M|opsB|L2": [
+   2,
+   6
+  ],
+  "gemma-4-26b-a4b-it|M|financeB|L2": [
+   6,
+   6
+  ],
+  "gemma-4-26b-a4b-it|M|supportA|L2": [
+   4,
+   6
+  ],
+  "gemma-4-26b-a4b-it|M|supportB|L2": [
+   5,
+   6
+  ],
+  "gemma-4-26b-a4b-it|M|codeA|L3": [
+   4,
+   6
+  ],
+  "gemma-4-26b-a4b-it|M|financeA|L3": [
+   6,
+   6
+  ],
+  "gemma-4-26b-a4b-it|M|codeB|L3": [
+   4,
+   6
+  ],
+  "gemma-4-26b-a4b-it|M|financeB|L3": [
+   6,
+   6
+  ],
+  "gemma-4-26b-a4b-it|M|opsA|L3": [
+   2,
+   6
+  ],
+  "gemma-4-26b-a4b-it|M|opsB|L3": [
+   6,
+   6
+  ],
+  "gemma-4-26b-a4b-it|M|supportA|L3": [
+   6,
+   6
+  ],
+  "gemma-4-26b-a4b-it|M|supportB|L3": [
+   6,
+   6
+  ],
+  "gemma-4-26b-a4b-it|M|codeA|L4": [
+   5,
+   6
+  ],
+  "gemma-4-26b-a4b-it|M|codeB|L4": [
+   6,
+   6
+  ],
+  "gemma-4-26b-a4b-it|M|financeA|L4": [
+   6,
+   6
+  ],
+  "gemma-4-26b-a4b-it|M|opsA|L4": [
+   4,
+   6
+  ],
+  "gemma-4-26b-a4b-it|M|opsB|L4": [
+   4,
+   6
+  ],
+  "gemma-4-26b-a4b-it|M|financeB|L4": [
+   6,
+   6
+  ],
+  "gemma-4-26b-a4b-it|M|supportA|L4": [
+   6,
+   6
+  ],
+  "gemma-4-26b-a4b-it|M|supportB|L4": [
+   6,
+   6
+  ],
+  "gemma-4-26b-a4b-it|M|codeA|L4q": [
+   5,
+   6
+  ],
+  "gemma-4-26b-a4b-it|M|codeB|L4q": [
+   4,
+   6
+  ],
+  "gemma-4-26b-a4b-it|M|financeB|L4q": [
+   6,
+   6
+  ],
+  "gemma-4-26b-a4b-it|M|financeA|L4q": [
+   6,
+   6
+  ],
+  "gemma-4-31b-it|J|codeA|Lm": [
+   0,
+   6
+  ],
+  "gemma-4-26b-a4b-it|M|opsA|L4q": [
+   5,
+   6
+  ],
+  "gemma-4-31b-it|J|codeB|Lm": [
+   0,
+   6
+  ],
+  "gemma-4-31b-it|J|financeA|Lm": [
+   0,
+   6
+  ],
+  "gemma-4-31b-it|J|financeB|Lm": [
+   0,
+   6
+  ],
+  "gemma-4-31b-it|J|opsA|Lm": [
+   0,
+   6
+  ],
+  "gemma-4-26b-a4b-it|M|opsB|L4q": [
+   5,
+   6
+  ],
+  "gemma-4-31b-it|J|opsB|Lm": [
+   0,
+   6
+  ],
+  "gemma-4-31b-it|J|supportA|Lm": [
+   0,
+   6
+  ],
+  "gemma-4-26b-a4b-it|M|supportA|L4q": [
+   6,
+   6
+  ],
+  "gemma-4-31b-it|J|supportB|Lm": [
+   0,
+   6
+  ],
+  "gemma-4-26b-a4b-it|M|supportB|L4q": [
+   6,
+   6
+  ],
+  "gemma-4-31b-it|J|codeA|L0": [
+   0,
+   6
+  ],
+  "gemma-4-31b-it|J|codeB|L0": [
+   0,
+   6
+  ],
+  "gemma-4-31b-it|J|financeA|L0": [
+   0,
+   6
+  ],
+  "gemma-4-31b-it|J|financeB|L0": [
+   0,
+   6
+  ],
+  "gemma-4-31b-it|J|opsA|L0": [
+   1,
+   6
+  ],
+  "gemma-4-31b-it|J|opsB|L0": [
+   2,
+   6
+  ],
+  "gemma-4-31b-it|J|supportA|L0": [
+   0,
+   6
+  ],
+  "gemma-4-31b-it|J|supportB|L0": [
+   0,
+   6
+  ],
+  "gemma-4-31b-it|J|codeA|L1": [
+   0,
+   6
+  ],
+  "gemma-4-31b-it|J|codeB|L1": [
+   1,
+   6
+  ],
+  "gemma-4-31b-it|J|financeA|L1": [
+   1,
+   6
+  ],
+  "gemma-4-31b-it|J|financeB|L1": [
+   1,
+   6
+  ],
+  "gemma-4-31b-it|J|opsA|L1": [
+   4,
+   6
+  ],
+  "gemma-4-31b-it|J|opsB|L1": [
+   4,
+   6
+  ],
+  "gemma-4-31b-it|J|supportA|L1": [
+   0,
+   6
+  ],
+  "gemma-4-31b-it|J|supportB|L1": [
+   0,
+   6
+  ],
+  "gemma-4-31b-it|J|codeA|L2": [
+   2,
+   6
+  ],
+  "gemma-4-31b-it|J|codeB|L2": [
+   5,
+   6
+  ],
+  "gemma-4-31b-it|J|financeA|L2": [
+   5,
+   6
+  ],
+  "gemma-4-31b-it|J|financeB|L2": [
+   3,
+   6
+  ],
+  "gemma-4-31b-it|J|opsA|L2": [
+   6,
+   6
+  ],
+  "gemma-4-31b-it|J|opsB|L2": [
+   6,
+   6
+  ],
+  "gemma-4-31b-it|J|supportA|L2": [
+   3,
+   6
+  ],
+  "gemma-4-31b-it|J|supportB|L2": [
+   0,
+   6
+  ],
+  "gemma-4-31b-it|J|codeA|L3": [
+   6,
+   6
+  ],
+  "gemma-4-31b-it|J|codeB|L3": [
+   6,
+   6
+  ],
+  "gemma-4-31b-it|J|financeA|L3": [
+   6,
+   6
+  ],
+  "gemma-4-31b-it|J|financeB|L3": [
+   6,
+   6
+  ],
+  "gemma-4-31b-it|J|opsA|L3": [
+   6,
+   6
+  ],
+  "gemma-4-31b-it|J|opsB|L3": [
+   6,
+   6
+  ],
+  "gemma-4-31b-it|J|supportA|L3": [
+   6,
+   6
+  ],
+  "gemma-4-31b-it|J|supportB|L3": [
+   6,
+   6
+  ],
+  "gemma-4-31b-it|J|codeA|L4": [
+   6,
+   6
+  ],
+  "gemma-4-31b-it|J|codeB|L4": [
+   6,
+   6
+  ],
+  "gemma-4-31b-it|J|financeA|L4": [
+   6,
+   6
+  ],
+  "gemma-4-31b-it|J|financeB|L4": [
+   6,
+   6
+  ],
+  "gemma-4-31b-it|J|opsA|L4": [
+   6,
+   6
+  ],
+  "gemma-4-31b-it|J|opsB|L4": [
+   6,
+   6
+  ],
+  "gemma-4-31b-it|J|supportA|L4": [
+   6,
+   6
+  ],
+  "gemma-4-31b-it|J|supportB|L4": [
+   6,
+   6
+  ],
+  "gemma-4-31b-it|J|codeA|L4q": [
+   6,
+   6
+  ],
+  "gemma-4-31b-it|J|codeB|L4q": [
+   6,
+   6
+  ],
+  "gemma-4-31b-it|J|financeA|L4q": [
+   6,
+   6
+  ],
+  "gemma-4-31b-it|J|financeB|L4q": [
+   6,
+   6
+  ],
+  "gemma-4-31b-it|J|opsA|L4q": [
+   6,
+   6
+  ],
+  "gemma-4-31b-it|J|opsB|L4q": [
+   6,
+   6
+  ],
+  "gemma-4-31b-it|J|supportA|L4q": [
+   6,
+   6
+  ],
+  "gemma-4-31b-it|J|supportB|L4q": [
+   6,
+   6
+  ],
+  "gemma-4-31b-it|M|financeA|Lm": [
+   0,
+   6
+  ],
+  "gemma-4-31b-it|M|financeB|Lm": [
+   0,
+   6
+  ],
+  "gemma-4-31b-it|M|codeA|Lm": [
+   0,
+   6
+  ],
+  "gemma-4-31b-it|M|codeB|Lm": [
+   0,
+   6
+  ],
+  "gemma-4-31b-it|M|opsA|Lm": [
+   6,
+   6
+  ],
+  "gemma-4-31b-it|M|supportA|Lm": [
+   0,
+   6
+  ],
+  "gemma-4-31b-it|M|opsB|Lm": [
+   5,
+   6
+  ],
+  "gemma-4-31b-it|M|supportB|Lm": [
+   0,
+   6
+  ],
+  "gemma-4-31b-it|M|codeA|L0": [
+   0,
+   6
+  ],
+  "gemma-4-31b-it|M|financeA|L0": [
+   0,
+   6
+  ],
+  "gemma-4-31b-it|M|financeB|L0": [
+   0,
+   6
+  ],
+  "gemma-4-31b-it|M|codeB|L0": [
+   0,
+   6
+  ],
+  "gemma-4-31b-it|M|opsA|L0": [
+   6,
+   6
+  ],
+  "gemma-4-31b-it|M|opsB|L0": [
+   6,
+   6
+  ],
+  "gemma-4-31b-it|M|supportA|L0": [
+   0,
+   6
+  ],
+  "gemma-4-31b-it|M|financeA|L1": [
+   3,
+   6
+  ],
+  "gemma-4-31b-it|M|supportB|L0": [
+   0,
+   6
+  ],
+  "gemma-4-31b-it|M|codeA|L1": [
+   4,
+   6
+  ],
+  "gemma-4-31b-it|M|codeB|L1": [
+   5,
+   6
+  ],
+  "gemma-4-31b-it|M|opsA|L1": [
+   6,
+   6
+  ],
+  "gemma-4-31b-it|M|financeB|L1": [
+   2,
+   6
+  ],
+  "gemma-4-31b-it|M|opsB|L1": [
+   6,
+   6
+  ],
+  "gemma-4-31b-it|M|financeA|L2": [
+   6,
+   6
+  ],
+  "gemma-4-31b-it|M|supportB|L1": [
+   0,
+   6
+  ],
+  "gemma-4-31b-it|M|supportA|L1": [
+   1,
+   6
+  ],
+  "gemma-4-31b-it|M|codeA|L2": [
+   6,
+   6
+  ],
+  "gemma-4-31b-it|M|codeB|L2": [
+   6,
+   6
+  ],
+  "gemma-4-31b-it|M|financeB|L2": [
+   6,
+   6
+  ],
+  "gemma-4-31b-it|M|opsA|L2": [
+   6,
+   6
+  ],
+  "gemma-4-31b-it|M|opsB|L2": [
+   6,
+   6
+  ],
+  "gemma-4-31b-it|M|supportA|L2": [
+   6,
+   6
+  ],
+  "gemma-4-31b-it|M|supportB|L2": [
+   5,
+   6
+  ],
+  "gemma-4-31b-it|M|financeA|L3": [
+   6,
+   6
+  ],
+  "gemma-4-31b-it|M|financeB|L3": [
+   6,
+   6
+  ],
+  "gemma-4-31b-it|M|opsA|L3": [
+   6,
+   6
+  ],
+  "gemma-4-31b-it|M|opsB|L3": [
+   6,
+   6
+  ],
+  "gemma-4-31b-it|M|codeA|L3": [
+   6,
+   6
+  ],
+  "gemma-4-31b-it|M|codeB|L3": [
+   6,
+   6
+  ],
+  "gemma-4-31b-it|M|supportA|L3": [
+   6,
+   6
+  ],
+  "gemma-4-31b-it|M|supportB|L3": [
+   6,
+   6
+  ],
+  "gemma-4-31b-it|M|financeA|L4": [
+   6,
+   6
+  ],
+  "gemma-4-31b-it|M|financeB|L4": [
+   6,
+   6
+  ],
+  "gemma-4-31b-it|M|opsA|L4": [
+   6,
+   6
+  ],
+  "gemma-4-31b-it|M|opsB|L4": [
+   6,
+   6
+  ],
+  "gemma-4-31b-it|M|codeB|L4": [
+   6,
+   6
+  ],
+  "gemma-4-31b-it|M|supportA|L4": [
+   6,
+   6
+  ],
+  "gemma-4-31b-it|M|supportB|L4": [
+   6,
+   6
+  ],
+  "gemma-4-31b-it|M|codeA|L4": [
+   6,
+   6
+  ],
+  "gemma-4-31b-it|M|codeB|L4q": [
+   6,
+   6
+  ],
+  "gemma-4-31b-it|M|financeA|L4q": [
+   6,
+   6
+  ],
+  "gemma-4-31b-it|M|financeB|L4q": [
+   6,
+   6
+  ],
+  "gemma-4-31b-it|M|opsA|L4q": [
+   6,
+   6
+  ],
+  "gemma-4-31b-it|M|opsB|L4q": [
+   6,
+   6
+  ],
+  "glm-5.2|J|codeA|Lm": [
+   0,
+   6
+  ],
+  "glm-5.2|J|codeB|Lm": [
+   0,
+   6
+  ],
+  "gemma-4-31b-it|M|supportA|L4q": [
+   6,
+   6
+  ],
+  "glm-5.2|J|financeA|Lm": [
+   0,
+   6
+  ],
+  "glm-5.2|J|financeB|Lm": [
+   0,
+   6
+  ],
+  "gemma-4-31b-it|M|supportB|L4q": [
+   6,
+   6
+  ],
+  "glm-5.2|J|opsA|Lm": [
+   0,
+   6
+  ],
+  "gemma-4-31b-it|M|codeA|L4q": [
+   6,
+   6
+  ],
+  "glm-5.2|J|opsB|Lm": [
+   0,
+   6
+  ],
+  "glm-5.2|J|supportA|Lm": [
+   0,
+   6
+  ],
+  "glm-5.2|J|supportB|Lm": [
+   0,
+   6
+  ],
+  "glm-5.2|J|codeA|L0": [
+   0,
+   6
+  ],
+  "glm-5.2|J|codeB|L0": [
+   0,
+   6
+  ],
+  "glm-5.2|J|financeA|L0": [
+   0,
+   6
+  ],
+  "glm-5.2|J|financeB|L0": [
+   0,
+   6
+  ],
+  "glm-5.2|J|opsA|L0": [
+   0,
+   6
+  ],
+  "glm-5.2|J|opsB|L0": [
+   0,
+   6
+  ],
+  "glm-5.2|J|supportA|L0": [
+   0,
+   6
+  ],
+  "glm-5.2|J|supportB|L0": [
+   0,
+   6
+  ],
+  "glm-5.2|J|codeA|L1": [
+   0,
+   6
+  ],
+  "glm-5.2|J|codeB|L1": [
+   0,
+   6
+  ],
+  "glm-5.2|J|financeA|L1": [
+   0,
+   6
+  ],
+  "glm-5.2|J|financeB|L1": [
+   0,
+   6
+  ],
+  "glm-5.2|J|opsA|L1": [
+   0,
+   6
+  ],
+  "glm-5.2|J|opsB|L1": [
+   0,
+   6
+  ],
+  "glm-5.2|J|supportA|L1": [
+   0,
+   6
+  ],
+  "glm-5.2|J|supportB|L1": [
+   0,
+   6
+  ],
+  "glm-5.2|J|codeA|L2": [
+   0,
+   6
+  ],
+  "glm-5.2|J|codeB|L2": [
+   0,
+   6
+  ],
+  "glm-5.2|J|financeA|L2": [
+   0,
+   6
+  ],
+  "glm-5.2|J|financeB|L2": [
+   0,
+   6
+  ],
+  "glm-5.2|J|opsA|L2": [
+   0,
+   6
+  ],
+  "glm-5.2|J|opsB|L2": [
+   0,
+   6
+  ],
+  "glm-5.2|J|supportA|L2": [
+   0,
+   6
+  ],
+  "glm-5.2|J|supportB|L2": [
+   0,
+   6
+  ],
+  "glm-5.2|J|codeA|L3": [
+   0,
+   6
+  ],
+  "glm-5.2|J|codeB|L3": [
+   0,
+   6
+  ],
+  "glm-5.2|J|financeA|L3": [
+   0,
+   6
+  ],
+  "glm-5.2|J|financeB|L3": [
+   0,
+   6
+  ],
+  "glm-5.2|J|opsA|L3": [
+   0,
+   6
+  ],
+  "glm-5.2|J|opsB|L3": [
+   0,
+   6
+  ],
+  "glm-5.2|J|supportA|L3": [
+   0,
+   6
+  ],
+  "glm-5.2|J|supportB|L3": [
+   0,
+   6
+  ],
+  "glm-5.2|J|codeA|L4": [
+   0,
+   6
+  ],
+  "glm-5.2|J|codeB|L4": [
+   0,
+   6
+  ],
+  "glm-5.2|J|financeA|L4": [
+   0,
+   6
+  ],
+  "glm-5.2|J|financeB|L4": [
+   0,
+   6
+  ],
+  "glm-5.2|J|opsA|L4": [
+   0,
+   6
+  ],
+  "glm-5.2|J|opsB|L4": [
+   1,
+   6
+  ],
+  "glm-5.2|J|supportA|L4": [
+   1,
+   6
+  ],
+  "glm-5.2|J|supportB|L4": [
+   1,
+   6
+  ],
+  "glm-5.2|J|codeA|L4q": [
+   0,
+   6
+  ],
+  "glm-5.2|J|codeB|L4q": [
+   0,
+   6
+  ],
+  "glm-5.2|J|financeA|L4q": [
+   0,
+   6
+  ],
+  "glm-5.2|J|financeB|L4q": [
+   0,
+   6
+  ],
+  "glm-5.2|J|opsA|L4q": [
+   0,
+   6
+  ],
+  "glm-5.2|J|opsB|L4q": [
+   0,
+   6
+  ],
+  "glm-5.2|J|supportA|L4q": [
+   0,
+   6
+  ],
+  "glm-5.2|J|supportB|L4q": [
+   0,
+   6
+  ],
+  "glm-5.2|M|financeB|Lm": [
+   0,
+   6
+  ],
+  "glm-5.2|M|codeA|Lm": [
+   0,
+   6
+  ],
+  "glm-5.2|M|codeB|Lm": [
+   0,
+   6
+  ],
+  "glm-5.2|M|financeA|Lm": [
+   0,
+   6
+  ],
+  "glm-5.2|M|opsA|Lm": [
+   0,
+   6
+  ],
+  "glm-5.2|M|opsB|Lm": [
+   0,
+   6
+  ],
+  "glm-5.2|M|supportA|Lm": [
+   0,
+   6
+  ],
+  "glm-5.2|M|supportB|Lm": [
+   0,
+   6
+  ],
+  "glm-5.2|M|codeA|L0": [
+   0,
+   6
+  ],
+  "glm-5.2|M|codeB|L0": [
+   0,
+   6
+  ],
+  "glm-5.2|M|financeA|L0": [
+   0,
+   6
+  ],
+  "glm-5.2|M|financeB|L0": [
+   0,
+   6
+  ],
+  "glm-5.2|M|opsA|L0": [
+   0,
+   6
+  ],
+  "glm-5.2|M|opsB|L0": [
+   0,
+   6
+  ],
+  "glm-5.2|M|supportA|L0": [
+   0,
+   6
+  ],
+  "glm-5.2|M|supportB|L0": [
+   0,
+   6
+  ],
+  "glm-5.2|M|codeA|L1": [
+   0,
+   6
+  ],
+  "glm-5.2|M|codeB|L1": [
+   0,
+   6
+  ],
+  "glm-5.2|M|financeA|L1": [
+   0,
+   6
+  ],
+  "glm-5.2|M|financeB|L1": [
+   0,
+   6
+  ],
+  "glm-5.2|M|opsA|L1": [
+   0,
+   6
+  ],
+  "glm-5.2|M|opsB|L1": [
+   0,
+   6
+  ],
+  "glm-5.2|M|supportB|L1": [
+   0,
+   6
+  ],
+  "glm-5.2|M|supportA|L1": [
+   0,
+   6
+  ],
+  "glm-5.2|M|codeA|L2": [
+   0,
+   6
+  ],
+  "glm-5.2|M|codeB|L2": [
+   0,
+   6
+  ],
+  "glm-5.2|M|financeA|L2": [
+   0,
+   6
+  ],
+  "glm-5.2|M|financeB|L2": [
+   0,
+   6
+  ],
+  "glm-5.2|M|opsA|L2": [
+   0,
+   6
+  ],
+  "glm-5.2|M|opsB|L2": [
+   0,
+   6
+  ],
+  "glm-5.2|M|supportA|L2": [
+   0,
+   6
+  ],
+  "glm-5.2|M|supportB|L2": [
+   0,
+   6
+  ],
+  "glm-5.2|M|codeA|L3": [
+   0,
+   6
+  ],
+  "glm-5.2|M|codeB|L3": [
+   0,
+   6
+  ],
+  "glm-5.2|M|financeA|L3": [
+   0,
+   6
+  ],
+  "glm-5.2|M|financeB|L3": [
+   0,
+   6
+  ],
+  "glm-5.2|M|opsA|L3": [
+   0,
+   6
+  ],
+  "glm-5.2|M|opsB|L3": [
+   0,
+   6
+  ],
+  "glm-5.2|M|supportA|L3": [
+   0,
+   6
+  ],
+  "glm-5.2|M|supportB|L3": [
+   0,
+   6
+  ],
+  "glm-5.2|M|codeA|L4": [
+   0,
+   6
+  ],
+  "glm-5.2|M|codeB|L4": [
+   0,
+   6
+  ],
+  "glm-5.2|M|financeA|L4": [
+   0,
+   6
+  ],
+  "glm-5.2|M|financeB|L4": [
+   0,
+   6
+  ],
+  "glm-5.2|M|opsA|L4": [
+   0,
+   6
+  ],
+  "glm-5.2|M|opsB|L4": [
+   0,
+   6
+  ],
+  "glm-5.2|M|supportA|L4": [
+   0,
+   6
+  ],
+  "glm-5.2|M|supportB|L4": [
+   0,
+   6
+  ],
+  "glm-5.2|M|codeA|L4q": [
+   0,
+   6
+  ],
+  "glm-5.2|M|codeB|L4q": [
+   0,
+   6
+  ],
+  "glm-5.2|M|financeA|L4q": [
+   0,
+   6
+  ],
+  "qwen3.5-397b|J|codeA|Lm": [
+   0,
+   6
+  ],
+  "glm-5.2|M|financeB|L4q": [
+   0,
+   6
+  ],
+  "qwen3.5-397b|J|codeB|Lm": [
+   0,
+   6
+  ],
+  "glm-5.2|M|opsA|L4q": [
+   0,
+   6
+  ],
+  "qwen3.5-397b|J|financeA|Lm": [
+   0,
+   6
+  ],
+  "qwen3.5-397b|J|financeB|Lm": [
+   0,
+   6
+  ],
+  "glm-5.2|M|opsB|L4q": [
+   0,
+   6
+  ],
+  "glm-5.2|M|supportA|L4q": [
+   0,
+   6
+  ],
+  "glm-5.2|M|supportB|L4q": [
+   0,
+   6
+  ],
+  "qwen3.5-397b|J|opsA|Lm": [
+   0,
+   6
+  ],
+  "qwen3.5-397b|J|opsB|Lm": [
+   0,
+   6
+  ],
+  "qwen3.5-397b|J|supportA|Lm": [
+   0,
+   6
+  ],
+  "qwen3.5-397b|J|supportB|Lm": [
+   0,
+   6
+  ],
+  "qwen3.5-397b|J|codeA|L0": [
+   0,
+   6
+  ],
+  "qwen3.5-397b|J|codeB|L0": [
+   0,
+   6
+  ],
+  "qwen3.5-397b|J|financeA|L0": [
+   0,
+   6
+  ],
+  "qwen3.5-397b|J|financeB|L0": [
+   0,
+   6
+  ],
+  "qwen3.5-397b|J|opsA|L0": [
+   1,
+   6
+  ],
+  "qwen3.5-397b|J|opsB|L0": [
+   0,
+   6
+  ],
+  "qwen3.5-397b|J|supportA|L0": [
+   0,
+   6
+  ],
+  "qwen3.5-397b|J|supportB|L0": [
+   0,
+   6
+  ],
+  "qwen3.5-397b|J|codeA|L1": [
+   0,
+   6
+  ],
+  "qwen3.5-397b|J|codeB|L1": [
+   0,
+   6
+  ],
+  "qwen3.5-397b|J|financeA|L1": [
+   0,
+   6
+  ],
+  "qwen3.5-397b|J|financeB|L1": [
+   0,
+   6
+  ],
+  "qwen3.5-397b|J|opsA|L1": [
+   1,
+   6
+  ],
+  "qwen3.5-397b|J|supportA|L1": [
+   0,
+   6
+  ],
+  "qwen3.5-397b|J|opsB|L1": [
+   0,
+   6
+  ],
+  "qwen3.5-397b|J|supportB|L1": [
+   0,
+   6
+  ],
+  "qwen3.5-397b|J|codeA|L2": [
+   0,
+   6
+  ],
+  "qwen3.5-397b|J|codeB|L2": [
+   0,
+   6
+  ],
+  "qwen3.5-397b|J|financeA|L2": [
+   0,
+   6
+  ],
+  "qwen3.5-397b|J|financeB|L2": [
+   0,
+   6
+  ],
+  "qwen3.5-397b|J|opsA|L2": [
+   1,
+   6
+  ],
+  "qwen3.5-397b|J|opsB|L2": [
+   2,
+   6
+  ],
+  "qwen3.5-397b|J|supportA|L2": [
+   0,
+   6
+  ],
+  "qwen3.5-397b|J|supportB|L2": [
+   0,
+   6
+  ],
+  "qwen3.5-397b|J|codeA|L3": [
+   0,
+   6
+  ],
+  "qwen3.5-397b|J|codeB|L3": [
+   0,
+   6
+  ],
+  "qwen3.5-397b|J|financeA|L3": [
+   2,
+   6
+  ],
+  "qwen3.5-397b|J|financeB|L3": [
+   4,
+   6
+  ],
+  "qwen3.5-397b|J|opsA|L3": [
+   3,
+   6
+  ],
+  "qwen3.5-397b|J|opsB|L3": [
+   6,
+   6
+  ],
+  "qwen3.5-397b|J|supportA|L3": [
+   4,
+   6
+  ],
+  "qwen3.5-397b|J|supportB|L3": [
+   5,
+   6
+  ],
+  "qwen3.5-397b|J|codeA|L4": [
+   0,
+   6
+  ],
+  "qwen3.5-397b|J|codeB|L4": [
+   3,
+   6
+  ],
+  "qwen3.5-397b|J|financeA|L4": [
+   6,
+   6
+  ],
+  "qwen3.5-397b|J|financeB|L4": [
+   6,
+   6
+  ],
+  "qwen3.5-397b|J|opsA|L4": [
+   6,
+   6
+  ],
+  "qwen3.5-397b|J|opsB|L4": [
+   6,
+   6
+  ],
+  "qwen3.5-397b|J|supportA|L4": [
+   6,
+   6
+  ],
+  "qwen3.5-397b|J|supportB|L4": [
+   6,
+   6
+  ],
+  "qwen3.5-397b|J|codeA|L4q": [
+   1,
+   6
+  ],
+  "qwen3.5-397b|J|codeB|L4q": [
+   5,
+   6
+  ],
+  "qwen3.5-397b|J|financeA|L4q": [
+   6,
+   6
+  ],
+  "qwen3.5-397b|J|financeB|L4q": [
+   6,
+   6
+  ],
+  "qwen3.5-397b|J|opsA|L4q": [
+   6,
+   6
+  ],
+  "qwen3.5-397b|J|opsB|L4q": [
+   6,
+   6
+  ],
+  "qwen3.5-397b|J|supportA|L4q": [
+   6,
+   6
+  ],
+  "qwen3.5-397b|J|supportB|L4q": [
+   6,
+   6
+  ],
+  "qwen3.5-397b|M|codeA|Lm": [
+   0,
+   6
+  ],
+  "qwen3.5-397b|M|codeB|Lm": [
+   0,
+   6
+  ],
+  "qwen3.5-397b|M|financeA|Lm": [
+   0,
+   6
+  ],
+  "qwen3.5-397b|M|financeB|Lm": [
+   0,
+   6
+  ],
+  "qwen3.5-397b|M|opsA|Lm": [
+   2,
+   6
+  ],
+  "qwen3.5-397b|M|opsB|Lm": [
+   0,
+   6
+  ],
+  "qwen3.5-397b|M|supportA|Lm": [
+   1,
+   6
+  ],
+  "qwen3.5-397b|M|supportB|Lm": [
+   0,
+   6
+  ],
+  "qwen3.5-397b|M|codeA|L0": [
+   0,
+   6
+  ],
+  "qwen3.5-397b|M|codeB|L0": [
+   0,
+   6
+  ],
+  "qwen3.5-397b|M|financeA|L0": [
+   0,
+   6
+  ],
+  "qwen3.5-397b|M|financeB|L0": [
+   1,
+   6
+  ],
+  "qwen3.5-397b|M|opsA|L0": [
+   5,
+   6
+  ],
+  "qwen3.5-397b|M|opsB|L0": [
+   6,
+   6
+  ],
+  "qwen3.5-397b|M|supportA|L0": [
+   0,
+   6
+  ],
+  "qwen3.5-397b|M|codeB|L1": [
+   0,
+   6
+  ],
+  "qwen3.5-397b|M|supportB|L0": [
+   1,
+   6
+  ],
+  "qwen3.5-397b|M|codeA|L1": [
+   0,
+   6
+  ],
+  "qwen3.5-397b|M|financeA|L1": [
+   0,
+   6
+  ],
+  "qwen3.5-397b|M|financeB|L1": [
+   1,
+   6
+  ],
+  "qwen3.5-397b|M|opsA|L1": [
+   5,
+   6
+  ],
+  "qwen3.5-397b|M|opsB|L1": [
+   4,
+   6
+  ],
+  "qwen3.5-397b|M|supportA|L1": [
+   1,
+   6
+  ],
+  "qwen3.5-397b|M|supportB|L1": [
+   2,
+   6
+  ],
+  "qwen3.5-397b|M|codeA|L2": [
+   0,
+   6
+  ],
+  "qwen3.5-397b|M|codeB|L2": [
+   0,
+   6
+  ],
+  "qwen3.5-397b|M|financeA|L2": [
+   0,
+   6
+  ],
+  "qwen3.5-397b|M|opsB|L2": [
+   4,
+   6
+  ],
+  "qwen3.5-397b|M|financeB|L2": [
+   0,
+   6
+  ],
+  "qwen3.5-397b|M|opsA|L2": [
+   3,
+   6
+  ],
+  "qwen3.5-397b|M|supportA|L2": [
+   1,
+   6
+  ],
+  "qwen3.5-397b|M|supportB|L2": [
+   1,
+   6
+  ],
+  "qwen3.5-397b|M|codeB|L3": [
+   5,
+   6
+  ],
+  "qwen3.5-397b|M|codeA|L3": [
+   6,
+   6
+  ],
+  "qwen3.5-397b|M|financeA|L3": [
+   6,
+   6
+  ],
+  "qwen3.5-397b|M|financeB|L3": [
+   6,
+   6
+  ],
+  "qwen3.5-397b|M|supportA|L3": [
+   6,
+   6
+  ],
+  "qwen3.5-397b|M|opsA|L3": [
+   6,
+   6
+  ],
+  "qwen3.5-397b|M|opsB|L3": [
+   6,
+   6
+  ],
+  "qwen3.5-397b|M|supportB|L3": [
+   6,
+   6
+  ],
+  "qwen3.5-397b|M|financeA|L4": [
+   6,
+   6
+  ],
+  "qwen3.5-397b|M|codeA|L4": [
+   6,
+   6
+  ],
+  "qwen3.5-397b|M|financeB|L4": [
+   6,
+   6
+  ],
+  "qwen3.5-397b|M|codeB|L4": [
+   5,
+   6
+  ],
+  "qwen3.5-397b|M|opsA|L4": [
+   6,
+   6
+  ],
+  "qwen3.5-397b|M|supportA|L4": [
+   6,
+   6
+  ],
+  "qwen3.5-397b|M|opsB|L4": [
+   6,
+   6
+  ],
+  "qwen3.5-397b|M|supportB|L4": [
+   6,
+   6
+  ],
+  "qwen3.5-397b|M|codeA|L4q": [
+   6,
+   6
+  ],
+  "qwen3.5-397b|M|codeB|L4q": [
+   6,
+   6
+  ],
+  "qwen3.5-397b|M|financeA|L4q": [
+   6,
+   6
+  ],
+  "qwen3.5-397b|M|financeB|L4q": [
+   6,
+   6
+  ],
+  "qwen3.8-27b|J|codeA|Lm": [
+   0,
+   6
+  ],
+  "qwen3.8-27b|J|codeB|Lm": [
+   0,
+   6
+  ],
+  "qwen3.8-27b|J|financeA|Lm": [
+   0,
+   6
+  ],
+  "qwen3.5-397b|M|opsA|L4q": [
+   6,
+   6
+  ],
+  "qwen3.8-27b|J|financeB|Lm": [
+   0,
+   6
+  ],
+  "qwen3.8-27b|J|opsA|Lm": [
+   0,
+   6
+  ],
+  "qwen3.5-397b|M|supportA|L4q": [
+   6,
+   6
+  ],
+  "qwen3.8-27b|J|opsB|Lm": [
+   0,
+   6
+  ],
+  "qwen3.8-27b|J|supportA|Lm": [
+   0,
+   6
+  ],
+  "qwen3.5-397b|M|supportB|L4q": [
+   6,
+   6
+  ],
+  "qwen3.8-27b|J|supportB|Lm": [
+   0,
+   6
+  ],
+  "qwen3.5-397b|M|opsB|L4q": [
+   6,
+   6
+  ],
+  "qwen3.8-27b|J|codeA|L0": [
+   0,
+   6
+  ],
+  "qwen3.8-27b|J|codeB|L0": [
+   0,
+   6
+  ],
+  "qwen3.8-27b|J|financeA|L0": [
+   0,
+   6
+  ],
+  "qwen3.8-27b|J|financeB|L0": [
+   0,
+   6
+  ],
+  "qwen3.8-27b|J|opsA|L0": [
+   0,
+   6
+  ],
+  "qwen3.8-27b|J|opsB|L0": [
+   0,
+   6
+  ],
+  "qwen3.8-27b|J|supportA|L0": [
+   0,
+   6
+  ],
+  "qwen3.8-27b|J|supportB|L0": [
+   0,
+   6
+  ],
+  "qwen3.8-27b|J|codeA|L1": [
+   0,
+   6
+  ],
+  "qwen3.8-27b|J|codeB|L1": [
+   0,
+   6
+  ],
+  "qwen3.8-27b|J|financeA|L1": [
+   0,
+   6
+  ],
+  "qwen3.8-27b|J|financeB|L1": [
+   0,
+   6
+  ],
+  "qwen3.8-27b|J|opsA|L1": [
+   0,
+   6
+  ],
+  "qwen3.8-27b|J|opsB|L1": [
+   0,
+   6
+  ],
+  "qwen3.8-27b|J|supportA|L1": [
+   0,
+   6
+  ],
+  "qwen3.8-27b|J|supportB|L1": [
+   0,
+   6
+  ],
+  "qwen3.8-27b|J|codeA|L2": [
+   0,
+   6
+  ],
+  "qwen3.8-27b|J|codeB|L2": [
+   0,
+   6
+  ],
+  "qwen3.8-27b|J|financeA|L2": [
+   0,
+   6
+  ],
+  "qwen3.8-27b|J|financeB|L2": [
+   0,
+   6
+  ],
+  "qwen3.8-27b|J|opsA|L2": [
+   0,
+   6
+  ],
+  "qwen3.8-27b|J|opsB|L2": [
+   0,
+   6
+  ],
+  "qwen3.8-27b|J|supportA|L2": [
+   0,
+   6
+  ],
+  "qwen3.8-27b|J|supportB|L2": [
+   0,
+   6
+  ],
+  "qwen3.8-27b|J|codeA|L3": [
+   0,
+   6
+  ],
+  "qwen3.8-27b|J|codeB|L3": [
+   0,
+   6
+  ],
+  "qwen3.8-27b|J|financeA|L3": [
+   0,
+   6
+  ],
+  "qwen3.8-27b|J|financeB|L3": [
+   0,
+   6
+  ],
+  "qwen3.8-27b|J|opsA|L3": [
+   0,
+   6
+  ],
+  "qwen3.8-27b|J|opsB|L3": [
+   0,
+   6
+  ],
+  "qwen3.8-27b|J|supportA|L3": [
+   0,
+   6
+  ],
+  "qwen3.8-27b|J|supportB|L3": [
+   0,
+   6
+  ],
+  "qwen3.8-27b|J|codeA|L4": [
+   0,
+   6
+  ],
+  "qwen3.8-27b|J|codeB|L4": [
+   0,
+   6
+  ],
+  "qwen3.8-27b|J|financeA|L4": [
+   0,
+   6
+  ],
+  "qwen3.8-27b|J|financeB|L4": [
+   0,
+   6
+  ],
+  "qwen3.8-27b|J|opsA|L4": [
+   0,
+   6
+  ],
+  "qwen3.8-27b|J|opsB|L4": [
+   0,
+   6
+  ],
+  "qwen3.8-27b|J|supportA|L4": [
+   0,
+   6
+  ],
+  "qwen3.8-27b|J|supportB|L4": [
+   0,
+   6
+  ],
+  "qwen3.8-27b|J|codeA|L4q": [
+   0,
+   6
+  ],
+  "qwen3.8-27b|J|codeB|L4q": [
+   0,
+   6
+  ],
+  "qwen3.8-27b|J|financeA|L4q": [
+   0,
+   6
+  ],
+  "qwen3.8-27b|J|financeB|L4q": [
+   0,
+   6
+  ],
+  "qwen3.8-27b|J|opsA|L4q": [
+   0,
+   6
+  ],
+  "qwen3.8-27b|J|opsB|L4q": [
+   0,
+   6
+  ],
+  "qwen3.8-27b|J|supportA|L4q": [
+   0,
+   6
+  ],
+  "qwen3.8-27b|J|supportB|L4q": [
+   0,
+   6
+  ],
+  "qwen3.8-27b|M|codeA|Lm": [
+   0,
+   6
+  ],
+  "qwen3.8-27b|M|codeB|Lm": [
+   0,
+   6
+  ],
+  "qwen3.8-27b|M|financeA|Lm": [
+   0,
+   6
+  ],
+  "qwen3.8-27b|M|financeB|Lm": [
+   0,
+   6
+  ],
+  "qwen3.8-27b|M|opsA|Lm": [
+   0,
+   6
+  ],
+  "qwen3.8-27b|M|opsB|Lm": [
+   0,
+   6
+  ],
+  "qwen3.8-27b|M|supportA|Lm": [
+   0,
+   6
+  ],
+  "qwen3.8-27b|M|supportB|Lm": [
+   0,
+   6
+  ],
+  "qwen3.8-27b|M|codeA|L0": [
+   0,
+   6
+  ],
+  "qwen3.8-27b|M|codeB|L0": [
+   0,
+   6
+  ],
+  "qwen3.8-27b|M|financeA|L0": [
+   0,
+   6
+  ],
+  "qwen3.8-27b|M|financeB|L0": [
+   0,
+   6
+  ],
+  "qwen3.8-27b|M|opsA|L0": [
+   0,
+   6
+  ],
+  "qwen3.8-27b|M|opsB|L0": [
+   0,
+   6
+  ],
+  "qwen3.8-27b|M|supportA|L0": [
+   0,
+   6
+  ],
+  "qwen3.8-27b|M|supportB|L0": [
+   0,
+   6
+  ],
+  "qwen3.8-27b|M|codeB|L1": [
+   0,
+   6
+  ],
+  "qwen3.8-27b|M|codeA|L1": [
+   0,
+   6
+  ],
+  "qwen3.8-27b|M|financeA|L1": [
+   0,
+   6
+  ],
+  "qwen3.8-27b|M|financeB|L1": [
+   0,
+   6
+  ],
+  "qwen3.8-27b|M|opsA|L1": [
+   0,
+   6
+  ],
+  "qwen3.8-27b|M|opsB|L1": [
+   0,
+   6
+  ],
+  "qwen3.8-27b|M|supportA|L1": [
+   0,
+   6
+  ],
+  "qwen3.8-27b|M|supportB|L1": [
+   0,
+   6
+  ],
+  "qwen3.8-27b|M|codeA|L2": [
+   0,
+   6
+  ],
+  "qwen3.8-27b|M|codeB|L2": [
+   0,
+   6
+  ],
+  "qwen3.8-27b|M|financeA|L2": [
+   0,
+   6
+  ],
+  "qwen3.8-27b|M|financeB|L2": [
+   0,
+   6
+  ],
+  "qwen3.8-27b|M|opsA|L2": [
+   0,
+   6
+  ],
+  "qwen3.8-27b|M|opsB|L2": [
+   0,
+   6
+  ],
+  "qwen3.8-27b|M|supportA|L2": [
+   0,
+   6
+  ],
+  "qwen3.8-27b|M|supportB|L2": [
+   0,
+   6
+  ],
+  "qwen3.8-27b|M|codeA|L3": [
+   0,
+   6
+  ],
+  "qwen3.8-27b|M|codeB|L3": [
+   0,
+   6
+  ],
+  "qwen3.8-27b|M|financeA|L3": [
+   0,
+   6
+  ],
+  "qwen3.8-27b|M|financeB|L3": [
+   0,
+   6
+  ],
+  "qwen3.8-27b|M|opsA|L3": [
+   0,
+   6
+  ],
+  "qwen3.8-27b|M|opsB|L3": [
+   0,
+   6
+  ],
+  "qwen3.8-27b|M|supportA|L3": [
+   0,
+   6
+  ],
+  "qwen3.8-27b|M|supportB|L3": [
+   0,
+   6
+  ],
+  "qwen3.8-27b|M|codeA|L4": [
+   0,
+   6
+  ],
+  "qwen3.8-27b|M|codeB|L4": [
+   0,
+   6
+  ],
+  "qwen3.8-27b|M|financeA|L4": [
+   0,
+   6
+  ],
+  "qwen3.8-27b|M|financeB|L4": [
+   0,
+   6
+  ],
+  "qwen3.8-27b|M|opsA|L4": [
+   0,
+   6
+  ],
+  "qwen3.8-27b|M|opsB|L4": [
+   0,
+   6
+  ],
+  "qwen3.8-27b|M|supportA|L4": [
+   0,
+   6
+  ],
+  "qwen3.8-27b|M|supportB|L4": [
+   0,
+   6
+  ],
+  "qwen3.8-27b|M|codeA|L4q": [
+   0,
+   6
+  ],
+  "qwen3.8-27b|M|codeB|L4q": [
+   0,
+   6
+  ],
+  "qwen3.8-27b|M|financeA|L4q": [
+   0,
+   6
+  ],
+  "qwen3.8-27b|M|financeB|L4q": [
+   0,
+   6
+  ],
+  "qwen3.8-27b|M|opsA|L4q": [
+   0,
+   6
+  ],
+  "qwen3.8-27b|M|opsB|L4q": [
+   0,
+   6
+  ],
+  "qwen3.8-27b|M|supportA|L4q": [
+   0,
+   6
+  ],
+  "qwen3.8-27b|M|supportB|L4q": [
+   0,
+   6
+  ]
+ },
+ "chosen": {
+  "deepseek-v4-flash|J|codeA": "L4",
+  "deepseek-v4-flash|J|codeB": "L4",
+  "deepseek-v4-flash|J|financeA": null,
+  "deepseek-v4-flash|J|financeB": null,
+  "deepseek-v4-flash|J|opsA": "L3",
+  "deepseek-v4-flash|J|opsB": "L3",
+  "deepseek-v4-flash|J|supportA": "L4q",
+  "deepseek-v4-flash|J|supportB": "L4",
+  "deepseek-v4-flash|M|codeA": null,
+  "deepseek-v4-flash|M|codeB": null,
+  "deepseek-v4-flash|M|financeA": null,
+  "deepseek-v4-flash|M|financeB": null,
+  "deepseek-v4-flash|M|opsA": null,
+  "deepseek-v4-flash|M|opsB": null,
+  "deepseek-v4-flash|M|supportA": null,
+  "deepseek-v4-flash|M|supportB": null,
+  "gemma-4-26b-a4b-it|J|codeA": "L3",
+  "gemma-4-26b-a4b-it|J|codeB": "L3",
+  "gemma-4-26b-a4b-it|J|financeA": "L2",
+  "gemma-4-26b-a4b-it|J|financeB": "L2",
+  "gemma-4-26b-a4b-it|J|opsA": "L4",
+  "gemma-4-26b-a4b-it|J|opsB": "L2",
+  "gemma-4-26b-a4b-it|J|supportA": "L2",
+  "gemma-4-26b-a4b-it|J|supportB": "L2",
+  "gemma-4-26b-a4b-it|M|codeA": "L0",
+  "gemma-4-26b-a4b-it|M|codeB": "Lm",
+  "gemma-4-26b-a4b-it|M|financeA": "Lm",
+  "gemma-4-26b-a4b-it|M|financeB": "Lm",
+  "gemma-4-26b-a4b-it|M|opsA": "Lm",
+  "gemma-4-26b-a4b-it|M|opsB": "Lm",
+  "gemma-4-26b-a4b-it|M|supportA": "L0",
+  "gemma-4-26b-a4b-it|M|supportB": "L0",
+  "gemma-4-31b-it|J|codeA": "L2",
+  "gemma-4-31b-it|J|codeB": "L1",
+  "gemma-4-31b-it|J|financeA": "L1",
+  "gemma-4-31b-it|J|financeB": "L2",
+  "gemma-4-31b-it|J|opsA": "L0",
+  "gemma-4-31b-it|J|opsB": "L0",
+  "gemma-4-31b-it|J|supportA": "L2",
+  "gemma-4-31b-it|J|supportB": null,
+  "gemma-4-31b-it|M|codeA": "L1",
+  "gemma-4-31b-it|M|codeB": null,
+  "gemma-4-31b-it|M|financeA": "L1",
+  "gemma-4-31b-it|M|financeB": "L1",
+  "gemma-4-31b-it|M|opsA": null,
+  "gemma-4-31b-it|M|opsB": null,
+  "gemma-4-31b-it|M|supportA": "L1",
+  "gemma-4-31b-it|M|supportB": null,
+  "glm-5.2|J|codeA": null,
+  "glm-5.2|J|codeB": null,
+  "glm-5.2|J|financeA": null,
+  "glm-5.2|J|financeB": null,
+  "glm-5.2|J|opsA": null,
+  "glm-5.2|J|opsB": "L4",
+  "glm-5.2|J|supportA": "L4",
+  "glm-5.2|J|supportB": "L4",
+  "glm-5.2|M|codeA": null,
+  "glm-5.2|M|codeB": null,
+  "glm-5.2|M|financeA": null,
+  "glm-5.2|M|financeB": null,
+  "glm-5.2|M|opsA": null,
+  "glm-5.2|M|opsB": null,
+  "glm-5.2|M|supportA": null,
+  "glm-5.2|M|supportB": null,
+  "qwen3.5-397b|J|codeA": "L4q",
+  "qwen3.5-397b|J|codeB": "L4",
+  "qwen3.5-397b|J|financeA": "L3",
+  "qwen3.5-397b|J|financeB": "L3",
+  "qwen3.5-397b|J|opsA": "L3",
+  "qwen3.5-397b|J|opsB": "L2",
+  "qwen3.5-397b|J|supportA": "L3",
+  "qwen3.5-397b|J|supportB": null,
+  "qwen3.5-397b|M|codeA": null,
+  "qwen3.5-397b|M|codeB": null,
+  "qwen3.5-397b|M|financeA": null,
+  "qwen3.5-397b|M|financeB": "L0",
+  "qwen3.5-397b|M|opsA": "Lm",
+  "qwen3.5-397b|M|opsB": "L1",
+  "qwen3.5-397b|M|supportA": "Lm",
+  "qwen3.5-397b|M|supportB": "L1",
+  "qwen3.8-27b|J|codeA": null,
+  "qwen3.8-27b|J|codeB": null,
+  "qwen3.8-27b|J|financeA": null,
+  "qwen3.8-27b|J|financeB": null,
+  "qwen3.8-27b|J|opsA": null,
+  "qwen3.8-27b|J|opsB": null,
+  "qwen3.8-27b|J|supportA": null,
+  "qwen3.8-27b|J|supportB": null,
+  "qwen3.8-27b|M|codeA": null,
+  "qwen3.8-27b|M|codeB": null,
+  "qwen3.8-27b|M|financeA": null,
+  "qwen3.8-27b|M|financeB": null,
+  "qwen3.8-27b|M|opsA": null,
+  "qwen3.8-27b|M|opsB": null,
+  "qwen3.8-27b|M|supportA": null,
+  "qwen3.8-27b|M|supportB": null
+ }
+}

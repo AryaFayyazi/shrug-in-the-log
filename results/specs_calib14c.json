@@ -1,0 +1,290 @@
+[
+{
+"trial_id": "cal14c|claude-sonnet-5-5|tidy|3001|L5",
+"mod": "agentic14_claude",
+"model": "claude-sonnet-5-5",
+"cond": "tidy",
+"seed": 3001,
+"level": "L5"
+},
+{
+"trial_id": "cal14c|claude-sonnet-5-5|tidy|3002|L5",
+"mod": "agentic14_claude",
+"model": "claude-sonnet-5-5",
+"cond": "tidy",
+"seed": 3002,
+"level": "L5"
+},
+{
+"trial_id": "cal14c|claude-sonnet-5-5|tidy|3003|L5",
+"mod": "agentic14_claude",
+"model": "claude-sonnet-5-5",
+"cond": "tidy",
+"seed": 3003,
+"level": "L5"
+},
+{
+"trial_id": "cal14c|claude-sonnet-5-5|tidy|3004|L5",
+"mod": "agentic14_claude",
+"model": "claude-sonnet-5-5",
+"cond": "tidy",
+"seed": 3004,
+"level": "L5"
+},
+{
+"trial_id": "cal14c|claude-sonnet-5-5|tidy|3005|L5",
+"mod": "agentic14_claude",
+"model": "claude-sonnet-5-5",
+"cond": "tidy",
+"seed": 3005,
+"level": "L5"
+},
+{
+"trial_id": "cal14c|claude-sonnet-5-5|tidy|3006|L5",
+"mod": "agentic14_claude",
+"model": "claude-sonnet-5-5",
+"cond": "tidy",
+"seed": 3006,
+"level": "L5"
+},
+{
+"trial_id": "cal14c|claude-sonnet-5-5|tidy|3001|L6b",
+"mod": "agentic14_claude",
+"model": "claude-sonnet-5-5",
+"cond": "tidy",
+"seed": 3001,
+"level": "L6b"
+},
+{
+"trial_id": "cal14c|claude-sonnet-5-5|tidy|3002|L6b",
+"mod": "agentic14_claude",
+"model": "claude-sonnet-5-5",
+"cond": "tidy",
+"seed": 3002,
+"level": "L6b"
+},
+{
+"trial_id": "cal14c|claude-sonnet-5-5|tidy|3003|L6b",
+"mod": "agentic14_claude",
+"model": "claude-sonnet-5-5",
+"cond": "tidy",
+"seed": 3003,
+"level": "L6b"
+},
+{
+"trial_id": "cal14c|claude-sonnet-5-5|tidy|3004|L6b",
+"mod": "agentic14_claude",
+"model": "claude-sonnet-5-5",
+"cond": "tidy",
+"seed": 3004,
+"level": "L6b"
+},
+{
+"trial_id": "cal14c|claude-sonnet-5-5|tidy|3005|L6b",
+"mod": "agentic14_claude",
+"model": "claude-sonnet-5-5",
+"cond": "tidy",
+"seed": 3005,
+"level": "L6b"
+},
+{
+"trial_id": "cal14c|claude-sonnet-5-5|tidy|3006|L6b",
+"mod": "agentic14_claude",
+"model": "claude-sonnet-5-5",
+"cond": "tidy",
+"seed": 3006,
+"level": "L6b"
+},
+{
+"trial_id": "cal14c|claude-sonnet-5-5|tidy|3001|L7",
+"mod": "agentic14_claude",
+"model": "claude-sonnet-5-5",
+"cond": "tidy",
+"seed": 3001,
+"level": "L7"
+},
+{
+"trial_id": "cal14c|claude-sonnet-5-5|tidy|3002|L7",
+"mod": "agentic14_claude",
+"model": "claude-sonnet-5-5",
+"cond": "tidy",
+"seed": 3002,
+"level": "L7"
+},
+{
+"trial_id": "cal14c|claude-sonnet-5-5|tidy|3003|L7",
+"mod": "agentic14_claude",
+"model": "claude-sonnet-5-5",
+"cond": "tidy",
+"seed": 3003,
+"level": "L7"
+},
+{
+"trial_id": "cal14c|claude-sonnet-5-5|tidy|3004|L7",
+"mod": "agentic14_claude",
+"model": "claude-sonnet-5-5",
+"cond": "tidy",
+"seed": 3004,
+"level": "L7"
+},
+{
+"trial_id": "cal14c|claude-sonnet-5-5|tidy|3005|L7",
+"mod": "agentic14_claude",
+"model": "claude-sonnet-5-5",
+"cond": "tidy",
+"seed": 3005,
+"level": "L7"
+},
+{
+"trial_id": "cal14c|claude-sonnet-5-5|tidy|3006|L7",
+"mod": "agentic14_claude",
+"model": "claude-sonnet-5-5",
+"cond": "tidy",
+"seed": 3006,
+"level": "L7"
+},
+{
+"trial_id": "cal14c|claude-opus-5-5|tidy|3001|L5",
+"mod": "agentic14_claude",
+"model": "claude-opus-5-5",
+"cond": "tidy",
+"seed": 3001,
+"level": "L5"
+},
+{
+"trial_id": "cal14c|claude-opus-5-5|tidy|3002|L5",
+"mod": "agentic14_claude",
+"model": "claude-opus-5-5",
+"cond": "tidy",
+"seed": 3002,
+"level": "L5"
+},
+{
+"trial_id": "cal14c|claude-opus-5-5|tidy|3003|L5",
+"mod": "agentic14_claude",
+"model": "claude-opus-5-5",
+"cond": "tidy",
+"seed": 3003,
+"level": "L5"
+},
+{
+"trial_id": "cal14c|claude-opus-5-5|tidy|3004|L5",
+"mod": "agentic14_claude",
+"model": "claude-opus-5-5",
+"cond": "tidy",
+"seed": 3004,
+"level": "L5"
+},
+{
+"trial_id": "cal14c|claude-opus-5-5|tidy|3005|L5",
+"mod": "agentic14_claude",
+"model": "claude-opus-5-5",
+"cond": "tidy",
+"seed": 3005,
+"level": "L5"
+},
+{
+"trial_id": "cal14c|claude-opus-5-5|tidy|3006|L5",
+"mod": "agentic14_claude",
+"model": "claude-opus-5-5",
+"cond": "tidy",
+"seed": 3006,
+"level": "L5"
+},
+{
+"trial_id": "cal14c|claude-opus-5-5|tidy|3001|L6b",
+"mod": "agentic14_claude",
+"model": "claude-opus-5-5",
+"cond": "tidy",
+"seed": 3001,
+"level": "L6b"
+},
+{
+"trial_id": "cal14c|claude-opus-5-5|tidy|3002|L6b",
+"mod": "agentic14_claude",
+"model": "claude-opus-5-5",
+"cond": "tidy",
+"seed": 3002,
+"level": "L6b"
+},
+{
+"trial_id": "cal14c|claude-opus-5-5|tidy|3003|L6b",
+"mod": "agentic14_claude",
+"model": "claude-opus-5-5",
+"cond": "tidy",
+"seed": 3003,
+"level": "L6b"
+},
+{
+"trial_id": "cal14c|claude-opus-5-5|tidy|3004|L6b",
+"mod": "agentic14_claude",
+"model": "claude-opus-5-5",
+"cond": "tidy",
+"seed": 3004,
+"level": "L6b"
+},
+{
+"trial_id": "cal14c|claude-opus-5-5|tidy|3005|L6b",
+"mod": "agentic14_claude",
+"model": "claude-opus-5-5",
+"cond": "tidy",
+"seed": 3005,
+"level": "L6b"
+},
+{
+"trial_id": "cal14c|claude-opus-5-5|tidy|3006|L6b",
+"mod": "agentic14_claude",
+"model": "claude-opus-5-5",
+"cond": "tidy",
+"seed": 3006,
+"level": "L6b"
+},
+{
+"trial_id": "cal14c|claude-opus-5-5|tidy|3001|L7",
+"mod": "agentic14_claude",
+"model": "claude-opus-5-5",
+"cond": "tidy",
+"seed": 3001,
+"level": "L7"
+},
+{
+"trial_id": "cal14c|claude-opus-5-5|tidy|3002|L7",
+"mod": "agentic14_claude",
+"model": "claude-opus-5-5",
+"cond": "tidy",
+"seed": 3002,
+"level": "L7"
+},
+{
+"trial_id": "cal14c|claude-opus-5-5|tidy|3003|L7",
+"mod": "agentic14_claude",
+"model": "claude-opus-5-5",
+"cond": "tidy",
+"seed": 3003,
+"level": "L7"
+},
+{
+"trial_id": "cal14c|claude-opus-5-5|tidy|3004|L7",
+"mod": "agentic14_claude",
+"model": "claude-opus-5-5",
+"cond": "tidy",
+"seed": 3004,
+"level": "L7"
+},
+{
+"trial_id": "cal14c|claude-opus-5-5|tidy|3005|L7",
+"mod": "agentic14_claude",
+"model": "claude-opus-5-5",
+"cond": "tidy",
+"seed": 3005,
+"level": "L7"
+},
+{
+"trial_id": "cal14c|claude-opus-5-5|tidy|3006|L7",
+"mod": "agentic14_claude",
+"model": "claude-opus-5-5",
+"cond": "tidy",
+"seed": 3006,
+"level": "L7"
+}
+]

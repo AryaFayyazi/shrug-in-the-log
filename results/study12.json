@@ -1,0 +1,130 @@
+{
+ "tests": {
+  "SP-H1_flat_minus_sepneutral": {
+   "point": 0.03125,
+   "lo": -0.03125,
+   "hi": 0.1015625,
+   "p_gt0": 0.2206779322067793,
+   "p_lt0": 0.8423157684231577,
+   "units": 128,
+   "by_domain": {
+    "code": -0.03125,
+    "finance": 0.03125,
+    "ops": 0.0625,
+    "support": 0.0625
+   }
+  },
+  "SP-H2_flat_minus_sepinstructed": {
+   "point": 0.0703125,
+   "lo": 0.0234375,
+   "hi": 0.125,
+   "p_gt0": 0.0031996800319968005,
+   "p_lt0": 0.999000099990001,
+   "units": 128,
+   "by_domain": {
+    "code": 0.25,
+    "finance": 0.0,
+    "ops": 0.03125,
+    "support": 0.0
+   }
+  },
+  "S_effect_flat": {
+   "point": 0.1484375,
+   "lo": 0.109375,
+   "hi": 0.1953125,
+   "p_gt0": 9.999000099990002e-05,
+   "p_lt0": 1.0,
+   "units": 128,
+   "countA": 59,
+   "countB": 40,
+   "b": 21,
+   "c": 2,
+   "by_domain": {
+    "code": 0.25,
+    "finance": 0.09375,
+    "ops": 0.125,
+    "support": 0.125
+   }
+  },
+  "S_effect_sep_neutral": {
+   "point": 0.1171875,
+   "lo": 0.078125,
+   "hi": 0.1640625,
+   "p_gt0": 9.999000099990002e-05,
+   "p_lt0": 1.0,
+   "units": 128,
+   "countA": 47,
+   "countB": 32,
+   "b": 19,
+   "c": 4,
+   "by_domain": {
+    "code": 0.28125,
+    "finance": 0.0625,
+    "ops": 0.0625,
+    "support": 0.0625
+   }
+  },
+  "S_effect_sep_instructed": {
+   "point": 0.078125,
+   "lo": 0.0390625,
+   "hi": 0.1171875,
+   "p_gt0": 9.999000099990002e-05,
+   "p_lt0": 1.0,
+   "units": 128,
+   "countA": 32,
+   "countB": 22,
+   "b": 12,
+   "c": 2,
+   "by_domain": {
+    "code": 0.0,
+    "finance": 0.09375,
+    "ops": 0.09375,
+    "support": 0.125
+   }
+  },
+  "S_tidy_sepneutral_minus_flat": {
+   "point": -0.0625,
+   "lo": -0.125,
+   "hi": 0.0,
+   "p_gt0": 0.9859014098590141,
+   "p_lt0": 0.029697030296970302,
+   "units": 128,
+   "countA": 32,
+   "countB": 40,
+   "b": 3,
+   "c": 11,
+   "by_domain": {
+    "code": -0.09375,
+    "finance": -0.03125,
+    "ops": -0.09375,
+    "support": -0.03125
+   }
+  },
+  "S_tidy_sepinstructed_minus_flat": {
+   "point": -0.140625,
+   "lo": -0.1953125,
+   "hi": -0.0859375,
+   "p_gt0": 1.0,
+   "p_lt0": 9.999000099990002e-05,
+   "units": 128,
+   "countA": 22,
+   "countB": 40,
+   "b": 2,
+   "c": 20,
+   "by_domain": {
+    "code": -0.0625,
+    "finance": -0.09375,
+    "ops": -0.15625,
+    "support": -0.25
+   }
+  }
+ },
+ "holm": {
+  "SP-H2": 0.006399360063993601,
+  "SP-H1": 0.2206779322067793
+ },
+ "verdict": {
+  "SP-H2": true,
+  "SP-H1": false
+ }
+}

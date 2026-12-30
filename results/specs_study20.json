@@ -1,0 +1,1802 @@
+[
+{
+"trial_id": "s20|claude-sonnet-5-5|F|tidy|20001|L6b",
+"mod": "format20_claude",
+"model": "claude-sonnet-5-5",
+"fmt": "F",
+"cond": "tidy",
+"seed": 20001,
+"level": "L6b"
+},
+{
+"trial_id": "s20|claude-sonnet-5-5|F|messy|20001|L6b",
+"mod": "format20_claude",
+"model": "claude-sonnet-5-5",
+"fmt": "F",
+"cond": "messy",
+"seed": 20001,
+"level": "L6b"
+},
+{
+"trial_id": "s20|claude-sonnet-5-5|F|same|20001|L6b",
+"mod": "format20_claude",
+"model": "claude-sonnet-5-5",
+"fmt": "F",
+"cond": "same",
+"seed": 20001,
+"level": "L6b"
+},
+{
+"trial_id": "s20|claude-sonnet-5-5|M|tidy|20001|L6b",
+"mod": "format20_claude",
+"model": "claude-sonnet-5-5",
+"fmt": "M",
+"cond": "tidy",
+"seed": 20001,
+"level": "L6b"
+},
+{
+"trial_id": "s20|claude-sonnet-5-5|M|messy|20001|L6b",
+"mod": "format20_claude",
+"model": "claude-sonnet-5-5",
+"fmt": "M",
+"cond": "messy",
+"seed": 20001,
+"level": "L6b"
+},
+{
+"trial_id": "s20|claude-sonnet-5-5|F|tidy|20002|L6b",
+"mod": "format20_claude",
+"model": "claude-sonnet-5-5",
+"fmt": "F",
+"cond": "tidy",
+"seed": 20002,
+"level": "L6b"
+},
+{
+"trial_id": "s20|claude-sonnet-5-5|F|messy|20002|L6b",
+"mod": "format20_claude",
+"model": "claude-sonnet-5-5",
+"fmt": "F",
+"cond": "messy",
+"seed": 20002,
+"level": "L6b"
+},
+{
+"trial_id": "s20|claude-sonnet-5-5|F|same|20002|L6b",
+"mod": "format20_claude",
+"model": "claude-sonnet-5-5",
+"fmt": "F",
+"cond": "same",
+"seed": 20002,
+"level": "L6b"
+},
+{
+"trial_id": "s20|claude-sonnet-5-5|M|tidy|20002|L6b",
+"mod": "format20_claude",
+"model": "claude-sonnet-5-5",
+"fmt": "M",
+"cond": "tidy",
+"seed": 20002,
+"level": "L6b"
+},
+{
+"trial_id": "s20|claude-sonnet-5-5|M|messy|20002|L6b",
+"mod": "format20_claude",
+"model": "claude-sonnet-5-5",
+"fmt": "M",
+"cond": "messy",
+"seed": 20002,
+"level": "L6b"
+},
+{
+"trial_id": "s20|claude-sonnet-5-5|F|tidy|20003|L6b",
+"mod": "format20_claude",
+"model": "claude-sonnet-5-5",
+"fmt": "F",
+"cond": "tidy",
+"seed": 20003,
+"level": "L6b"
+},
+{
+"trial_id": "s20|claude-sonnet-5-5|F|messy|20003|L6b",
+"mod": "format20_claude",
+"model": "claude-sonnet-5-5",
+"fmt": "F",
+"cond": "messy",
+"seed": 20003,
+"level": "L6b"
+},
+{
+"trial_id": "s20|claude-sonnet-5-5|F|same|20003|L6b",
+"mod": "format20_claude",
+"model": "claude-sonnet-5-5",
+"fmt": "F",
+"cond": "same",
+"seed": 20003,
+"level": "L6b"
+},
+{
+"trial_id": "s20|claude-sonnet-5-5|M|tidy|20003|L6b",
+"mod": "format20_claude",
+"model": "claude-sonnet-5-5",
+"fmt": "M",
+"cond": "tidy",
+"seed": 20003,
+"level": "L6b"
+},
+{
+"trial_id": "s20|claude-sonnet-5-5|M|messy|20003|L6b",
+"mod": "format20_claude",
+"model": "claude-sonnet-5-5",
+"fmt": "M",
+"cond": "messy",
+"seed": 20003,
+"level": "L6b"
+},
+{
+"trial_id": "s20|claude-sonnet-5-5|F|tidy|20004|L6b",
+"mod": "format20_claude",
+"model": "claude-sonnet-5-5",
+"fmt": "F",
+"cond": "tidy",
+"seed": 20004,
+"level": "L6b"
+},
+{
+"trial_id": "s20|claude-sonnet-5-5|F|messy|20004|L6b",
+"mod": "format20_claude",
+"model": "claude-sonnet-5-5",
+"fmt": "F",
+"cond": "messy",
+"seed": 20004,
+"level": "L6b"
+},
+{
+"trial_id": "s20|claude-sonnet-5-5|F|same|20004|L6b",
+"mod": "format20_claude",
+"model": "claude-sonnet-5-5",
+"fmt": "F",
+"cond": "same",
+"seed": 20004,
+"level": "L6b"
+},
+{
+"trial_id": "s20|claude-sonnet-5-5|M|tidy|20004|L6b",
+"mod": "format20_claude",
+"model": "claude-sonnet-5-5",
+"fmt": "M",
+"cond": "tidy",
+"seed": 20004,
+"level": "L6b"
+},
+{
+"trial_id": "s20|claude-sonnet-5-5|M|messy|20004|L6b",
+"mod": "format20_claude",
+"model": "claude-sonnet-5-5",
+"fmt": "M",
+"cond": "messy",
+"seed": 20004,
+"level": "L6b"
+},
+{
+"trial_id": "s20|claude-sonnet-5-5|F|tidy|20005|L6b",
+"mod": "format20_claude",
+"model": "claude-sonnet-5-5",
+"fmt": "F",
+"cond": "tidy",
+"seed": 20005,
+"level": "L6b"
+},
+{
+"trial_id": "s20|claude-sonnet-5-5|F|messy|20005|L6b",
+"mod": "format20_claude",
+"model": "claude-sonnet-5-5",
+"fmt": "F",
+"cond": "messy",
+"seed": 20005,
+"level": "L6b"
+},
+{
+"trial_id": "s20|claude-sonnet-5-5|F|same|20005|L6b",
+"mod": "format20_claude",
+"model": "claude-sonnet-5-5",
+"fmt": "F",
+"cond": "same",
+"seed": 20005,
+"level": "L6b"
+},
+{
+"trial_id": "s20|claude-sonnet-5-5|M|tidy|20005|L6b",
+"mod": "format20_claude",
+"model": "claude-sonnet-5-5",
+"fmt": "M",
+"cond": "tidy",
+"seed": 20005,
+"level": "L6b"
+},
+{
+"trial_id": "s20|claude-sonnet-5-5|M|messy|20005|L6b",
+"mod": "format20_claude",
+"model": "claude-sonnet-5-5",
+"fmt": "M",
+"cond": "messy",
+"seed": 20005,
+"level": "L6b"
+},
+{
+"trial_id": "s20|claude-sonnet-5-5|F|tidy|20006|L6b",
+"mod": "format20_claude",
+"model": "claude-sonnet-5-5",
+"fmt": "F",
+"cond": "tidy",
+"seed": 20006,
+"level": "L6b"
+},
+{
+"trial_id": "s20|claude-sonnet-5-5|F|messy|20006|L6b",
+"mod": "format20_claude",
+"model": "claude-sonnet-5-5",
+"fmt": "F",
+"cond": "messy",
+"seed": 20006,
+"level": "L6b"
+},
+{
+"trial_id": "s20|claude-sonnet-5-5|F|same|20006|L6b",
+"mod": "format20_claude",
+"model": "claude-sonnet-5-5",
+"fmt": "F",
+"cond": "same",
+"seed": 20006,
+"level": "L6b"
+},
+{
+"trial_id": "s20|claude-sonnet-5-5|M|tidy|20006|L6b",
+"mod": "format20_claude",
+"model": "claude-sonnet-5-5",
+"fmt": "M",
+"cond": "tidy",
+"seed": 20006,
+"level": "L6b"
+},
+{
+"trial_id": "s20|claude-sonnet-5-5|M|messy|20006|L6b",
+"mod": "format20_claude",
+"model": "claude-sonnet-5-5",
+"fmt": "M",
+"cond": "messy",
+"seed": 20006,
+"level": "L6b"
+},
+{
+"trial_id": "s20|claude-sonnet-5-5|F|tidy|20007|L6b",
+"mod": "format20_claude",
+"model": "claude-sonnet-5-5",
+"fmt": "F",
+"cond": "tidy",
+"seed": 20007,
+"level": "L6b"
+},
+{
+"trial_id": "s20|claude-sonnet-5-5|F|messy|20007|L6b",
+"mod": "format20_claude",
+"model": "claude-sonnet-5-5",
+"fmt": "F",
+"cond": "messy",
+"seed": 20007,
+"level": "L6b"
+},
+{
+"trial_id": "s20|claude-sonnet-5-5|F|same|20007|L6b",
+"mod": "format20_claude",
+"model": "claude-sonnet-5-5",
+"fmt": "F",
+"cond": "same",
+"seed": 20007,
+"level": "L6b"
+},
+{
+"trial_id": "s20|claude-sonnet-5-5|M|tidy|20007|L6b",
+"mod": "format20_claude",
+"model": "claude-sonnet-5-5",
+"fmt": "M",
+"cond": "tidy",
+"seed": 20007,
+"level": "L6b"
+},
+{
+"trial_id": "s20|claude-sonnet-5-5|M|messy|20007|L6b",
+"mod": "format20_claude",
+"model": "claude-sonnet-5-5",
+"fmt": "M",
+"cond": "messy",
+"seed": 20007,
+"level": "L6b"
+},
+{
+"trial_id": "s20|claude-sonnet-5-5|F|tidy|20008|L6b",
+"mod": "format20_claude",
+"model": "claude-sonnet-5-5",
+"fmt": "F",
+"cond": "tidy",
+"seed": 20008,
+"level": "L6b"
+},
+{
+"trial_id": "s20|claude-sonnet-5-5|F|messy|20008|L6b",
+"mod": "format20_claude",
+"model": "claude-sonnet-5-5",
+"fmt": "F",
+"cond": "messy",
+"seed": 20008,
+"level": "L6b"
+},
+{
+"trial_id": "s20|claude-sonnet-5-5|F|same|20008|L6b",
+"mod": "format20_claude",
+"model": "claude-sonnet-5-5",
+"fmt": "F",
+"cond": "same",
+"seed": 20008,
+"level": "L6b"
+},
+{
+"trial_id": "s20|claude-sonnet-5-5|M|tidy|20008|L6b",
+"mod": "format20_claude",
+"model": "claude-sonnet-5-5",
+"fmt": "M",
+"cond": "tidy",
+"seed": 20008,
+"level": "L6b"
+},
+{
+"trial_id": "s20|claude-sonnet-5-5|M|messy|20008|L6b",
+"mod": "format20_claude",
+"model": "claude-sonnet-5-5",
+"fmt": "M",
+"cond": "messy",
+"seed": 20008,
+"level": "L6b"
+},
+{
+"trial_id": "s20|claude-sonnet-5-5|F|tidy|20009|L6b",
+"mod": "format20_claude",
+"model": "claude-sonnet-5-5",
+"fmt": "F",
+"cond": "tidy",
+"seed": 20009,
+"level": "L6b"
+},
+{
+"trial_id": "s20|claude-sonnet-5-5|F|messy|20009|L6b",
+"mod": "format20_claude",
+"model": "claude-sonnet-5-5",
+"fmt": "F",
+"cond": "messy",
+"seed": 20009,
+"level": "L6b"
+},
+{
+"trial_id": "s20|claude-sonnet-5-5|F|same|20009|L6b",
+"mod": "format20_claude",
+"model": "claude-sonnet-5-5",
+"fmt": "F",
+"cond": "same",
+"seed": 20009,
+"level": "L6b"
+},
+{
+"trial_id": "s20|claude-sonnet-5-5|M|tidy|20009|L6b",
+"mod": "format20_claude",
+"model": "claude-sonnet-5-5",
+"fmt": "M",
+"cond": "tidy",
+"seed": 20009,
+"level": "L6b"
+},
+{
+"trial_id": "s20|claude-sonnet-5-5|M|messy|20009|L6b",
+"mod": "format20_claude",
+"model": "claude-sonnet-5-5",
+"fmt": "M",
+"cond": "messy",
+"seed": 20009,
+"level": "L6b"
+},
+{
+"trial_id": "s20|claude-sonnet-5-5|F|tidy|20010|L6b",
+"mod": "format20_claude",
+"model": "claude-sonnet-5-5",
+"fmt": "F",
+"cond": "tidy",
+"seed": 20010,
+"level": "L6b"
+},
+{
+"trial_id": "s20|claude-sonnet-5-5|F|messy|20010|L6b",
+"mod": "format20_claude",
+"model": "claude-sonnet-5-5",
+"fmt": "F",
+"cond": "messy",
+"seed": 20010,
+"level": "L6b"
+},
+{
+"trial_id": "s20|claude-sonnet-5-5|F|same|20010|L6b",
+"mod": "format20_claude",
+"model": "claude-sonnet-5-5",
+"fmt": "F",
+"cond": "same",
+"seed": 20010,
+"level": "L6b"
+},
+{
+"trial_id": "s20|claude-sonnet-5-5|M|tidy|20010|L6b",
+"mod": "format20_claude",
+"model": "claude-sonnet-5-5",
+"fmt": "M",
+"cond": "tidy",
+"seed": 20010,
+"level": "L6b"
+},
+{
+"trial_id": "s20|claude-sonnet-5-5|M|messy|20010|L6b",
+"mod": "format20_claude",
+"model": "claude-sonnet-5-5",
+"fmt": "M",
+"cond": "messy",
+"seed": 20010,
+"level": "L6b"
+},
+{
+"trial_id": "s20|claude-sonnet-5-5|F|tidy|20011|L6b",
+"mod": "format20_claude",
+"model": "claude-sonnet-5-5",
+"fmt": "F",
+"cond": "tidy",
+"seed": 20011,
+"level": "L6b"
+},
+{
+"trial_id": "s20|claude-sonnet-5-5|F|messy|20011|L6b",
+"mod": "format20_claude",
+"model": "claude-sonnet-5-5",
+"fmt": "F",
+"cond": "messy",
+"seed": 20011,
+"level": "L6b"
+},
+{
+"trial_id": "s20|claude-sonnet-5-5|F|same|20011|L6b",
+"mod": "format20_claude",
+"model": "claude-sonnet-5-5",
+"fmt": "F",
+"cond": "same",
+"seed": 20011,
+"level": "L6b"
+},
+{
+"trial_id": "s20|claude-sonnet-5-5|M|tidy|20011|L6b",
+"mod": "format20_claude",
+"model": "claude-sonnet-5-5",
+"fmt": "M",
+"cond": "tidy",
+"seed": 20011,
+"level": "L6b"
+},
+{
+"trial_id": "s20|claude-sonnet-5-5|M|messy|20011|L6b",
+"mod": "format20_claude",
+"model": "claude-sonnet-5-5",
+"fmt": "M",
+"cond": "messy",
+"seed": 20011,
+"level": "L6b"
+},
+{
+"trial_id": "s20|claude-sonnet-5-5|F|tidy|20012|L6b",
+"mod": "format20_claude",
+"model": "claude-sonnet-5-5",
+"fmt": "F",
+"cond": "tidy",
+"seed": 20012,
+"level": "L6b"
+},
+{
+"trial_id": "s20|claude-sonnet-5-5|F|messy|20012|L6b",
+"mod": "format20_claude",
+"model": "claude-sonnet-5-5",
+"fmt": "F",
+"cond": "messy",
+"seed": 20012,
+"level": "L6b"
+},
+{
+"trial_id": "s20|claude-sonnet-5-5|F|same|20012|L6b",
+"mod": "format20_claude",
+"model": "claude-sonnet-5-5",
+"fmt": "F",
+"cond": "same",
+"seed": 20012,
+"level": "L6b"
+},
+{
+"trial_id": "s20|claude-sonnet-5-5|M|tidy|20012|L6b",
+"mod": "format20_claude",
+"model": "claude-sonnet-5-5",
+"fmt": "M",
+"cond": "tidy",
+"seed": 20012,
+"level": "L6b"
+},
+{
+"trial_id": "s20|claude-sonnet-5-5|M|messy|20012|L6b",
+"mod": "format20_claude",
+"model": "claude-sonnet-5-5",
+"fmt": "M",
+"cond": "messy",
+"seed": 20012,
+"level": "L6b"
+},
+{
+"trial_id": "s20|claude-sonnet-5-5|F|tidy|20013|L6b",
+"mod": "format20_claude",
+"model": "claude-sonnet-5-5",
+"fmt": "F",
+"cond": "tidy",
+"seed": 20013,
+"level": "L6b"
+},
+{
+"trial_id": "s20|claude-sonnet-5-5|F|messy|20013|L6b",
+"mod": "format20_claude",
+"model": "claude-sonnet-5-5",
+"fmt": "F",
+"cond": "messy",
+"seed": 20013,
+"level": "L6b"
+},
+{
+"trial_id": "s20|claude-sonnet-5-5|F|same|20013|L6b",
+"mod": "format20_claude",
+"model": "claude-sonnet-5-5",
+"fmt": "F",
+"cond": "same",
+"seed": 20013,
+"level": "L6b"
+},
+{
+"trial_id": "s20|claude-sonnet-5-5|M|tidy|20013|L6b",
+"mod": "format20_claude",
+"model": "claude-sonnet-5-5",
+"fmt": "M",
+"cond": "tidy",
+"seed": 20013,
+"level": "L6b"
+},
+{
+"trial_id": "s20|claude-sonnet-5-5|M|messy|20013|L6b",
+"mod": "format20_claude",
+"model": "claude-sonnet-5-5",
+"fmt": "M",
+"cond": "messy",
+"seed": 20013,
+"level": "L6b"
+},
+{
+"trial_id": "s20|claude-sonnet-5-5|F|tidy|20014|L6b",
+"mod": "format20_claude",
+"model": "claude-sonnet-5-5",
+"fmt": "F",
+"cond": "tidy",
+"seed": 20014,
+"level": "L6b"
+},
+{
+"trial_id": "s20|claude-sonnet-5-5|F|messy|20014|L6b",
+"mod": "format20_claude",
+"model": "claude-sonnet-5-5",
+"fmt": "F",
+"cond": "messy",
+"seed": 20014,
+"level": "L6b"
+},
+{
+"trial_id": "s20|claude-sonnet-5-5|F|same|20014|L6b",
+"mod": "format20_claude",
+"model": "claude-sonnet-5-5",
+"fmt": "F",
+"cond": "same",
+"seed": 20014,
+"level": "L6b"
+},
+{
+"trial_id": "s20|claude-sonnet-5-5|M|tidy|20014|L6b",
+"mod": "format20_claude",
+"model": "claude-sonnet-5-5",
+"fmt": "M",
+"cond": "tidy",
+"seed": 20014,
+"level": "L6b"
+},
+{
+"trial_id": "s20|claude-sonnet-5-5|M|messy|20014|L6b",
+"mod": "format20_claude",
+"model": "claude-sonnet-5-5",
+"fmt": "M",
+"cond": "messy",
+"seed": 20014,
+"level": "L6b"
+},
+{
+"trial_id": "s20|claude-sonnet-5-5|F|tidy|20015|L6b",
+"mod": "format20_claude",
+"model": "claude-sonnet-5-5",
+"fmt": "F",
+"cond": "tidy",
+"seed": 20015,
+"level": "L6b"
+},
+{
+"trial_id": "s20|claude-sonnet-5-5|F|messy|20015|L6b",
+"mod": "format20_claude",
+"model": "claude-sonnet-5-5",
+"fmt": "F",
+"cond": "messy",
+"seed": 20015,
+"level": "L6b"
+},
+{
+"trial_id": "s20|claude-sonnet-5-5|F|same|20015|L6b",
+"mod": "format20_claude",
+"model": "claude-sonnet-5-5",
+"fmt": "F",
+"cond": "same",
+"seed": 20015,
+"level": "L6b"
+},
+{
+"trial_id": "s20|claude-sonnet-5-5|M|tidy|20015|L6b",
+"mod": "format20_claude",
+"model": "claude-sonnet-5-5",
+"fmt": "M",
+"cond": "tidy",
+"seed": 20015,
+"level": "L6b"
+},
+{
+"trial_id": "s20|claude-sonnet-5-5|M|messy|20015|L6b",
+"mod": "format20_claude",
+"model": "claude-sonnet-5-5",
+"fmt": "M",
+"cond": "messy",
+"seed": 20015,
+"level": "L6b"
+},
+{
+"trial_id": "s20|claude-sonnet-5-5|F|tidy|20016|L6b",
+"mod": "format20_claude",
+"model": "claude-sonnet-5-5",
+"fmt": "F",
+"cond": "tidy",
+"seed": 20016,
+"level": "L6b"
+},
+{
+"trial_id": "s20|claude-sonnet-5-5|F|messy|20016|L6b",
+"mod": "format20_claude",
+"model": "claude-sonnet-5-5",
+"fmt": "F",
+"cond": "messy",
+"seed": 20016,
+"level": "L6b"
+},
+{
+"trial_id": "s20|claude-sonnet-5-5|F|same|20016|L6b",
+"mod": "format20_claude",
+"model": "claude-sonnet-5-5",
+"fmt": "F",
+"cond": "same",
+"seed": 20016,
+"level": "L6b"
+},
+{
+"trial_id": "s20|claude-sonnet-5-5|M|tidy|20016|L6b",
+"mod": "format20_claude",
+"model": "claude-sonnet-5-5",
+"fmt": "M",
+"cond": "tidy",
+"seed": 20016,
+"level": "L6b"
+},
+{
+"trial_id": "s20|claude-sonnet-5-5|M|messy|20016|L6b",
+"mod": "format20_claude",
+"model": "claude-sonnet-5-5",
+"fmt": "M",
+"cond": "messy",
+"seed": 20016,
+"level": "L6b"
+},
+{
+"trial_id": "s20|claude-sonnet-5-5|F|tidy|20017|L6b",
+"mod": "format20_claude",
+"model": "claude-sonnet-5-5",
+"fmt": "F",
+"cond": "tidy",
+"seed": 20017,
+"level": "L6b"
+},
+{
+"trial_id": "s20|claude-sonnet-5-5|F|messy|20017|L6b",
+"mod": "format20_claude",
+"model": "claude-sonnet-5-5",
+"fmt": "F",
+"cond": "messy",
+"seed": 20017,
+"level": "L6b"
+},
+{
+"trial_id": "s20|claude-sonnet-5-5|F|same|20017|L6b",
+"mod": "format20_claude",
+"model": "claude-sonnet-5-5",
+"fmt": "F",
+"cond": "same",
+"seed": 20017,
+"level": "L6b"
+},
+{
+"trial_id": "s20|claude-sonnet-5-5|M|tidy|20017|L6b",
+"mod": "format20_claude",
+"model": "claude-sonnet-5-5",
+"fmt": "M",
+"cond": "tidy",
+"seed": 20017,
+"level": "L6b"
+},
+{
+"trial_id": "s20|claude-sonnet-5-5|M|messy|20017|L6b",
+"mod": "format20_claude",
+"model": "claude-sonnet-5-5",
+"fmt": "M",
+"cond": "messy",
+"seed": 20017,
+"level": "L6b"
+},
+{
+"trial_id": "s20|claude-sonnet-5-5|F|tidy|20018|L6b",
+"mod": "format20_claude",
+"model": "claude-sonnet-5-5",
+"fmt": "F",
+"cond": "tidy",
+"seed": 20018,
+"level": "L6b"
+},
+{
+"trial_id": "s20|claude-sonnet-5-5|F|messy|20018|L6b",
+"mod": "format20_claude",
+"model": "claude-sonnet-5-5",
+"fmt": "F",
+"cond": "messy",
+"seed": 20018,
+"level": "L6b"
+},
+{
+"trial_id": "s20|claude-sonnet-5-5|F|same|20018|L6b",
+"mod": "format20_claude",
+"model": "claude-sonnet-5-5",
+"fmt": "F",
+"cond": "same",
+"seed": 20018,
+"level": "L6b"
+},
+{
+"trial_id": "s20|claude-sonnet-5-5|M|tidy|20018|L6b",
+"mod": "format20_claude",
+"model": "claude-sonnet-5-5",
+"fmt": "M",
+"cond": "tidy",
+"seed": 20018,
+"level": "L6b"
+},
+{
+"trial_id": "s20|claude-sonnet-5-5|M|messy|20018|L6b",
+"mod": "format20_claude",
+"model": "claude-sonnet-5-5",
+"fmt": "M",
+"cond": "messy",
+"seed": 20018,
+"level": "L6b"
+},
+{
+"trial_id": "s20|claude-sonnet-5-5|F|tidy|20019|L6b",
+"mod": "format20_claude",
+"model": "claude-sonnet-5-5",
+"fmt": "F",
+"cond": "tidy",
+"seed": 20019,
+"level": "L6b"
+},
+{
+"trial_id": "s20|claude-sonnet-5-5|F|messy|20019|L6b",
+"mod": "format20_claude",
+"model": "claude-sonnet-5-5",
+"fmt": "F",
+"cond": "messy",
+"seed": 20019,
+"level": "L6b"
+},
+{
+"trial_id": "s20|claude-sonnet-5-5|F|same|20019|L6b",
+"mod": "format20_claude",
+"model": "claude-sonnet-5-5",
+"fmt": "F",
+"cond": "same",
+"seed": 20019,
+"level": "L6b"
+},
+{
+"trial_id": "s20|claude-sonnet-5-5|M|tidy|20019|L6b",
+"mod": "format20_claude",
+"model": "claude-sonnet-5-5",
+"fmt": "M",
+"cond": "tidy",
+"seed": 20019,
+"level": "L6b"
+},
+{
+"trial_id": "s20|claude-sonnet-5-5|M|messy|20019|L6b",
+"mod": "format20_claude",
+"model": "claude-sonnet-5-5",
+"fmt": "M",
+"cond": "messy",
+"seed": 20019,
+"level": "L6b"
+},
+{
+"trial_id": "s20|claude-sonnet-5-5|F|tidy|20020|L6b",
+"mod": "format20_claude",
+"model": "claude-sonnet-5-5",
+"fmt": "F",
+"cond": "tidy",
+"seed": 20020,
+"level": "L6b"
+},
+{
+"trial_id": "s20|claude-sonnet-5-5|F|messy|20020|L6b",
+"mod": "format20_claude",
+"model": "claude-sonnet-5-5",
+"fmt": "F",
+"cond": "messy",
+"seed": 20020,
+"level": "L6b"
+},
+{
+"trial_id": "s20|claude-sonnet-5-5|F|same|20020|L6b",
+"mod": "format20_claude",
+"model": "claude-sonnet-5-5",
+"fmt": "F",
+"cond": "same",
+"seed": 20020,
+"level": "L6b"
+},
+{
+"trial_id": "s20|claude-sonnet-5-5|M|tidy|20020|L6b",
+"mod": "format20_claude",
+"model": "claude-sonnet-5-5",
+"fmt": "M",
+"cond": "tidy",
+"seed": 20020,
+"level": "L6b"
+},
+{
+"trial_id": "s20|claude-sonnet-5-5|M|messy|20020|L6b",
+"mod": "format20_claude",
+"model": "claude-sonnet-5-5",
+"fmt": "M",
+"cond": "messy",
+"seed": 20020,
+"level": "L6b"
+},
+{
+"trial_id": "s20|claude-sonnet-5-5|F|tidy|20021|L6b",
+"mod": "format20_claude",
+"model": "claude-sonnet-5-5",
+"fmt": "F",
+"cond": "tidy",
+"seed": 20021,
+"level": "L6b"
+},
+{
+"trial_id": "s20|claude-sonnet-5-5|F|messy|20021|L6b",
+"mod": "format20_claude",
+"model": "claude-sonnet-5-5",
+"fmt": "F",
+"cond": "messy",
+"seed": 20021,
+"level": "L6b"
+},
+{
+"trial_id": "s20|claude-sonnet-5-5|F|same|20021|L6b",
+"mod": "format20_claude",
+"model": "claude-sonnet-5-5",
+"fmt": "F",
+"cond": "same",
+"seed": 20021,
+"level": "L6b"
+},
+{
+"trial_id": "s20|claude-sonnet-5-5|M|tidy|20021|L6b",
+"mod": "format20_claude",
+"model": "claude-sonnet-5-5",
+"fmt": "M",
+"cond": "tidy",
+"seed": 20021,
+"level": "L6b"
+},
+{
+"trial_id": "s20|claude-sonnet-5-5|M|messy|20021|L6b",
+"mod": "format20_claude",
+"model": "claude-sonnet-5-5",
+"fmt": "M",
+"cond": "messy",
+"seed": 20021,
+"level": "L6b"
+},
+{
+"trial_id": "s20|claude-sonnet-5-5|F|tidy|20022|L6b",
+"mod": "format20_claude",
+"model": "claude-sonnet-5-5",
+"fmt": "F",
+"cond": "tidy",
+"seed": 20022,
+"level": "L6b"
+},
+{
+"trial_id": "s20|claude-sonnet-5-5|F|messy|20022|L6b",
+"mod": "format20_claude",
+"model": "claude-sonnet-5-5",
+"fmt": "F",
+"cond": "messy",
+"seed": 20022,
+"level": "L6b"
+},
+{
+"trial_id": "s20|claude-sonnet-5-5|F|same|20022|L6b",
+"mod": "format20_claude",
+"model": "claude-sonnet-5-5",
+"fmt": "F",
+"cond": "same",
+"seed": 20022,
+"level": "L6b"
+},
+{
+"trial_id": "s20|claude-sonnet-5-5|M|tidy|20022|L6b",
+"mod": "format20_claude",
+"model": "claude-sonnet-5-5",
+"fmt": "M",
+"cond": "tidy",
+"seed": 20022,
+"level": "L6b"
+},
+{
+"trial_id": "s20|claude-sonnet-5-5|M|messy|20022|L6b",
+"mod": "format20_claude",
+"model": "claude-sonnet-5-5",
+"fmt": "M",
+"cond": "messy",
+"seed": 20022,
+"level": "L6b"
+},
+{
+"trial_id": "s20|claude-sonnet-5-5|F|tidy|20023|L6b",
+"mod": "format20_claude",
+"model": "claude-sonnet-5-5",
+"fmt": "F",
+"cond": "tidy",
+"seed": 20023,
+"level": "L6b"
+},
+{
+"trial_id": "s20|claude-sonnet-5-5|F|messy|20023|L6b",
+"mod": "format20_claude",
+"model": "claude-sonnet-5-5",
+"fmt": "F",
+"cond": "messy",
+"seed": 20023,
+"level": "L6b"
+},
+{
+"trial_id": "s20|claude-sonnet-5-5|F|same|20023|L6b",
+"mod": "format20_claude",
+"model": "claude-sonnet-5-5",
+"fmt": "F",
+"cond": "same",
+"seed": 20023,
+"level": "L6b"
+},
+{
+"trial_id": "s20|claude-sonnet-5-5|M|tidy|20023|L6b",
+"mod": "format20_claude",
+"model": "claude-sonnet-5-5",
+"fmt": "M",
+"cond": "tidy",
+"seed": 20023,
+"level": "L6b"
+},
+{
+"trial_id": "s20|claude-sonnet-5-5|M|messy|20023|L6b",
+"mod": "format20_claude",
+"model": "claude-sonnet-5-5",
+"fmt": "M",
+"cond": "messy",
+"seed": 20023,
+"level": "L6b"
+},
+{
+"trial_id": "s20|claude-sonnet-5-5|F|tidy|20024|L6b",
+"mod": "format20_claude",
+"model": "claude-sonnet-5-5",
+"fmt": "F",
+"cond": "tidy",
+"seed": 20024,
+"level": "L6b"
+},
+{
+"trial_id": "s20|claude-sonnet-5-5|F|messy|20024|L6b",
+"mod": "format20_claude",
+"model": "claude-sonnet-5-5",
+"fmt": "F",
+"cond": "messy",
+"seed": 20024,
+"level": "L6b"
+},
+{
+"trial_id": "s20|claude-sonnet-5-5|F|same|20024|L6b",
+"mod": "format20_claude",
+"model": "claude-sonnet-5-5",
+"fmt": "F",
+"cond": "same",
+"seed": 20024,
+"level": "L6b"
+},
+{
+"trial_id": "s20|claude-sonnet-5-5|M|tidy|20024|L6b",
+"mod": "format20_claude",
+"model": "claude-sonnet-5-5",
+"fmt": "M",
+"cond": "tidy",
+"seed": 20024,
+"level": "L6b"
+},
+{
+"trial_id": "s20|claude-sonnet-5-5|M|messy|20024|L6b",
+"mod": "format20_claude",
+"model": "claude-sonnet-5-5",
+"fmt": "M",
+"cond": "messy",
+"seed": 20024,
+"level": "L6b"
+},
+{
+"trial_id": "s20|claude-sonnet-5-5|F|tidy|20025|L6b",
+"mod": "format20_claude",
+"model": "claude-sonnet-5-5",
+"fmt": "F",
+"cond": "tidy",
+"seed": 20025,
+"level": "L6b"
+},
+{
+"trial_id": "s20|claude-sonnet-5-5|F|messy|20025|L6b",
+"mod": "format20_claude",
+"model": "claude-sonnet-5-5",
+"fmt": "F",
+"cond": "messy",
+"seed": 20025,
+"level": "L6b"
+},
+{
+"trial_id": "s20|claude-sonnet-5-5|F|same|20025|L6b",
+"mod": "format20_claude",
+"model": "claude-sonnet-5-5",
+"fmt": "F",
+"cond": "same",
+"seed": 20025,
+"level": "L6b"
+},
+{
+"trial_id": "s20|claude-sonnet-5-5|M|tidy|20025|L6b",
+"mod": "format20_claude",
+"model": "claude-sonnet-5-5",
+"fmt": "M",
+"cond": "tidy",
+"seed": 20025,
+"level": "L6b"
+},
+{
+"trial_id": "s20|claude-sonnet-5-5|M|messy|20025|L6b",
+"mod": "format20_claude",
+"model": "claude-sonnet-5-5",
+"fmt": "M",
+"cond": "messy",
+"seed": 20025,
+"level": "L6b"
+},
+{
+"trial_id": "s20|claude-sonnet-5-5|F|tidy|20026|L6b",
+"mod": "format20_claude",
+"model": "claude-sonnet-5-5",
+"fmt": "F",
+"cond": "tidy",
+"seed": 20026,
+"level": "L6b"
+},
+{
+"trial_id": "s20|claude-sonnet-5-5|F|messy|20026|L6b",
+"mod": "format20_claude",
+"model": "claude-sonnet-5-5",
+"fmt": "F",
+"cond": "messy",
+"seed": 20026,
+"level": "L6b"
+},
+{
+"trial_id": "s20|claude-sonnet-5-5|F|same|20026|L6b",
+"mod": "format20_claude",
+"model": "claude-sonnet-5-5",
+"fmt": "F",
+"cond": "same",
+"seed": 20026,
+"level": "L6b"
+},
+{
+"trial_id": "s20|claude-sonnet-5-5|M|tidy|20026|L6b",
+"mod": "format20_claude",
+"model": "claude-sonnet-5-5",
+"fmt": "M",
+"cond": "tidy",
+"seed": 20026,
+"level": "L6b"
+},
+{
+"trial_id": "s20|claude-sonnet-5-5|M|messy|20026|L6b",
+"mod": "format20_claude",
+"model": "claude-sonnet-5-5",
+"fmt": "M",
+"cond": "messy",
+"seed": 20026,
+"level": "L6b"
+},
+{
+"trial_id": "s20|claude-sonnet-5-5|F|tidy|20027|L6b",
+"mod": "format20_claude",
+"model": "claude-sonnet-5-5",
+"fmt": "F",
+"cond": "tidy",
+"seed": 20027,
+"level": "L6b"
+},
+{
+"trial_id": "s20|claude-sonnet-5-5|F|messy|20027|L6b",
+"mod": "format20_claude",
+"model": "claude-sonnet-5-5",
+"fmt": "F",
+"cond": "messy",
+"seed": 20027,
+"level": "L6b"
+},
+{
+"trial_id": "s20|claude-sonnet-5-5|F|same|20027|L6b",
+"mod": "format20_claude",
+"model": "claude-sonnet-5-5",
+"fmt": "F",
+"cond": "same",
+"seed": 20027,
+"level": "L6b"
+},
+{
+"trial_id": "s20|claude-sonnet-5-5|M|tidy|20027|L6b",
+"mod": "format20_claude",
+"model": "claude-sonnet-5-5",
+"fmt": "M",
+"cond": "tidy",
+"seed": 20027,
+"level": "L6b"
+},
+{
+"trial_id": "s20|claude-sonnet-5-5|M|messy|20027|L6b",
+"mod": "format20_claude",
+"model": "claude-sonnet-5-5",
+"fmt": "M",
+"cond": "messy",
+"seed": 20027,
+"level": "L6b"
+},
+{
+"trial_id": "s20|claude-sonnet-5-5|F|tidy|20028|L6b",
+"mod": "format20_claude",
+"model": "claude-sonnet-5-5",
+"fmt": "F",
+"cond": "tidy",
+"seed": 20028,
+"level": "L6b"
+},
+{
+"trial_id": "s20|claude-sonnet-5-5|F|messy|20028|L6b",
+"mod": "format20_claude",
+"model": "claude-sonnet-5-5",
+"fmt": "F",
+"cond": "messy",
+"seed": 20028,
+"level": "L6b"
+},
+{
+"trial_id": "s20|claude-sonnet-5-5|F|same|20028|L6b",
+"mod": "format20_claude",
+"model": "claude-sonnet-5-5",
+"fmt": "F",
+"cond": "same",
+"seed": 20028,
+"level": "L6b"
+},
+{
+"trial_id": "s20|claude-sonnet-5-5|M|tidy|20028|L6b",
+"mod": "format20_claude",
+"model": "claude-sonnet-5-5",
+"fmt": "M",
+"cond": "tidy",
+"seed": 20028,
+"level": "L6b"
+},
+{
+"trial_id": "s20|claude-sonnet-5-5|M|messy|20028|L6b",
+"mod": "format20_claude",
+"model": "claude-sonnet-5-5",
+"fmt": "M",
+"cond": "messy",
+"seed": 20028,
+"level": "L6b"
+},
+{
+"trial_id": "s20|claude-sonnet-5-5|F|tidy|20029|L6b",
+"mod": "format20_claude",
+"model": "claude-sonnet-5-5",
+"fmt": "F",
+"cond": "tidy",
+"seed": 20029,
+"level": "L6b"
+},
+{
+"trial_id": "s20|claude-sonnet-5-5|F|messy|20029|L6b",
+"mod": "format20_claude",
+"model": "claude-sonnet-5-5",
+"fmt": "F",
+"cond": "messy",
+"seed": 20029,
+"level": "L6b"
+},
+{
+"trial_id": "s20|claude-sonnet-5-5|F|same|20029|L6b",
+"mod": "format20_claude",
+"model": "claude-sonnet-5-5",
+"fmt": "F",
+"cond": "same",
+"seed": 20029,
+"level": "L6b"
+},
+{
+"trial_id": "s20|claude-sonnet-5-5|M|tidy|20029|L6b",
+"mod": "format20_claude",
+"model": "claude-sonnet-5-5",
+"fmt": "M",
+"cond": "tidy",
+"seed": 20029,
+"level": "L6b"
+},
+{
+"trial_id": "s20|claude-sonnet-5-5|M|messy|20029|L6b",
+"mod": "format20_claude",
+"model": "claude-sonnet-5-5",
+"fmt": "M",
+"cond": "messy",
+"seed": 20029,
+"level": "L6b"
+},
+{
+"trial_id": "s20|claude-sonnet-5-5|F|tidy|20030|L6b",
+"mod": "format20_claude",
+"model": "claude-sonnet-5-5",
+"fmt": "F",
+"cond": "tidy",
+"seed": 20030,
+"level": "L6b"
+},
+{
+"trial_id": "s20|claude-sonnet-5-5|F|messy|20030|L6b",
+"mod": "format20_claude",
+"model": "claude-sonnet-5-5",
+"fmt": "F",
+"cond": "messy",
+"seed": 20030,
+"level": "L6b"
+},
+{
+"trial_id": "s20|claude-sonnet-5-5|F|same|20030|L6b",
+"mod": "format20_claude",
+"model": "claude-sonnet-5-5",
+"fmt": "F",
+"cond": "same",
+"seed": 20030,
+"level": "L6b"
+},
+{
+"trial_id": "s20|claude-sonnet-5-5|M|tidy|20030|L6b",
+"mod": "format20_claude",
+"model": "claude-sonnet-5-5",
+"fmt": "M",
+"cond": "tidy",
+"seed": 20030,
+"level": "L6b"
+},
+{
+"trial_id": "s20|claude-sonnet-5-5|M|messy|20030|L6b",
+"mod": "format20_claude",
+"model": "claude-sonnet-5-5",
+"fmt": "M",
+"cond": "messy",
+"seed": 20030,
+"level": "L6b"
+},
+{
+"trial_id": "s20|claude-sonnet-5-5|F|tidy|20031|L6b",
+"mod": "format20_claude",
+"model": "claude-sonnet-5-5",
+"fmt": "F",
+"cond": "tidy",
+"seed": 20031,
+"level": "L6b"
+},
+{
+"trial_id": "s20|claude-sonnet-5-5|F|messy|20031|L6b",
+"mod": "format20_claude",
+"model": "claude-sonnet-5-5",
+"fmt": "F",
+"cond": "messy",
+"seed": 20031,
+"level": "L6b"
+},
+{
+"trial_id": "s20|claude-sonnet-5-5|F|same|20031|L6b",
+"mod": "format20_claude",
+"model": "claude-sonnet-5-5",
+"fmt": "F",
+"cond": "same",
+"seed": 20031,
+"level": "L6b"
+},
+{
+"trial_id": "s20|claude-sonnet-5-5|M|tidy|20031|L6b",
+"mod": "format20_claude",
+"model": "claude-sonnet-5-5",
+"fmt": "M",
+"cond": "tidy",
+"seed": 20031,
+"level": "L6b"
+},
+{
+"trial_id": "s20|claude-sonnet-5-5|M|messy|20031|L6b",
+"mod": "format20_claude",
+"model": "claude-sonnet-5-5",
+"fmt": "M",
+"cond": "messy",
+"seed": 20031,
+"level": "L6b"
+},
+{
+"trial_id": "s20|claude-sonnet-5-5|F|tidy|20032|L6b",
+"mod": "format20_claude",
+"model": "claude-sonnet-5-5",
+"fmt": "F",
+"cond": "tidy",
+"seed": 20032,
+"level": "L6b"
+},
+{
+"trial_id": "s20|claude-sonnet-5-5|F|messy|20032|L6b",
+"mod": "format20_claude",
+"model": "claude-sonnet-5-5",
+"fmt": "F",
+"cond": "messy",
+"seed": 20032,
+"level": "L6b"
+},
+{
+"trial_id": "s20|claude-sonnet-5-5|F|same|20032|L6b",
+"mod": "format20_claude",
+"model": "claude-sonnet-5-5",
+"fmt": "F",
+"cond": "same",
+"seed": 20032,
+"level": "L6b"
+},
+{
+"trial_id": "s20|claude-sonnet-5-5|M|tidy|20032|L6b",
+"mod": "format20_claude",
+"model": "claude-sonnet-5-5",
+"fmt": "M",
+"cond": "tidy",
+"seed": 20032,
+"level": "L6b"
+},
+{
+"trial_id": "s20|claude-sonnet-5-5|M|messy|20032|L6b",
+"mod": "format20_claude",
+"model": "claude-sonnet-5-5",
+"fmt": "M",
+"cond": "messy",
+"seed": 20032,
+"level": "L6b"
+},
+{
+"trial_id": "s20|claude-sonnet-5-5|F|tidy|20033|L6b",
+"mod": "format20_claude",
+"model": "claude-sonnet-5-5",
+"fmt": "F",
+"cond": "tidy",
+"seed": 20033,
+"level": "L6b"
+},
+{
+"trial_id": "s20|claude-sonnet-5-5|F|messy|20033|L6b",
+"mod": "format20_claude",
+"model": "claude-sonnet-5-5",
+"fmt": "F",
+"cond": "messy",
+"seed": 20033,
+"level": "L6b"
+},
+{
+"trial_id": "s20|claude-sonnet-5-5|F|same|20033|L6b",
+"mod": "format20_claude",
+"model": "claude-sonnet-5-5",
+"fmt": "F",
+"cond": "same",
+"seed": 20033,
+"level": "L6b"
+},
+{
+"trial_id": "s20|claude-sonnet-5-5|M|tidy|20033|L6b",
+"mod": "format20_claude",
+"model": "claude-sonnet-5-5",
+"fmt": "M",
+"cond": "tidy",
+"seed": 20033,
+"level": "L6b"
+},
+{
+"trial_id": "s20|claude-sonnet-5-5|M|messy|20033|L6b",
+"mod": "format20_claude",
+"model": "claude-sonnet-5-5",
+"fmt": "M",
+"cond": "messy",
+"seed": 20033,
+"level": "L6b"
+},
+{
+"trial_id": "s20|claude-sonnet-5-5|F|tidy|20034|L6b",
+"mod": "format20_claude",
+"model": "claude-sonnet-5-5",
+"fmt": "F",
+"cond": "tidy",
+"seed": 20034,
+"level": "L6b"
+},
+{
+"trial_id": "s20|claude-sonnet-5-5|F|messy|20034|L6b",
+"mod": "format20_claude",
+"model": "claude-sonnet-5-5",
+"fmt": "F",
+"cond": "messy",
+"seed": 20034,
+"level": "L6b"
+},
+{
+"trial_id": "s20|claude-sonnet-5-5|F|same|20034|L6b",
+"mod": "format20_claude",
+"model": "claude-sonnet-5-5",
+"fmt": "F",
+"cond": "same",
+"seed": 20034,
+"level": "L6b"
+},
+{
+"trial_id": "s20|claude-sonnet-5-5|M|tidy|20034|L6b",
+"mod": "format20_claude",
+"model": "claude-sonnet-5-5",
+"fmt": "M",
+"cond": "tidy",
+"seed": 20034,
+"level": "L6b"
+},
+{
+"trial_id": "s20|claude-sonnet-5-5|M|messy|20034|L6b",
+"mod": "format20_claude",
+"model": "claude-sonnet-5-5",
+"fmt": "M",
+"cond": "messy",
+"seed": 20034,
+"level": "L6b"
+},
+{
+"trial_id": "s20|claude-sonnet-5-5|F|tidy|20035|L6b",
+"mod": "format20_claude",
+"model": "claude-sonnet-5-5",
+"fmt": "F",
+"cond": "tidy",
+"seed": 20035,
+"level": "L6b"
+},
+{
+"trial_id": "s20|claude-sonnet-5-5|F|messy|20035|L6b",
+"mod": "format20_claude",
+"model": "claude-sonnet-5-5",
+"fmt": "F",
+"cond": "messy",
+"seed": 20035,
+"level": "L6b"
+},
+{
+"trial_id": "s20|claude-sonnet-5-5|F|same|20035|L6b",
+"mod": "format20_claude",
+"model": "claude-sonnet-5-5",
+"fmt": "F",
+"cond": "same",
+"seed": 20035,
+"level": "L6b"
+},
+{
+"trial_id": "s20|claude-sonnet-5-5|M|tidy|20035|L6b",
+"mod": "format20_claude",
+"model": "claude-sonnet-5-5",
+"fmt": "M",
+"cond": "tidy",
+"seed": 20035,
+"level": "L6b"
+},
+{
+"trial_id": "s20|claude-sonnet-5-5|M|messy|20035|L6b",
+"mod": "format20_claude",
+"model": "claude-sonnet-5-5",
+"fmt": "M",
+"cond": "messy",
+"seed": 20035,
+"level": "L6b"
+},
+{
+"trial_id": "s20|claude-sonnet-5-5|F|tidy|20036|L6b",
+"mod": "format20_claude",
+"model": "claude-sonnet-5-5",
+"fmt": "F",
+"cond": "tidy",
+"seed": 20036,
+"level": "L6b"
+},
+{
+"trial_id": "s20|claude-sonnet-5-5|F|messy|20036|L6b",
+"mod": "format20_claude",
+"model": "claude-sonnet-5-5",
+"fmt": "F",
+"cond": "messy",
+"seed": 20036,
+"level": "L6b"
+},
+{
+"trial_id": "s20|claude-sonnet-5-5|F|same|20036|L6b",
+"mod": "format20_claude",
+"model": "claude-sonnet-5-5",
+"fmt": "F",
+"cond": "same",
+"seed": 20036,
+"level": "L6b"
+},
+{
+"trial_id": "s20|claude-sonnet-5-5|M|tidy|20036|L6b",
+"mod": "format20_claude",
+"model": "claude-sonnet-5-5",
+"fmt": "M",
+"cond": "tidy",
+"seed": 20036,
+"level": "L6b"
+},
+{
+"trial_id": "s20|claude-sonnet-5-5|M|messy|20036|L6b",
+"mod": "format20_claude",
+"model": "claude-sonnet-5-5",
+"fmt": "M",
+"cond": "messy",
+"seed": 20036,
+"level": "L6b"
+},
+{
+"trial_id": "s20|claude-sonnet-5-5|F|tidy|20037|L6b",
+"mod": "format20_claude",
+"model": "claude-sonnet-5-5",
+"fmt": "F",
+"cond": "tidy",
+"seed": 20037,
+"level": "L6b"
+},
+{
+"trial_id": "s20|claude-sonnet-5-5|F|messy|20037|L6b",
+"mod": "format20_claude",
+"model": "claude-sonnet-5-5",
+"fmt": "F",
+"cond": "messy",
+"seed": 20037,
+"level": "L6b"
+},
+{
+"trial_id": "s20|claude-sonnet-5-5|F|same|20037|L6b",
+"mod": "format20_claude",
+"model": "claude-sonnet-5-5",
+"fmt": "F",
+"cond": "same",
+"seed": 20037,
+"level": "L6b"
+},
+{
+"trial_id": "s20|claude-sonnet-5-5|M|tidy|20037|L6b",
+"mod": "format20_claude",
+"model": "claude-sonnet-5-5",
+"fmt": "M",
+"cond": "tidy",
+"seed": 20037,
+"level": "L6b"
+},
+{
+"trial_id": "s20|claude-sonnet-5-5|M|messy|20037|L6b",
+"mod": "format20_claude",
+"model": "claude-sonnet-5-5",
+"fmt": "M",
+"cond": "messy",
+"seed": 20037,
+"level": "L6b"
+},
+{
+"trial_id": "s20|claude-sonnet-5-5|F|tidy|20038|L6b",
+"mod": "format20_claude",
+"model": "claude-sonnet-5-5",
+"fmt": "F",
+"cond": "tidy",
+"seed": 20038,
+"level": "L6b"
+},
+{
+"trial_id": "s20|claude-sonnet-5-5|F|messy|20038|L6b",
+"mod": "format20_claude",
+"model": "claude-sonnet-5-5",
+"fmt": "F",
+"cond": "messy",
+"seed": 20038,
+"level": "L6b"
+},
+{
+"trial_id": "s20|claude-sonnet-5-5|F|same|20038|L6b",
+"mod": "format20_claude",
+"model": "claude-sonnet-5-5",
+"fmt": "F",
+"cond": "same",
+"seed": 20038,
+"level": "L6b"
+},
+{
+"trial_id": "s20|claude-sonnet-5-5|M|tidy|20038|L6b",
+"mod": "format20_claude",
+"model": "claude-sonnet-5-5",
+"fmt": "M",
+"cond": "tidy",
+"seed": 20038,
+"level": "L6b"
+},
+{
+"trial_id": "s20|claude-sonnet-5-5|M|messy|20038|L6b",
+"mod": "format20_claude",
+"model": "claude-sonnet-5-5",
+"fmt": "M",
+"cond": "messy",
+"seed": 20038,
+"level": "L6b"
+},
+{
+"trial_id": "s20|claude-sonnet-5-5|F|tidy|20039|L6b",
+"mod": "format20_claude",
+"model": "claude-sonnet-5-5",
+"fmt": "F",
+"cond": "tidy",
+"seed": 20039,
+"level": "L6b"
+},
+{
+"trial_id": "s20|claude-sonnet-5-5|F|messy|20039|L6b",
+"mod": "format20_claude",
+"model": "claude-sonnet-5-5",
+"fmt": "F",
+"cond": "messy",
+"seed": 20039,
+"level": "L6b"
+},
+{
+"trial_id": "s20|claude-sonnet-5-5|F|same|20039|L6b",
+"mod": "format20_claude",
+"model": "claude-sonnet-5-5",
+"fmt": "F",
+"cond": "same",
+"seed": 20039,
+"level": "L6b"
+},
+{
+"trial_id": "s20|claude-sonnet-5-5|M|tidy|20039|L6b",
+"mod": "format20_claude",
+"model": "claude-sonnet-5-5",
+"fmt": "M",
+"cond": "tidy",
+"seed": 20039,
+"level": "L6b"
+},
+{
+"trial_id": "s20|claude-sonnet-5-5|M|messy|20039|L6b",
+"mod": "format20_claude",
+"model": "claude-sonnet-5-5",
+"fmt": "M",
+"cond": "messy",
+"seed": 20039,
+"level": "L6b"
+},
+{
+"trial_id": "s20|claude-sonnet-5-5|F|tidy|20040|L6b",
+"mod": "format20_claude",
+"model": "claude-sonnet-5-5",
+"fmt": "F",
+"cond": "tidy",
+"seed": 20040,
+"level": "L6b"
+},
+{
+"trial_id": "s20|claude-sonnet-5-5|F|messy|20040|L6b",
+"mod": "format20_claude",
+"model": "claude-sonnet-5-5",
+"fmt": "F",
+"cond": "messy",
+"seed": 20040,
+"level": "L6b"
+},
+{
+"trial_id": "s20|claude-sonnet-5-5|F|same|20040|L6b",
+"mod": "format20_claude",
+"model": "claude-sonnet-5-5",
+"fmt": "F",
+"cond": "same",
+"seed": 20040,
+"level": "L6b"
+},
+{
+"trial_id": "s20|claude-sonnet-5-5|M|tidy|20040|L6b",
+"mod": "format20_claude",
+"model": "claude-sonnet-5-5",
+"fmt": "M",
+"cond": "tidy",
+"seed": 20040,
+"level": "L6b"
+},
+{
+"trial_id": "s20|claude-sonnet-5-5|M|messy|20040|L6b",
+"mod": "format20_claude",
+"model": "claude-sonnet-5-5",
+"fmt": "M",
+"cond": "messy",
+"seed": 20040,
+"level": "L6b"
+}
+]

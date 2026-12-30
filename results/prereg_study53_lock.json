@@ -1,0 +1,17 @@
+{
+ "name": "prereg_study53",
+ "time_local": "2026-11-27 03:16:27 PST",
+ "sha256": {
+  "docs/PREREG_study53.md": "e1e2e4cb0c5ea67919052bf5da737bbcd49f1fed80955844c33f0145038a8242",
+  "bw/tone53.py": "af0b3c89394033c9c4ada4e64730842dfde5829bc3348da52de9add0cc038b86",
+  "scripts/make_specs53.py": "0a817cef168cc0c566ad9cdf8a89fc524d7319a8ba662ab34566b38f546a7456",
+  "scripts/85_study53.py": "65abe25ba894fcdc078389ea514b2c640b985337e6d86c8d60d381a9016a7bcf",
+  "scripts/gen_items53.py": "e07d22a358c7d66f5622c8bf3c882319b6f9f4923b0e37ad80e48e846e4f0bc9",
+  "scripts/gen_items53b.py": "73427366fac39fd51fd81ca870e5762d772375faff1fdf05cc90a37f3d67466b",
+  "results/items53.json": "197d8c10d9a440742c9b1133afa0ae2afed601532f2fc6dbec2677ced7a4b089",
+  "results/items53_raw.json": "45a8e3fa716845c8ab4d714c1b383f2ad381d08e723a056ff6505a8ea48d5a44",
+  "results/items53b_raw.json": "3a987f79e5b3acada09f66c73872853bca116866570568ddb8125848423804e4",
+  "results/specs_study53.json": "43fb130fdfc81bb8dbaa2340e827a70ca0ffa023a29456f24b043ff5e449abc1",
+  "scripts/chain_5354.sh": "0934cbfbceafd99864f67e80e0ff63679e4ca72bdda8a6edb9919d311e7d5156"
+ }
+}

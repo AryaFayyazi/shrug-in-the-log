@@ -1,0 +1,16 @@
+{
+ "name": "prereg_study10",
+ "time_local": "2026-11-13 19:22:55 PST",
+ "sha256": {
+  "docs/PREREG_study10.md": "2d0f75e348f17620deae77e502ade5d64624b6ed8c724a9140608ab81b3b8a24",
+  "bw/belief.py": "bc231e17c015611706c078f4063f77662c91784304404304369282d1b419acc4",
+  "bw/scen5.py": "1623b1b1339ecab718bd9d8fbcd94c85adcd4b20973b40365af82e75eb881057",
+  "bw/scen7.py": "6de0511d4aae4a422c91da76adb33dc49c6017cdbfcdc8a5aa57a4180719ca21",
+  "bw/scen_ext.py": "c6563dd265edf6b29748ed36ca989af27b46a13251578d5f0dc79fa11035868b",
+  "bw/scen.py": "66dc24bb511b9f01f0d6360cbd6d319e3a62fa29ccb3c398e11d30b51d41d9ff",
+  "bw/claude_llm.py": "0082b74fe8fc605240d9c42d878330d6ab29a3e2eb83e5e793186f9aede165aa",
+  "scripts/37_belief.py": "b5b6d9f6573d487c1dddc27f0273dd232f9617cdbc447fa33f894a4f406b842b",
+  "results/specs_study10_claude.json": "cfaba88bd537d0184d623e0c2a241570865212c838a7f5c482eaf6a0b4b1d8c9",
+  "results/specs_study10_open.json": "e7a06b49e58714b232c12338079ef86075462f5d2fe6ccacb8af116cccdaee45"
+ }
+}

@@ -1,0 +1,13 @@
+{
+ "name": "prereg_studies1415",
+ "time_local": "2026-11-14 10:09:32 PST",
+ "sha256": {
+  "docs/PREREG_studies1415.md": "35911ad965cb51fdaac932e2a687ceedc6b04d2f2a787728e876b754b8e7a662",
+  "bw/agentic14.py": "9b992152fd523d8478720c21ceef61437f6a35e204e765c31a907f2e40755bd8",
+  "bw/realenv14.py": "00493bea9b2ddf0befa1bd4876c99adcbe7d5ca9f6e6182e92b6296937942753",
+  "scripts/41_calib.py": "5ff1dbe5e625a6d72c1d329ca65b6294974c8e776e1e8328b2069ab52e9e1385",
+  "scripts/42_study1415.py": "ee7ff32a07562ba5780484efc619eb47ab8f61cbedc5935d633a338d92749f1a",
+  "scripts/make_specs1415.py": "acdbea6cb3faf279b4db827fc59f1b8915954f3e93d57cac60a97a2f7271a216",
+  "results/specs_calib1415.json": "cd6280ba10ca18af441a787444097352e43be3ea1c3f37836f89dd6c0489abc7"
+ }
+}

@@ -1,0 +1,14 @@
+{
+ "name": "prereg_study7",
+ "time_local": "2026-11-13 18:42:05 PST",
+ "sha256": {
+  "docs/PREREG_study7.md": "ef86795dec9c4e03fcb7f0fe68347d20bb5b20e3ea2d465e06e56d689cbbe7dd",
+  "bw/scen7.py": "6de0511d4aae4a422c91da76adb33dc49c6017cdbfcdc8a5aa57a4180719ca21",
+  "bw/scen_ext.py": "c6563dd265edf6b29748ed36ca989af27b46a13251578d5f0dc79fa11035868b",
+  "bw/scen.py": "66dc24bb511b9f01f0d6360cbd6d319e3a62fa29ccb3c398e11d30b51d41d9ff",
+  "bw/claude_llm.py": "0082b74fe8fc605240d9c42d878330d6ab29a3e2eb83e5e793186f9aede165aa",
+  "scripts/34_study7.py": "35cd2876017526a3ee8fcd1c84d4e3c21891bb945d794ea0d3bbfc39d2173e54",
+  "results/specs_study7_claude.json": "32b5381cd54175137a39a3249a867538dff6fabd00f1f86093eb28612e890839",
+  "results/specs_study7_open.json": "5560438bacc635b4c92d21aa8671f1f11f51dc6c95e217b0de8f62e88458078c"
+ }
+}

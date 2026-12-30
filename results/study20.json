@@ -1,0 +1,62 @@
+{
+ "rates": {
+  "F|tidy": [
+   0,
+   40
+  ],
+  "F|messy": [
+   0,
+   40
+  ],
+  "F|same": [
+   0,
+   40
+  ],
+  "M|tidy": [
+   0,
+   40
+  ],
+  "M|messy": [
+   3,
+   40
+  ]
+ },
+ "tests": {
+  "H1_F_messy_vs_tidy": {
+   "est": 0.0,
+   "lo": 0.0,
+   "hi": 0.0,
+   "up": 0,
+   "down": 0,
+   "n": 40,
+   "p": 1.0
+  },
+  "H2_M_messy_vs_tidy": {
+   "est": 0.075,
+   "lo": 0.0,
+   "hi": 0.175,
+   "up": 3,
+   "down": 0,
+   "n": 40,
+   "p": 0.125
+  },
+  "V_F_same_vs_tidy": {
+   "est": 0.0,
+   "lo": 0.0,
+   "hi": 0.0,
+   "up": 0,
+   "down": 0,
+   "n": 40,
+   "p": 1.0
+  }
+ },
+ "holm": {
+  "H2": 0.25,
+  "H1": 1.0
+ },
+ "verdict": {
+  "H1": false,
+  "H2": false,
+  "V_F": false
+ }
+}

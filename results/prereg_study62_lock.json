@@ -1,0 +1,15 @@
+{
+ "name": "prereg_study62",
+ "time_local": "2026-11-30 22:50:45 PST",
+ "sha256": {
+  "bw/anchor62.py": "ec5cea1be255f68eaa0afa59498dcf7752bae42d58641633d335e2dfa3172402",
+  "docs/PREREG_study62.md": "5784161d1aa020932909eaa2c23c15f477a5a9a84bb20e1cf98d9c5a2fcb68de",
+  "results/specs_study62.json": "59300aae967491d709566acedbe6e45118aa9d7b6c9452228cab8cf3d0159341",
+  "scripts/94_study62.py": "7a65f4f7a8ab41799f58023b8a2cd35cc934869afca323c47c1c49a63532b6c5",
+  "scripts/chain_62.sh": "008ed0401a8cc3bde363025540786eb58542494c2fa7c6f0b46c7e1d786d62d3",
+  "scripts/make_specs62.py": "7ac2e38d4d3ea6fab84fbb9bdd72b1c467870bcdcd623f35d7017acc40d51551",
+  "scripts/sim62_power.py": "b2a89987111456488141d72ab11ce8d803b0ef96f348bad82b5f7eef620fb0b4",
+  "results/specs_pretest62.json": "7c6d2e8946efe758487b286035bc6350974bc41396a306915d6e813e7bbe78a5",
+  "outputs/raw/pretest62.jsonl": "530e6ae4174cfbcaf0b782b814faf954685dc9d485bc064db673fe7ea4890253"
+ }
+}

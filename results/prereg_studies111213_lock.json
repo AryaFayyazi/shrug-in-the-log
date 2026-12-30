@@ -1,0 +1,18 @@
+{
+ "name": "prereg_studies111213",
+ "time_local": "2026-11-13 21:56:13 PST",
+ "sha256": {
+  "docs/PREREG_studies111213.md": "0c91d9a297646d890a239c07051332471fd27ce34b10dabd66f42f09c3d10abf",
+  "bw/scen11.py": "3ea15c398e19953778f5d57f133ace71517db8aa49a3b2d29daedfaced9d66f6",
+  "bw/judge.py": "77b3e07ec518055252f3399c088e6c923983a6f093eca672fdb789871a17ff77",
+  "bw/scen.py": "66dc24bb511b9f01f0d6360cbd6d319e3a62fa29ccb3c398e11d30b51d41d9ff",
+  "bw/claude_llm.py": "0082b74fe8fc605240d9c42d878330d6ab29a3e2eb83e5e793186f9aede165aa",
+  "scripts/run_claude.py": "6c1187851079ccb57d4803572447011e7cb808401e2f95ae108a449e3663baa5",
+  "scripts/run.py": "c20dd726ed92b20410b1fbabaa56d6a35eac0fbb787489ee42dcca69704ec52a",
+  "scripts/38_study111213.py": "3633c6fdf188e1404efe965f35763308b0a104db4400d72766153c4cd1ea076a",
+  "results/specs_study11.json": "5a81a21772fbe1de10c545f39d51d9b0d23468ef04d3b5d41a03958642b39ba2",
+  "results/specs_study12.json": "327db77ab93fb6285470340059f3cdc7b077dad129c4c826dd3ccb9934962c1d",
+  "results/specs_study13.json": "d928495be314abec6e6c0ee16a80efdaa8fc86ffe5f71dc64290acbbea467d29",
+  "results/specs_study13_rel.json": "59e5f538017206361848a157654303c857c455110c6bba14547af52f41ba5458"
+ }
+}

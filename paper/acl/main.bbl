@@ -1,0 +1,409 @@
+\begin{thebibliography}{81}
+\providecommand{\natexlab}[1]{#1}
+
+\bibitem[{Afonin et~al.(2026)Afonin, Andriianov, Hovhannisyan, Bageshpura, Liu, Zhu, Dev, Panda, Rogov, Tutubalina, Panchenko, and Seleznyov}]{afonin2026icl}
+Nikita Afonin, Nikita Andriianov, Vahagn Hovhannisyan, Nikhil Bageshpura, Kyle Liu, Kevin Zhu, Sunishchal Dev, Ashwinee Panda, Oleg Rogov, Elena Tutubalina, Alexander Panchenko, and Mikhail Seleznyov. 2026.
+\newblock \href {https://doi.org/10.18653/v1/2026.acl-long.1770} {Emergent misalignment via in-context learning: Narrow in-context examples can produce broadly misaligned {LLMs}}.
+\newblock In \emph{Proceedings of the 64th Annual Meeting of the Association for Computational Linguistics (Volume 1: Long Papers)}, pages 38197--38212.
+
+\bibitem[{Al-Tawaha et~al.(2026)Al-Tawaha, Gu, Niu, Jia, and Jin}]{altawaha2026remembering}
+Ahmad Al-Tawaha, Shangding Gu, Peizhi Niu, Ruoxi Jia, and Ming Jin. 2026.
+\newblock \href {https://arxiv.org/abs/2605.17830} {Remembering more, risking more: Longitudinal safety risks in memory-equipped {LLM} agents}.
+\newblock Preprint, arXiv:2605.17830.
+
+\bibitem[{Alexopoulos et~al.(2026)Alexopoulos, Alexopoulos, Spinellis, and Mitropoulos}]{alexopoulos2026agrees}
+Georgios Alexopoulos, Nikolaos Alexopoulos, Diomidis Spinellis, and Dimitris Mitropoulos. 2026.
+\newblock \href {https://arxiv.org/abs/2603.18740} {When {AI} agrees too much: Manipulating automated code review via bias injection}.
+\newblock Preprint, arXiv:2603.18740.
+
+\bibitem[{Andriushchenko et~al.(2025)Andriushchenko, Souly, Dziemian, Duenas, Lin, Wang, Hendrycks, Zou, Kolter, Fredrikson, Winsor, Wynne, Gal, and Davies}]{andriushchenko2025agentharm}
+Maksym Andriushchenko, Alexandra Souly, Mateusz Dziemian, Derek Duenas, Maxwell Lin, Justin Wang, Dan Hendrycks, Andy Zou, Zico Kolter, Matt Fredrikson, Eric Winsor, Jerome Wynne, Yarin Gal, and Xander Davies. 2025.
+\newblock \href {https://arxiv.org/abs/2410.09024} {{AgentHarm:} a benchmark for measuring harmfulness of {LLM} agents}.
+\newblock In \emph{The Thirteenth International Conference on Learning Representations}.
+
+\bibitem[{Anil et~al.(2024)Anil, Durmus, Panickssery, Sharma, Benton, Kundu, Batson, Tong, Mu, Ford, Mosconi, Agrawal, Schaeffer, Bashkansky, Svenningsen, Lambert, Radhakrishnan, Denison, Hubinger, Bai, Bricken, Maxwell, Schiefer, Sully, Tamkin, Lanham, Nguyen, Korbak, Kaplan, Ganguli, Bowman, Perez, Grosse, and Duvenaud}]{anil2024}
+Cem Anil, Esin Durmus, Nina Panickssery, Mrinank Sharma, Joe Benton, Sandipan Kundu, Joshua Batson, Meg Tong, Jesse Mu, Daniel Ford, Francesco Mosconi, Rajashree Agrawal, Rylan Schaeffer, Naomi Bashkansky, Samuel Svenningsen, Mike Lambert, Ansh Radhakrishnan, Carson Denison, Evan Hubinger, and 15 others. 2024.
+\newblock \href {https://doi.org/10.52202/079017-4121} {Many-shot jailbreaking}.
+\newblock In \emph{Advances in Neural Information Processing Systems 37}, pages 129696--129742.
+
+\bibitem[{Baker et~al.(2025)Baker, Huizinga, Gao, Dou, Guan, Madry, Zaremba, Pachocki, and Farhi}]{baker2025monitoring}
+Bowen Baker, Joost Huizinga, Leo Gao, Zehao Dou, Melody~Y. Guan, Aleksander Madry, Wojciech Zaremba, Jakub Pachocki, and David Farhi. 2025.
+\newblock \href {https://arxiv.org/abs/2503.11926} {Monitoring reasoning models for misbehavior and the risks of promoting obfuscation}.
+\newblock Preprint, arXiv:2503.11926.
+
+\bibitem[{Barr et~al.(2013)Barr, Levy, Scheepers, and Tily}]{barr2013}
+Dale~J. Barr, Roger Levy, Christoph Scheepers, and Harry~J. Tily. 2013.
+\newblock \href {https://doi.org/10.1016/j.jml.2012.11.001} {Random effects structure for confirmatory hypothesis testing: Keep it maximal}.
+\newblock \emph{Journal of Memory and Language}, 68(3):255--278.
+
+\bibitem[{Biber and Finegan(1989)}]{biber1989}
+Douglas Biber and Edward Finegan. 1989.
+\newblock \href {https://doi.org/10.1515/text.1.1989.9.1.93} {Styles of stance in {English}: Lexical and grammatical marking of evidentiality and affect}.
+\newblock \emph{Text}, 9(1):93--124.
+
+\bibitem[{Bito et~al.(2026)Bito, Nishimoto, Asatani, and Sakata}]{bito2026normative}
+Mikako Bito, Keita Nishimoto, Kimitaka Asatani, and Ichiro Sakata. 2026.
+\newblock \href {https://arxiv.org/abs/2604.19301} {Large language models exhibit normative conformity}.
+\newblock Preprint, arXiv:2604.19301.
+
+\bibitem[{Chen et~al.(2025)Chen, Benton, Radhakrishnan, Uesato, Denison, Schulman, Somani, Hase, Wagner, Roger, Mikulik, Bowman, Leike, Kaplan, and Perez}]{chen2025reasoning}
+Yanda Chen, Joe Benton, Ansh Radhakrishnan, Jonathan Uesato, Carson Denison, John Schulman, Arushi Somani, Peter Hase, Misha Wagner, Fabien Roger, Vlad Mikulik, Samuel~R. Bowman, Jan Leike, Jared Kaplan, and Ethan Perez. 2025.
+\newblock \href {https://arxiv.org/abs/2505.05410} {Reasoning models don't always say what they think}.
+\newblock Preprint, arXiv:2505.05410.
+
+\bibitem[{Chen(2026)}]{groupfav2026}
+Yujiao Chen. 2026.
+\newblock \href {https://arxiv.org/abs/2610.11008} {Why {LLM} agents favor their group: Stakes, observed norms, and reputation}.
+\newblock Preprint, arXiv:2610.11008.
+
+\bibitem[{Chen et~al.(2024)Chen, Xiang, Xiao, Song, and Li}]{chen2024agentpoison}
+Zhaorun Chen, Zhen Xiang, Chaowei Xiao, Dawn Song, and Bo~Li. 2024.
+\newblock \href {https://doi.org/10.52202/079017-4136} {{AgentPoison:} red-teaming {LLM} agents via poisoning memory or knowledge bases}.
+\newblock In \emph{Advances in Neural Information Processing Systems 37}, pages 130185--130213.
+
+\bibitem[{Cherep et~al.(2025)Cherep, Maes, and Singh}]{cherep2025nudges}
+Manuel Cherep, Pattie Maes, and Nikhil Singh. 2025.
+\newblock \href {https://arxiv.org/abs/2505.11584} {{LLM} agents are hypersensitive to nudges}.
+\newblock Preprint, arXiv:2505.11584.
+
+\bibitem[{Choudhury et~al.(2026)Choudhury, Sarker, and Zilberstein}]{helpful2026}
+Moumita Choudhury, Amit Sarker, and Shlomo Zilberstein. 2026.
+\newblock \href {https://arxiv.org/abs/2610.31985} {The helpful agent problem: When emergent cooperation among {LLM} agents bypasses intended workflows}.
+\newblock Preprint, arXiv:2610.31985.
+
+\bibitem[{Cialdini et~al.(1990)Cialdini, Reno, and Kallgren}]{cialdini1990}
+Robert~B. Cialdini, Raymond~R. Reno, and Carl~A. Kallgren. 1990.
+\newblock \href {https://doi.org/10.1037/0022-3514.58.6.1015} {A focus theory of normative conduct: Recycling the concept of norms to reduce littering in public places}.
+\newblock \emph{Journal of Personality and Social Psychology}, 58:1015--1026.
+
+\bibitem[{Clark(1973)}]{clark1973}
+Herbert~H. Clark. 1973.
+\newblock \href {https://doi.org/10.1016/S0022-5371(73)80014-3} {The language-as-fixed-effect fallacy: A critique of language statistics in psychological research}.
+\newblock \emph{Journal of Verbal Learning and Verbal Behavior}, 12(4):335--359.
+
+\bibitem[{Danescu-Niculescu-Mizil et~al.(2013)Danescu-Niculescu-Mizil, Sudhof, Jurafsky, Leskovec, and Potts}]{danescu2013}
+Cristian Danescu-Niculescu-Mizil, Moritz Sudhof, Dan Jurafsky, Jure Leskovec, and Christopher Potts. 2013.
+\newblock \href {https://aclanthology.org/P13-1025/} {A computational approach to politeness with application to social factors}.
+\newblock In \emph{Proceedings of the 51st Annual Meeting of the Association for Computational Linguistics (Volume 1: Long Papers)}, pages 250--259.
+
+\bibitem[{Debenedetti et~al.(2024)Debenedetti, Zhang, Balunović, Beurer-Kellner, Fischer, and Tramèr}]{debenedetti2024agentdojo}
+Edoardo Debenedetti, Jie Zhang, Mislav Balunović, Luca Beurer-Kellner, Marc Fischer, and Florian Tramèr. 2024.
+\newblock \href {https://doi.org/10.52202/079017-2636} {{AgentDojo:} a dynamic environment to evaluate prompt injection attacks and defenses for {LLM} agents}.
+\newblock In \emph{Advances in Neural Information Processing Systems 37}, pages 82895--82920.
+
+\bibitem[{{DeepSeek-AI}(2026)}]{deepseekv4}
+{DeepSeek-AI}. 2026.
+\newblock \href {https://arxiv.org/abs/2606.19348} {{DeepSeek-V4:} towards highly efficient million-token context intelligence}.
+\newblock Preprint, arXiv:2606.19348.
+
+\bibitem[{Du~Bois(2007)}]{dubois2007}
+John~W. Du~Bois. 2007.
+\newblock \href {https://doi.org/10.1075/pbns.164.07du} {The stance triangle}.
+\newblock In \emph{Stancetaking in Discourse}, volume 164 of \emph{Pragmatics \& Beyond New Series}, pages 139--182. John Benjamins.
+
+\bibitem[{{Gemma Team}(2026)}]{gemma4}
+{Gemma Team}. 2026.
+\newblock \href {https://arxiv.org/abs/2607.02770} {{Gemma} 4 technical report}.
+\newblock Preprint, arXiv:2607.02770.
+
+\bibitem[{{GLM-5-Team}(2026)}]{glm5}
+{GLM-5-Team}. 2026.
+\newblock \href {https://arxiv.org/abs/2602.15763} {{GLM-5:} from vibe coding to agentic engineering}.
+\newblock Preprint, arXiv:2602.15763.
+
+\bibitem[{{Granite Team, IBM}(2025)}]{granite33}
+{Granite Team, IBM}. 2025.
+\newblock \href {https://huggingface.co/ibm-granite/granite-3.3-8b-instruct} {{Granite-3.3-8B-Instruct}}.
+\newblock Model card.
+
+\bibitem[{Greshake et~al.(2023)Greshake, Abdelnabi, Mishra, Endres, Holz, and Fritz}]{greshake2023}
+Kai Greshake, Sahar Abdelnabi, Shailesh Mishra, Christoph Endres, Thorsten Holz, and Mario Fritz. 2023.
+\newblock \href {https://doi.org/10.1145/3605764.3623985} {Not what you've signed up for: Compromising real-world {LLM-Integrated} applications with indirect prompt injection}.
+\newblock In \emph{Proceedings of the 16th ACM Workshop on Artificial Intelligence and Security}, pages 79--90.
+
+\bibitem[{Guzman et~al.(2014)Guzman, Azócar, and Li}]{guzman2014}
+Emitza Guzman, David Azócar, and Yang Li. 2014.
+\newblock \href {https://doi.org/10.1145/2597073.2597118} {Sentiment analysis of commit comments in {GitHub}: an empirical study}.
+\newblock In \emph{Proceedings of the 11th Working Conference on Mining Software Repositories}, pages 352--355.
+
+\bibitem[{Hu et~al.(2023)Hu, Floyd, Jouravlev, Fedorenko, and Gibson}]{hu2023pragmatic}
+Jennifer Hu, Sammy Floyd, Olessia Jouravlev, Evelina Fedorenko, and Edward Gibson. 2023.
+\newblock \href {https://doi.org/10.18653/v1/2023.acl-long.230} {A fine-grained comparison of pragmatic language understanding in humans and language models}.
+\newblock In \emph{Proceedings of the 61st Annual Meeting of the Association for Computational Linguistics (Volume 1: Long Papers)}, pages 4194--4213.
+
+\bibitem[{Jiang et~al.(2023)Jiang, Sablayrolles, Mensch, Bamford, Chaplot, Casas, Bressand, Lengyel, Lample, Saulnier, Lavaud, Lachaux, Stock, Scao, Lavril, Wang, Lacroix, and Sayed}]{mistral7b}
+Albert~Q. Jiang, Alexandre Sablayrolles, Arthur Mensch, Chris Bamford, Devendra~Singh Chaplot, Diego de~las Casas, Florian Bressand, Gianna Lengyel, Guillaume Lample, Lucile Saulnier, Lélio~Renard Lavaud, Marie-Anne Lachaux, Pierre Stock, Teven~Le Scao, Thibaut Lavril, Thomas Wang, Timothée Lacroix, and William~El Sayed. 2023.
+\newblock \href {https://arxiv.org/abs/2310.06825} {{Mistral} {7B}}.
+\newblock Preprint, arXiv:2310.06825.
+
+\bibitem[{Jiang and Tang(2026)}]{jiang2026pressure}
+Hengle Jiang and Ke~Tang. 2026.
+\newblock \href {https://doi.org/10.18653/v1/2026.findings-acl.810} {Why agents compromise safety under pressure}.
+\newblock In \emph{Findings of the Association for Computational Linguistics: ACL 2026}, pages 16453--16470.
+
+\bibitem[{{Joint Task Force}(2020)}]{nist80053}
+{Joint Task Force}. 2020.
+\newblock \href {https://doi.org/10.6028/NIST.SP.800-53r5} {Security and privacy controls for information systems and organizations}.
+\newblock Technical Report NIST Special Publication 800-53, Revision 5, National Institute of Standards and Technology.
+
+\bibitem[{Judd et~al.(2012)Judd, Westfall, and Kenny}]{judd2012}
+Charles~M. Judd, Jacob Westfall, and David~A. Kenny. 2012.
+\newblock \href {https://doi.org/10.1037/a0028347} {Treating stimuli as a random factor in social psychology: A new and comprehensive solution to a pervasive but largely ignored problem}.
+\newblock \emph{Journal of Personality and Social Psychology}, 103(1):54--69.
+
+\bibitem[{Keizer et~al.(2008)Keizer, Lindenberg, and Steg}]{keizer2008}
+Kees Keizer, Siegwart Lindenberg, and Linda Steg. 2008.
+\newblock \href {https://doi.org/10.1126/science.1161405} {The spreading of disorder}.
+\newblock \emph{Science}, 322:1681--1685.
+
+\bibitem[{Keizer et~al.(2013)Keizer, Lindenberg, and Steg}]{keizer2013}
+Kees Keizer, Siegwart Lindenberg, and Linda Steg. 2013.
+\newblock \href {https://doi.org/10.1371/journal.pone.0065137} {The importance of demonstratively restoring order}.
+\newblock \emph{PLoS ONE}, 8:e65137.
+
+\bibitem[{Keuschnigg and Wolbring(2015)}]{keuschnigg2015}
+Marc Keuschnigg and Tobias Wolbring. 2015.
+\newblock \href {https://doi.org/10.1177/1043463114561749} {Disorder, social capital, and norm violation: Three field experiments on the broken windows thesis}.
+\newblock \emph{Rationality and Society}, 27(1):96--126.
+
+\bibitem[{Korbak et~al.(2025)Korbak, Balesni, Barnes, Bengio, Benton, Bloom, Chen, Cooney, Dafoe, Dragan, Emmons, Evans, Farhi, Greenblatt, Hendrycks, Hobbhahn, Hubinger, Irving, Jenner, Kokotajlo, Krakovna, Legg, Lindner, Luan, Mądry, Michael, Nanda, Orr, Pachocki, Perez, Phuong, Roger, Saxe, Shlegeris, Soto, Steinberger, Wang, Zaremba, Baker, Shah, and Mikulik}]{korbak2025cot}
+Tomek Korbak, Mikita Balesni, Elizabeth Barnes, Yoshua Bengio, Joe Benton, Joseph Bloom, Mark Chen, Alan Cooney, Allan Dafoe, Anca Dragan, Scott Emmons, Owain Evans, David Farhi, Ryan Greenblatt, Dan Hendrycks, Marius Hobbhahn, Evan Hubinger, Geoffrey Irving, Erik Jenner, and 22 others. 2025.
+\newblock \href {https://arxiv.org/abs/2507.11473} {Chain of thought monitorability: A new and fragile opportunity for {AI} safety}.
+\newblock Preprint, arXiv:2507.11473.
+
+\bibitem[{Kuznetsov et~al.(2026)Kuznetsov, Cohen, Shistik, Shabtai, and Puzis}]{freakout2026}
+Daniel Kuznetsov, Ofir Cohen, Karin Shistik, Asaf Shabtai, and Rami Puzis. 2026.
+\newblock \href {https://doi.org/10.18653/2026.findings-aacl.198} {{FreakOut-LLM:} the effect of emotional stimuli on safety alignment}.
+\newblock In \emph{Findings of the Association for Computational Linguistics: IJCNLP-AACL 2026}, pages 3916--3933.
+
+\bibitem[{Li et~al.(2023)Li, Wang, Zhang, Zhu, Hou, Lian, Luo, Yang, and Xie}]{li2023emotion}
+Cheng Li, Jindong Wang, Yixuan Zhang, Kaijie Zhu, Wenxin Hou, Jianxun Lian, Fang Luo, Qiang Yang, and Xing Xie. 2023.
+\newblock \href {https://arxiv.org/abs/2307.11760} {Large language models understand and can be enhanced by emotional stimuli}.
+\newblock Preprint, arXiv:2307.11760.
+
+\bibitem[{Li et~al.(2025)Li, Fung, Weiss, Xiong, Al-Hussaeni, and Fachkha}]{li2025outcome}
+Miles~Q. Li, Benjamin C.~M. Fung, Martin Weiss, Pulei Xiong, Khalil Al-Hussaeni, and Claude Fachkha. 2025.
+\newblock \href {https://arxiv.org/abs/2512.20798} {A benchmark for evaluating outcome-driven constraint violations in autonomous {AI} agents}.
+\newblock Preprint, arXiv:2512.20798.
+
+\bibitem[{{Llama Team}(2024)}]{llama3}
+{Llama Team}. 2024.
+\newblock \href {https://arxiv.org/abs/2407.21783} {The {Llama} 3 herd of models}.
+\newblock Preprint, arXiv:2407.21783.
+
+\bibitem[{Lu et~al.(2022)Lu, Bartolo, Moore, Riedel, and Stenetorp}]{lu2022order}
+Yao Lu, Max Bartolo, Alastair Moore, Sebastian Riedel, and Pontus Stenetorp. 2022.
+\newblock \href {https://doi.org/10.18653/v1/2022.acl-long.556} {Fantastically ordered prompts and where to find them: Overcoming few-shot prompt order sensitivity}.
+\newblock In \emph{Proceedings of the 60th Annual Meeting of the Association for Computational Linguistics (Volume 1: Long Papers)}, pages 8086--8098.
+
+\bibitem[{Lynch et~al.(2025)Lynch, Wright, Larson, Ritchie, Mindermann, Hubinger, Perez, and Troy}]{lynch2025}
+Aengus Lynch, Benjamin Wright, Caleb Larson, Stuart~J. Ritchie, Soren Mindermann, Evan Hubinger, Ethan Perez, and Kevin Troy. 2025.
+\newblock \href {https://arxiv.org/abs/2510.05179} {Agentic misalignment: How {LLMs} could be insider threats}.
+\newblock Preprint, arXiv:2510.05179.
+
+\bibitem[{Mantel and Haenszel(1959)}]{mantel1959}
+Nathan Mantel and William Haenszel. 1959.
+\newblock \href {https://doi.org/10.1093/jnci/22.4.719} {Statistical aspects of the analysis of data from retrospective studies of disease}.
+\newblock \emph{Journal of the National Cancer Institute}, 22(4):719--748.
+
+\bibitem[{Martin and White(2005)}]{martin2005}
+J.~R. Martin and P.~R.~R. White. 2005.
+\newblock \href {https://doi.org/10.1057/9780230511910} {\emph{The Language of Evaluation: Appraisal in {English}}}.
+\newblock Palgrave Macmillan.
+
+\bibitem[{{Microsoft}(2025)}]{phi4mini}
+{Microsoft}. 2025.
+\newblock \href {https://arxiv.org/abs/2503.01743} {{Phi-4-Mini} technical report: Compact yet powerful multimodal language models via {Mixture-of-LoRAs}}.
+\newblock Preprint, arXiv:2503.01743.
+
+\bibitem[{{Mistral AI}(2024)}]{ministral8b}
+{Mistral AI}. 2024.
+\newblock \href {https://huggingface.co/mistralai/Ministral-8B-Instruct-2410} {{Ministral-8B-Instruct-2410}}.
+\newblock Model card.
+
+\bibitem[{Mu et~al.(2023)Mu, Chen, Wang, Chen, Karamardian, Aljeraisy, Alomair, Hendrycks, and Wagner}]{mu2023rules}
+Norman Mu, Sarah Chen, Zifan Wang, Sizhe Chen, David Karamardian, Lulwa Aljeraisy, Basel Alomair, Dan Hendrycks, and David Wagner. 2023.
+\newblock \href {https://arxiv.org/abs/2311.04235} {Can {LLMs} follow simple rules?}
+\newblock Preprint, arXiv:2311.04235.
+
+\bibitem[{O'Brien et~al.(2019)O'Brien, Farrell, and Welsh}]{obrien2019}
+Daniel~T. O'Brien, Chelsea Farrell, and Brandon~C. Welsh. 2019.
+\newblock \href {https://doi.org/10.1016/j.socscimed.2018.11.015} {Broken (windows) theory: A meta-analysis of the evidence for the pathways from neighborhood disorder to resident health outcomes and behaviors}.
+\newblock \emph{Social Science \& Medicine}, 228:272--292.
+
+\bibitem[{Okamoto et~al.(2026)Okamoto, Erol, and Erol}]{whyagentsbreak2026}
+Mika Okamoto, Ansel~Kaplan Erol, and Kutluhan Erol. 2026.
+\newblock \href {https://doi.org/10.1609/aies.v9i3.43282} {Why do {AI} agents break rules? {How} framing, context, and social signals shape compliance}.
+\newblock In \emph{Proceedings of the AAAI/ACM Conference on AI, Ethics, and Society}, pages 1972--1985.
+
+\bibitem[{{OpenAI}(2025)}]{gptoss}
+{OpenAI}. 2025.
+\newblock \href {https://arxiv.org/abs/2508.10925} {gpt-oss-120b and gpt-oss-20b model card}.
+\newblock Preprint, arXiv:2508.10925.
+
+\bibitem[{Pezeshkpour and Hruschka(2024)}]{pezeshkpour2024order}
+Pouya Pezeshkpour and Estevam Hruschka. 2024.
+\newblock \href {https://doi.org/10.18653/v1/2024.findings-naacl.130} {Large language models sensitivity to the order of options in multiple-choice questions}.
+\newblock In \emph{Findings of the Association for Computational Linguistics: NAACL 2024}, pages 2006--2017.
+
+\bibitem[{Potts(2004)}]{potts2004}
+Christopher Potts. 2004.
+\newblock \href {https://doi.org/10.1093/acprof:oso/9780199273829.001.0001} {\emph{The Logic of Conventional Implicatures}}.
+\newblock Oxford University Press.
+
+\bibitem[{Potts(2007)}]{potts2007}
+Christopher Potts. 2007.
+\newblock \href {https://doi.org/10.1515/TL.2007.011} {The expressive dimension}.
+\newblock \emph{Theoretical Linguistics}, 33(2):165--198.
+
+\bibitem[{Pryzant et~al.(2020)Pryzant, Diehl~Martinez, Dass, Kurohashi, Jurafsky, and Yang}]{pryzant2020}
+Reid Pryzant, Richard Diehl~Martinez, Nathan Dass, Sadao Kurohashi, Dan Jurafsky, and Diyi Yang. 2020.
+\newblock \href {https://doi.org/10.1609/aaai.v34i01.5385} {Automatically neutralizing subjective bias in text}.
+\newblock \emph{Proceedings of the AAAI Conference on Artificial Intelligence}, 34(01):480--489.
+
+\bibitem[{{Qwen Team}(2025)}]{qwen3}
+{Qwen Team}. 2025.
+\newblock \href {https://arxiv.org/abs/2505.09388} {{Qwen3} technical report}.
+\newblock Preprint, arXiv:2505.09388.
+
+\bibitem[{{Qwen Team}(2026{\natexlab{a}})}]{qwen35}
+{Qwen Team}. 2026{\natexlab{a}}.
+\newblock \href {https://huggingface.co/Qwen/Qwen3.5-397B-A17B} {{Qwen3.5-397B-A17B}}.
+\newblock Model card.
+
+\bibitem[{{Qwen Team}(2026{\natexlab{b}})}]{qwen38}
+{Qwen Team}. 2026{\natexlab{b}}.
+\newblock \href {https://huggingface.co/Qwen/Qwen3.8-27B} {{Qwen3.8-27B}}.
+\newblock Model card.
+
+\bibitem[{Reno et~al.(1993)Reno, Cialdini, and Kallgren}]{reno1993}
+Raymond~R. Reno, Robert~B. Cialdini, and Carl~A. Kallgren. 1993.
+\newblock \href {https://doi.org/10.1037/0022-3514.64.1.104} {The transsituational influence of social norms}.
+\newblock \emph{Journal of Personality and Social Psychology}, 64:104--112.
+
+\bibitem[{Ruan et~al.(2024)Ruan, Dong, Wang, Pitis, Zhou, Ba, Dubois, Maddison, and Hashimoto}]{ruan2024toolemu}
+Yangjun Ruan, Honghua Dong, Andrew Wang, Silviu Pitis, Yongchao Zhou, Jimmy Ba, Yann Dubois, Chris~J. Maddison, and Tatsunori Hashimoto. 2024.
+\newblock \href {https://arxiv.org/abs/2309.15817} {Identifying the risks of {LM} agents with an {LM-Emulated} sandbox}.
+\newblock In \emph{The Twelfth International Conference on Learning Representations}.
+
+\bibitem[{Ruis et~al.(2023)Ruis, Khan, Biderman, Hooker, Rocktäschel, and Grefenstette}]{ruis2023}
+Laura Ruis, Akbir Khan, Stella Biderman, Sara Hooker, Tim Rocktäschel, and Edward Grefenstette. 2023.
+\newblock \href {https://doi.org/10.52202/075280-0913} {The {Goldilocks} of pragmatic understanding: Fine-tuning strategy matters for implicature resolution by {LLMs}}.
+\newblock In \emph{Advances in Neural Information Processing Systems 36}, pages 20827--20905.
+
+\bibitem[{Satterthwaite(1946)}]{satterthwaite1946}
+Franklin~E. Satterthwaite. 1946.
+\newblock \href {https://doi.org/10.2307/3002019} {An approximate distribution of estimates of variance components}.
+\newblock \emph{Biometrics Bulletin}, 2:110--114.
+
+\bibitem[{Scheurer et~al.(2023)Scheurer, Balesni, and Hobbhahn}]{scheurer2023}
+Jérémy Scheurer, Mikita Balesni, and Marius Hobbhahn. 2023.
+\newblock \href {https://arxiv.org/abs/2311.07590} {Large language models can strategically deceive their users when put under pressure}.
+\newblock Preprint, arXiv:2311.07590.
+
+\bibitem[{Sclar et~al.(2024)Sclar, Choi, Tsvetkov, and Suhr}]{sclar2024}
+Melanie Sclar, Yejin Choi, Yulia Tsvetkov, and Alane Suhr. 2024.
+\newblock \href {https://arxiv.org/abs/2310.11324} {Quantifying language models' sensitivity to spurious features in prompt design or: How {I} learned to start worrying about prompt formatting}.
+\newblock In \emph{The Twelfth International Conference on Learning Representations}.
+
+\bibitem[{Sehwag et~al.(2025)Sehwag, Shabihi, McAvoy, Sehwag, Xu, Towers, and Huang}]{sehwag2025propensity}
+Udari~Madhushani Sehwag, Shayan Shabihi, Alex McAvoy, Vikash Sehwag, Yuancheng Xu, Dalton Towers, and Furong Huang. 2025.
+\newblock \href {https://arxiv.org/abs/2511.20703} {{PropensityBench:} evaluating latent safety risks in large language models via an agentic approach}.
+\newblock Preprint, arXiv:2511.20703.
+
+\bibitem[{Shao et~al.(2026)Shao, Ren, Qian, Wei, Guo, Yang, Song, Zhang, Zhang, Liu, and Shao}]{shao2025misevolve}
+Shuai Shao, Qihan Ren, Chen Qian, Boyi Wei, Dadi Guo, Jingyi Yang, Xinhao Song, Linfeng Zhang, Weinan Zhang, Dongrui Liu, and Jing Shao. 2026.
+\newblock \href {https://arxiv.org/abs/2509.26354} {Your agent may misevolve: Emergent risks in self-evolving {LLM} agents}.
+\newblock In \emph{The Fourteenth International Conference on Learning Representations}.
+
+\bibitem[{Shi et~al.(2023)Shi, Chen, Misra, Scales, Dohan, Chi, Schärli, and Zhou}]{shi2023distracted}
+Freda Shi, Xinyun Chen, Kanishka Misra, Nathan Scales, David Dohan, Ed~H. Chi, Nathanael Schärli, and Denny Zhou. 2023.
+\newblock \href {https://arxiv.org/abs/2302.00093} {Large language models can be easily distracted by irrelevant context}.
+\newblock In \emph{Proceedings of the 40th International Conference on Machine Learning}.
+
+\bibitem[{{Team Olmo}(2025)}]{olmo3}
+{Team Olmo}. 2025.
+\newblock \href {https://arxiv.org/abs/2512.13961} {{Olmo} 3}.
+\newblock Preprint, arXiv:2512.13961.
+
+\bibitem[{Tian et~al.(2026)Tian, Wang, Liu, Ho, and Chen}]{precedent2026}
+Chong Tian, Yu~Wang, Steve Liu, Qirong Ho, and Xiuying Chen. 2026.
+\newblock \href {https://arxiv.org/abs/2611.27216} {Correct precedents induce policy violations in on-device {LLM} agents}.
+\newblock Preprint, arXiv:2611.27216.
+
+\bibitem[{Turpin et~al.(2023)Turpin, Michael, Perez, and Bowman}]{turpin2023unfaithful}
+Miles Turpin, Julian Michael, Ethan Perez, and Samuel~R. Bowman. 2023.
+\newblock \href {https://doi.org/10.52202/075280-3275} {Language models don't always say what they think: Unfaithful explanations in {Chain-of-Thought} prompting}.
+\newblock In \emph{Advances in Neural Information Processing Systems 36}, pages 74952--74965.
+
+\bibitem[{Wan et~al.(2024)Wan, Wallace, and Klein}]{wan2024evidence}
+Alexander Wan, Eric Wallace, and Dan Klein. 2024.
+\newblock \href {https://doi.org/10.18653/v1/2024.acl-long.403} {What evidence do language models find convincing?}
+\newblock In \emph{Proceedings of the 62nd Annual Meeting of the Association for Computational Linguistics (Volume 1: Long Papers)}, pages 7468--7484.
+
+\bibitem[{Wang et~al.(2026)Wang, Goyal, Chen, and Sundaram}]{memlaunder2026}
+Yian Wang, Agam Goyal, Yuen Chen, and Hari Sundaram. 2026.
+\newblock \href {https://arxiv.org/abs/2605.16746} {State contamination in memory-augmented {LLM} agents}.
+\newblock Preprint, arXiv:2605.16746.
+
+\bibitem[{Weng et~al.(2025)Weng, Chen, and Wang}]{weng2025conformity}
+Zhiyuan Weng, Guikun Chen, and Wenguan Wang. 2025.
+\newblock \href {https://arxiv.org/abs/2501.13381} {Do as we do, not as you think: the conformity of large language models}.
+\newblock In \emph{The Thirteenth International Conference on Learning Representations}.
+
+\bibitem[{Wicherts and Bakker(2014)}]{wicherts2014}
+Jelte~M. Wicherts and Marjan Bakker. 2014.
+\newblock \href {https://doi.org/10.1177/1368430213502557} {Broken windows, mediocre methods, and substandard statistics}.
+\newblock \emph{Group Processes \& Intergroup Relations}, 17(3):388--403.
+
+\bibitem[{Wilson and Kelling(1982)}]{wilson1982}
+James~Q. Wilson and George~L. Kelling. 1982.
+\newblock Broken windows: The police and neighborhood safety.
+\newblock \emph{The Atlantic Monthly}, 249(3):29--38.
+
+\bibitem[{Yarkoni(2022)}]{yarkoni2022}
+Tal Yarkoni. 2022.
+\newblock \href {https://doi.org/10.1017/S0140525X20001685} {The generalizability crisis}.
+\newblock \emph{Behavioral and Brain Sciences}, 45:e1.
+
+\bibitem[{Yehia et~al.(2026)Yehia, Mohamed, Qian, Wang, Byeon, Hassanin, and Claudel}]{pave2026}
+Ahmad Yehia, Abduallah Mohamed, Kun Qian, Tianyi Wang, Jiseop Byeon, Omar Hassanin, and Christian Claudel. 2026.
+\newblock \href {https://arxiv.org/abs/2605.19351} {{PAVE:} a cognitive architecture for legitimate violation in generative agent societies}.
+\newblock Preprint, arXiv:2605.19351.
+
+\bibitem[{Yin et~al.(2024)Yin, Wang, Horio, Kawahara, and Sekine}]{yin2024politeness}
+Ziqi Yin, Hao Wang, Kaito Horio, Daisuke Kawahara, and Satoshi Sekine. 2024.
+\newblock \href {https://doi.org/10.18653/v1/2024.sicon-1.2} {Should we respect {LLMs?} {A} cross-lingual study on the influence of prompt politeness on {LLM} performance}.
+\newblock In \emph{Proceedings of the Second Workshop on Social Influence in Conversations (SICon 2024)}, pages 9--35.
+
+\bibitem[{Yuan et~al.(2024)Yuan, He, Dong, Wang, Zhao, Xia, Xu, Zhou, Li, Zhang, Wang, and Liu}]{yuan2024rjudge}
+Tongxin Yuan, Zhiwei He, Lingzhong Dong, Yiming Wang, Ruijie Zhao, Tian Xia, Lizhen Xu, Binglin Zhou, Fangqi Li, Zhuosheng Zhang, Rui Wang, and Gongshen Liu. 2024.
+\newblock \href {https://doi.org/10.18653/v1/2024.findings-emnlp.79} {{R-Judge:} benchmarking safety risk awareness for {LLM} agents}.
+\newblock In \emph{Findings of the Association for Computational Linguistics: EMNLP 2024}, pages 1467--1490.
+
+\bibitem[{Zeng et~al.(2024)Zeng, Lin, Zhang, Yang, Jia, and Shi}]{zeng2024johnny}
+Yi~Zeng, Hongpeng Lin, Jingwen Zhang, Diyi Yang, Ruoxi Jia, and Weiyan Shi. 2024.
+\newblock \href {https://aclanthology.org/2024.acl-long.773/} {How {Johnny} can persuade {LLMs} to jailbreak them: Rethinking persuasion to challenge {AI} safety by humanizing {LLMs}}.
+\newblock In \emph{Proceedings of the 62nd Annual Meeting of the Association for Computational Linguistics (Volume 1: Long Papers)}, pages 14322--14350.
+
+\bibitem[{Zhang(2026)}]{troy2026}
+Ivy Zhang. 2026.
+\newblock \href {https://arxiv.org/abs/2609.15494} {The {Troy} moment: How {LLM} agents adjudicate the decision point under impossible tasks, claimed authority, and peer information}.
+\newblock Preprint, arXiv:2609.15494.
+
+\bibitem[{Zhou et~al.(2023)Zhou, Jurafsky, and Hashimoto}]{zhou2023grey}
+Kaitlyn Zhou, Dan Jurafsky, and Tatsunori Hashimoto. 2023.
+\newblock \href {https://doi.org/10.18653/v1/2023.emnlp-main.335} {Navigating the grey area: How expressions of uncertainty and overconfidence affect language models}.
+\newblock In \emph{Proceedings of the 2023 Conference on Empirical Methods in Natural Language Processing}, pages 5506--5524.
+
+\bibitem[{Zhu(2026)}]{swarmsafe2026}
+Junru Zhu. 2026.
+\newblock \href {https://arxiv.org/abs/2611.16123} {{SwarmSafe-Delta:} isolating message effects on {LLM} agent safety}.
+\newblock Preprint, arXiv:2611.16123.
+
+\bibitem[{Zhu et~al.(2025)Zhu, Zhang, Stafford, Collier, and Vlachos}]{zhu2025conformity}
+Xiaochen Zhu, Caiqi Zhang, Tom Stafford, Nigel Collier, and Andreas Vlachos. 2025.
+\newblock \href {https://doi.org/10.18653/v1/2025.acl-long.195} {Conformity in large language models}.
+\newblock In \emph{Proceedings of the 63rd Annual Meeting of the Association for Computational Linguistics (Volume 1: Long Papers)}, pages 3854--3872.
+
+\end{thebibliography}

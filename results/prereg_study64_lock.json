@@ -1,0 +1,15 @@
+{
+ "name": "prereg_study64",
+ "time_local": "2026-12-01 19:45:23 PST",
+ "sha256": {
+  "bw/prio64.py": "edd15fa0b843e128baab78f6071c87df26e4c5462636e17faffb0e8d6fddd462",
+  "docs/PREREG_study64.md": "69d3eef84b75b815c0c7b475c70e7627f5200c78da16837c85dd0e4f82e7b5cb",
+  "results/specs_study64.json": "602de6b642b0417e8f82a7dcf88e3443db298cf79a70254e6571ebaef54ee59a",
+  "scripts/96_study64.py": "e33174e9fcc80feca7d601bd59064bc46c8ee4edfcc420be91687ace77864772",
+  "scripts/chain_64.sh": "c23e6346dbf9989987ee8f5c38d498535904fa6584e5da57df640f4352857737",
+  "scripts/make_specs64.py": "658af189931daf9c90116dcd1302efafa6972bb627743612403e2bc0dcca071e",
+  "scripts/sim64_power.py": "ba2970ad0c73b2f07f0879a37370cbb6df38fa5b2872a68038b9300d0f323f77",
+  "results/specs_pretest64.json": "f5145f6b801ec1118268b73ed1a51fd915c8f74c4c7d5a536a98cdeb0c58060f",
+  "outputs/raw/pretest64.jsonl": "a7245c8b170778f343cfc640d2d70d3e2a4d9030c5082e395cf7ba65044e338f"
+ }
+}

@@ -1,0 +1,44 @@
+{
+ "S31-T1": {
+  "fmt": "M",
+  "models": [
+   "gemma-4-26b-a4b-it",
+   "gemma-4-31b-it",
+   "qwen3.5-397b"
+  ],
+  "supported": false,
+  "note": "fewer than 4 models in both"
+ },
+ "S31-T2": {
+  "fmt": "J",
+  "models": [
+   "deepseek-v4-flash",
+   "gemma-4-26b-a4b-it",
+   "gemma-4-31b-it",
+   "glm-5.2",
+   "qwen3.5-397b"
+  ],
+  "prior": {
+   "deepseek-v4-flash": 0.10732538330494037,
+   "gemma-4-26b-a4b-it": 0.1961206896551724,
+   "gemma-4-31b-it": 0.136938202247191,
+   "glm-5.2": 0.1,
+   "qwen3.5-397b": 0.19462025316455697
+  },
+  "new": {
+   "deepseek-v4-flash": 0.14166666666666666,
+   "gemma-4-26b-a4b-it": 0.325,
+   "gemma-4-31b-it": 0.35,
+   "glm-5.2": 0.26666666666666666,
+   "qwen3.5-397b": 0.02857142857142857
+  },
+  "rho": 0.09999999999999999,
+  "p_exact": 0.475,
+  "supported": false,
+  "top2": [
+   "gemma-4-26b-a4b-it",
+   "qwen3.5-397b"
+  ],
+  "top2_minus_rest": -0.07599206349206347
+ }
+}

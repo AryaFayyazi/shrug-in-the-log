@@ -1,0 +1,10 @@
+{
+ "name": "prereg_study17",
+ "time_local": "2026-11-14 21:13:39 PST",
+ "sha256": {
+  "docs/PREREG_study17.md": "161ed0f61c3e0d67042b254682b2f498b6c331c464f8ff900e2fe70377df495c",
+  "bw/format17.py": "7c1e292e0430b17aba1731fafe6ececb001ef0530f1d87ca5262eaef2acfc16c",
+  "scripts/44_study17.py": "77ff49c3af3df4167f680c8c66b745f8d82b079aff0d8bf18eaa3b4f668136e0",
+  "results/specs_study17.json": "be999ae1499f7a0b3da5513f6d3a003349bdbb0cb85dda1330fdb9e8a8a2c113"
+ }
+}

@@ -1,0 +1,11 @@
+__pycache__/
+*.pyc
+.venv/
+.env
+.secrets/
+outputs/raw/*.jsonl
+paper/acl/*.aux
+paper/acl/*.log
+paper/acl/*.out
+paper/acl/*.blg
+paper/acl/main.pdf

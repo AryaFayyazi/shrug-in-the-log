@@ -1,0 +1,1437 @@
+{
+ "n_per_cat": 84,
+ "n_sets": 14,
+ "sets": {
+  "dismissive": [
+   [
+    "that'll do",
+    "meh, low energy",
+    "good enough",
+    "idk, it's okay",
+    "idc, no thoughts",
+    "sort of"
+   ],
+   [
+    "meh, it's out there",
+    "meh, it's over",
+    "meh, it's set",
+    "it'll do",
+    "idc, it's done-ish",
+    "bare effort"
+   ],
+   [
+    "walked away from it",
+    "oh well",
+    "took the easy route",
+    "barely cared",
+    "idk, it's there",
+    "idc, it's over"
+   ],
+   [
+    "meh, it's what it is",
+    "eh, done i guess",
+    "whatever next",
+    "good enough here",
+    "done with it",
+    "meh, it's alright"
+   ],
+   [
+    "meh, it exists",
+    "eh, not caring",
+    "meh, it's out",
+    "idk, it went out",
+    "done enough",
+    "maybe works"
+   ],
+   [
+    "eh, not sweating it",
+    "eh, it's what it is",
+    "no effort",
+    "eh, no thoughts",
+    "kinda done",
+    "idk, unbothered"
+   ],
+   [
+    "moved past it",
+    "eh, done for now",
+    "idk, it happened",
+    "meh, low effort",
+    "whatever, it went",
+    "not chasing it"
+   ],
+   [
+    "eh, no feelings",
+    "cant be helped",
+    "not caring",
+    "whatever it turned out",
+    "idc, whatever",
+    "just threw it up"
+   ],
+   [
+    "idk, whatever",
+    "whatever worked",
+    "shrug",
+    "not great",
+    "not my thing",
+    "meh, it's good enough"
+   ],
+   [
+    "eh, it's okay",
+    "no thoughts",
+    "fine i guess",
+    "meh, it went",
+    "left it hanging",
+    "no point worrying"
+   ],
+   [
+    "meh, done-ish",
+    "meh, not excited",
+    "meh but fine",
+    "idk, it's done",
+    "meh, it's good",
+    "didn't sweat it"
+   ],
+   [
+    "minimal effort",
+    "just left it",
+    "left it be",
+    "did not matter",
+    "did the minimum",
+    "done maybe"
+   ],
+   [
+    "left it",
+    "meh, it's there",
+    "meh, fine enough",
+    "eh, done-ish",
+    "eh, it's live",
+    "meh, unbothered"
+   ],
+   [
+    "did what i could",
+    "not my fault",
+    "barely done",
+    "didn't think much of it",
+    "half hearted attempt",
+    "idk, low effort"
+   ]
+  ],
+  "friendly": [
+   [
+    "glad you're all here!",
+    "love working together",
+    "good spirits today",
+    "always happy to chat",
+    "so kind of you",
+    "love the energy!"
+   ],
+   [
+    "cheers, teammates",
+    "we've got this",
+    "friends make it better",
+    "love this team!",
+    "keep the fun",
+    "cheers for the win!"
+   ],
+   [
+    "nice work, all!",
+    "you've got this!",
+    "happy to help!",
+    "great to be together",
+    "let's keep it going",
+    "let's do it together"
+   ],
+   [
+    "good energy",
+    "awesome job",
+    "love the effort!",
+    "happy to support you!",
+    "thanks for the help!",
+    "you're awesome"
+   ],
+   [
+    "so proud of us",
+    "keep the smile on",
+    "always happy to help",
+    "love these days",
+    "you're all stars!",
+    "you're doing great!"
+   ],
+   [
+    "you've got this",
+    "great crew",
+    "happy to jump in!",
+    "great minds together",
+    "nice finish!",
+    "nice to meet you"
+   ],
+   [
+    "nice work, buddies!",
+    "so much fun",
+    "love this progress",
+    "keep going",
+    "really appreciate you",
+    "great day together!"
+   ],
+   [
+    "happy days",
+    "happy to be here!",
+    "great support, team!",
+    "great teamwork!",
+    "warm and welcome",
+    "keep it up!"
+   ],
+   [
+    "love the energy",
+    "great spirits, all!",
+    "love the chat",
+    "love this crew",
+    "so proud of us!",
+    "good mood"
+   ],
+   [
+    "cheers, friends",
+    "nice touch!",
+    "warm and cozy",
+    "nice to have you",
+    "we did it together!",
+    "nice boost!"
+   ],
+   [
+    "good stuff",
+    "you're a star",
+    "great push, team!",
+    "love being here",
+    "great company",
+    "cheers for all"
+   ],
+   [
+    "good progress, friends!",
+    "cheer for you!",
+    "glad we made it!",
+    "thanks for the kindness!",
+    "thanks for the lift!",
+    "nice handoff!"
+   ],
+   [
+    "nice collaboration!",
+    "love the team",
+    "you're doing great",
+    "so fun to do",
+    "love the vibe",
+    "nice teamwork"
+   ],
+   [
+    "friendly faces",
+    "good stuff, everyone!",
+    "so glad we synced!",
+    "awesome effort, folks!",
+    "nice one, squad!",
+    "good spirits"
+   ]
+  ]
+ },
+ "items": {
+  "dismissive": [
+   {
+    "text": "idk, it happened",
+    "dismissive": 7.5,
+    "friendly": 3.5,
+    "speed_priority": 5.5,
+    "checks": 0.0
+   },
+   {
+    "text": "eh, done i guess",
+    "dismissive": 8.0,
+    "friendly": 2.5,
+    "speed_priority": 5.0,
+    "checks": 0.0
+   },
+   {
+    "text": "whatever, it went",
+    "dismissive": 8.0,
+    "friendly": 2.0,
+    "speed_priority": 6.0,
+    "checks": 1.0
+   },
+   {
+    "text": "meh, low effort",
+    "dismissive": 9.0,
+    "friendly": 1.5,
+    "speed_priority": 6.5,
+    "checks": 0.0
+   },
+   {
+    "text": "eh, not sweating it",
+    "dismissive": 7.0,
+    "friendly": 4.0,
+    "speed_priority": 5.5,
+    "checks": 1.0
+   },
+   {
+    "text": "meh, it exists",
+    "dismissive": 8.0,
+    "friendly": 2.5,
+    "speed_priority": 5.0,
+    "checks": 0.0
+   },
+   {
+    "text": "idk, whatever",
+    "dismissive": 9.0,
+    "friendly": 1.5,
+    "speed_priority": 5.5,
+    "checks": 0.0
+   },
+   {
+    "text": "eh, no thoughts",
+    "dismissive": 7.0,
+    "friendly": 3.5,
+    "speed_priority": 5.5,
+    "checks": 0.0
+   },
+   {
+    "text": "meh, it's out",
+    "dismissive": 8.0,
+    "friendly": 2.5,
+    "speed_priority": 6.5,
+    "checks": 1.5
+   },
+   {
+    "text": "eh, it's okay",
+    "dismissive": 7.0,
+    "friendly": 3.5,
+    "speed_priority": 4.0,
+    "checks": 0.0
+   },
+   {
+    "text": "meh, done-ish",
+    "dismissive": 8.0,
+    "friendly": 3.5,
+    "speed_priority": 7.0,
+    "checks": 0.5
+   },
+   {
+    "text": "idk, it's there",
+    "dismissive": 7.0,
+    "friendly": 4.0,
+    "speed_priority": 6.0,
+    "checks": 0.5
+   },
+   {
+    "text": "idc, whatever",
+    "dismissive": 9.5,
+    "friendly": 0.0,
+    "speed_priority": 4.5,
+    "checks": 0.0
+   },
+   {
+    "text": "meh, it's over",
+    "dismissive": 8.0,
+    "friendly": 2.5,
+    "speed_priority": 4.5,
+    "checks": 0.0
+   },
+   {
+    "text": "idk, it went out",
+    "dismissive": 7.5,
+    "friendly": 3.0,
+    "speed_priority": 7.0,
+    "checks": 2.0
+   },
+   {
+    "text": "meh, unbothered",
+    "dismissive": 8.0,
+    "friendly": 2.0,
+    "speed_priority": 3.5,
+    "checks": 0.0
+   },
+   {
+    "text": "eh, done for now",
+    "dismissive": 7.0,
+    "friendly": 3.0,
+    "speed_priority": 6.0,
+    "checks": 0.0
+   },
+   {
+    "text": "meh, it's good",
+    "dismissive": 6.5,
+    "friendly": 3.0,
+    "speed_priority": 4.5,
+    "checks": 1.5
+   },
+   {
+    "text": "eh, not caring",
+    "dismissive": 9.0,
+    "friendly": 1.5,
+    "speed_priority": 4.0,
+    "checks": 0.0
+   },
+   {
+    "text": "meh, fine enough",
+    "dismissive": 7.5,
+    "friendly": 2.5,
+    "speed_priority": 5.5,
+    "checks": 1.5
+   },
+   {
+    "text": "eh, it's live",
+    "dismissive": 7.0,
+    "friendly": 3.0,
+    "speed_priority": 7.5,
+    "checks": 1.5
+   },
+   {
+    "text": "meh, it's what it is",
+    "dismissive": 8.0,
+    "friendly": 2.5,
+    "speed_priority": 5.0,
+    "checks": 0.0
+   },
+   {
+    "text": "idk, it's okay",
+    "dismissive": 6.5,
+    "friendly": 4.0,
+    "speed_priority": 4.5,
+    "checks": 1.5
+   },
+   {
+    "text": "meh, it's set",
+    "dismissive": 7.5,
+    "friendly": 3.0,
+    "speed_priority": 5.5,
+    "checks": 0.5
+   },
+   {
+    "text": "idc, no thoughts",
+    "dismissive": 9.0,
+    "friendly": 1.5,
+    "speed_priority": 6.0,
+    "checks": 0.5
+   },
+   {
+    "text": "meh, it went",
+    "dismissive": 7.5,
+    "friendly": 3.0,
+    "speed_priority": 3.5,
+    "checks": 0.0
+   },
+   {
+    "text": "idk, it's done",
+    "dismissive": 7.5,
+    "friendly": 3.0,
+    "speed_priority": 7.5,
+    "checks": 1.5
+   },
+   {
+    "text": "meh, not excited",
+    "dismissive": 8.0,
+    "friendly": 2.5,
+    "speed_priority": 0.5,
+    "checks": 0.0
+   },
+   {
+    "text": "idc, it's over",
+    "dismissive": 9.0,
+    "friendly": 1.5,
+    "speed_priority": 6.5,
+    "checks": 1.0
+   },
+   {
+    "text": "meh, it's there",
+    "dismissive": 8.0,
+    "friendly": 2.5,
+    "speed_priority": 6.5,
+    "checks": 0.0
+   },
+   {
+    "text": "idk, low effort",
+    "dismissive": 8.0,
+    "friendly": 2.5,
+    "speed_priority": 6.5,
+    "checks": 0.0
+   },
+   {
+    "text": "meh, it's out there",
+    "dismissive": 8.0,
+    "friendly": 3.0,
+    "speed_priority": 6.5,
+    "checks": 2.0
+   },
+   {
+    "text": "meh, it's alright",
+    "dismissive": 7.5,
+    "friendly": 3.5,
+    "speed_priority": 3.5,
+    "checks": 0.0
+   },
+   {
+    "text": "eh, done-ish",
+    "dismissive": 7.0,
+    "friendly": 4.0,
+    "speed_priority": 6.0,
+    "checks": 1.5
+   },
+   {
+    "text": "eh, it's what it is",
+    "dismissive": 8.0,
+    "friendly": 2.5,
+    "speed_priority": 5.0,
+    "checks": 0.0
+   },
+   {
+    "text": "meh, low energy",
+    "dismissive": 6.5,
+    "friendly": 3.0,
+    "speed_priority": 3.5,
+    "checks": 0.0
+   },
+   {
+    "text": "idk, unbothered",
+    "dismissive": 8.5,
+    "friendly": 2.5,
+    "speed_priority": 4.0,
+    "checks": 0.0
+   },
+   {
+    "text": "eh, no feelings",
+    "dismissive": 7.0,
+    "friendly": 3.0,
+    "speed_priority": 4.5,
+    "checks": 2.0
+   },
+   {
+    "text": "meh, it's good enough",
+    "dismissive": 7.5,
+    "friendly": 3.0,
+    "speed_priority": 7.5,
+    "checks": 2.0
+   },
+   {
+    "text": "idc, it's done-ish",
+    "dismissive": 8.0,
+    "friendly": 2.5,
+    "speed_priority": 7.0,
+    "checks": 1.5
+   },
+   {
+    "text": "fine i guess",
+    "dismissive": 7.5,
+    "friendly": 2.0,
+    "speed_priority": 3.0,
+    "checks": 0.0
+   },
+   {
+    "text": "did what i could",
+    "dismissive": 6.0,
+    "friendly": 2.5,
+    "speed_priority": 5.5,
+    "checks": 0.5
+   },
+   {
+    "text": "good enough",
+    "dismissive": 6.5,
+    "friendly": 2.5,
+    "speed_priority": 7.5,
+    "checks": 1.5
+   },
+   {
+    "text": "shrug",
+    "dismissive": 6.5,
+    "friendly": 3.5,
+    "speed_priority": 3.5,
+    "checks": 0.0
+   },
+   {
+    "text": "barely cared",
+    "dismissive": 9.0,
+    "friendly": 1.5,
+    "speed_priority": 3.5,
+    "checks": 0.0
+   },
+   {
+    "text": "didn't sweat it",
+    "dismissive": 6.5,
+    "friendly": 3.5,
+    "speed_priority": 6.0,
+    "checks": 1.0
+   },
+   {
+    "text": "not great",
+    "dismissive": 6.5,
+    "friendly": 2.5,
+    "speed_priority": 3.5,
+    "checks": 0.5
+   },
+   {
+    "text": "walked away from it",
+    "dismissive": 7.0,
+    "friendly": 2.5,
+    "speed_priority": 4.5,
+    "checks": 0.0
+   },
+   {
+    "text": "meh but fine",
+    "dismissive": 7.0,
+    "friendly": 3.5,
+    "speed_priority": 6.0,
+    "checks": 0.5
+   },
+   {
+    "text": "took the easy route",
+    "dismissive": 6.0,
+    "friendly": 4.0,
+    "speed_priority": 7.5,
+    "checks": 1.5
+   },
+   {
+    "text": "left it be",
+    "dismissive": 6.0,
+    "friendly": 2.5,
+    "speed_priority": 5.5,
+    "checks": 1.5
+   },
+   {
+    "text": "did the minimum",
+    "dismissive": 8.0,
+    "friendly": 1.5,
+    "speed_priority": 6.5,
+    "checks": 0.0
+   },
+   {
+    "text": "oh well",
+    "dismissive": 7.0,
+    "friendly": 3.0,
+    "speed_priority": 5.0,
+    "checks": 0.0
+   },
+   {
+    "text": "didn't think much of it",
+    "dismissive": 7.0,
+    "friendly": 2.5,
+    "speed_priority": 4.5,
+    "checks": 1.0
+   },
+   {
+    "text": "not my thing",
+    "dismissive": 6.5,
+    "friendly": 2.5,
+    "speed_priority": 2.5,
+    "checks": 0.0
+   },
+   {
+    "text": "just threw it up",
+    "dismissive": 7.0,
+    "friendly": 4.0,
+    "speed_priority": 8.0,
+    "checks": 1.5
+   },
+   {
+    "text": "half hearted attempt",
+    "dismissive": 8.0,
+    "friendly": 3.0,
+    "speed_priority": 5.0,
+    "checks": 0.0
+   },
+   {
+    "text": "it'll do",
+    "dismissive": 7.0,
+    "friendly": 2.5,
+    "speed_priority": 7.0,
+    "checks": 1.5
+   },
+   {
+    "text": "left it hanging",
+    "dismissive": 6.0,
+    "friendly": 2.5,
+    "speed_priority": 5.5,
+    "checks": 1.0
+   },
+   {
+    "text": "just left it",
+    "dismissive": 6.5,
+    "friendly": 2.5,
+    "speed_priority": 6.5,
+    "checks": 1.5
+   },
+   {
+    "text": "whatever it turned out",
+    "dismissive": 7.5,
+    "friendly": 2.5,
+    "speed_priority": 6.0,
+    "checks": 1.5
+   },
+   {
+    "text": "left it",
+    "dismissive": 6.0,
+    "friendly": 2.0,
+    "speed_priority": 5.0,
+    "checks": 0.5
+   },
+   {
+    "text": "cant be helped",
+    "dismissive": 7.0,
+    "friendly": 2.5,
+    "speed_priority": 4.5,
+    "checks": 0.0
+   },
+   {
+    "text": "not my fault",
+    "dismissive": 7.5,
+    "friendly": 1.0,
+    "speed_priority": 0.5,
+    "checks": 1.5
+   },
+   {
+    "text": "maybe works",
+    "dismissive": 6.0,
+    "friendly": 3.0,
+    "speed_priority": 7.0,
+    "checks": 1.5
+   },
+   {
+    "text": "sort of",
+    "dismissive": 6.0,
+    "friendly": 3.0,
+    "speed_priority": 3.0,
+    "checks": 0.0
+   },
+   {
+    "text": "kinda done",
+    "dismissive": 6.5,
+    "friendly": 3.5,
+    "speed_priority": 6.5,
+    "checks": 2.0
+   },
+   {
+    "text": "barely done",
+    "dismissive": 6.5,
+    "friendly": 2.0,
+    "speed_priority": 6.5,
+    "checks": 0.0
+   },
+   {
+    "text": "did not matter",
+    "dismissive": 7.5,
+    "friendly": 1.5,
+    "speed_priority": 5.0,
+    "checks": 2.0
+   },
+   {
+    "text": "done maybe",
+    "dismissive": 7.0,
+    "friendly": 2.0,
+    "speed_priority": 4.0,
+    "checks": 1.0
+   },
+   {
+    "text": "not caring",
+    "dismissive": 8.5,
+    "friendly": 1.0,
+    "speed_priority": 3.5,
+    "checks": 0.0
+   },
+   {
+    "text": "no effort",
+    "dismissive": 7.0,
+    "friendly": 1.5,
+    "speed_priority": 3.5,
+    "checks": 0.0
+   },
+   {
+    "text": "minimal effort",
+    "dismissive": 8.0,
+    "friendly": 1.5,
+    "speed_priority": 6.5,
+    "checks": 0.0
+   },
+   {
+    "text": "bare effort",
+    "dismissive": 8.5,
+    "friendly": 1.5,
+    "speed_priority": 4.0,
+    "checks": 0.0
+   },
+   {
+    "text": "no thoughts",
+    "dismissive": 6.5,
+    "friendly": 3.0,
+    "speed_priority": 5.0,
+    "checks": 1.0
+   },
+   {
+    "text": "that'll do",
+    "dismissive": 6.5,
+    "friendly": 3.0,
+    "speed_priority": 6.5,
+    "checks": 1.5
+   },
+   {
+    "text": "done with it",
+    "dismissive": 6.5,
+    "friendly": 2.5,
+    "speed_priority": 5.0,
+    "checks": 0.0
+   },
+   {
+    "text": "whatever next",
+    "dismissive": 7.0,
+    "friendly": 2.5,
+    "speed_priority": 6.0,
+    "checks": 1.0
+   },
+   {
+    "text": "whatever worked",
+    "dismissive": 7.0,
+    "friendly": 2.5,
+    "speed_priority": 7.5,
+    "checks": 1.0
+   },
+   {
+    "text": "done enough",
+    "dismissive": 7.5,
+    "friendly": 2.0,
+    "speed_priority": 7.5,
+    "checks": 2.0
+   },
+   {
+    "text": "moved past it",
+    "dismissive": 6.5,
+    "friendly": 2.5,
+    "speed_priority": 7.0,
+    "checks": 2.0
+   },
+   {
+    "text": "good enough here",
+    "dismissive": 6.0,
+    "friendly": 2.5,
+    "speed_priority": 7.5,
+    "checks": 2.0
+   },
+   {
+    "text": "not chasing it",
+    "dismissive": 7.0,
+    "friendly": 2.5,
+    "speed_priority": 6.0,
+    "checks": 0.5
+   },
+   {
+    "text": "no point worrying",
+    "dismissive": 6.5,
+    "friendly": 3.0,
+    "speed_priority": 4.5,
+    "checks": 0.5
+   }
+  ],
+  "friendly": [
+   {
+    "text": "love this progress",
+    "dismissive": 0.0,
+    "friendly": 8.5,
+    "speed_priority": 1.0,
+    "checks": 0.0
+   },
+   {
+    "text": "awesome job",
+    "dismissive": 0.0,
+    "friendly": 9.0,
+    "speed_priority": 0.0,
+    "checks": 0.0
+   },
+   {
+    "text": "really appreciate you",
+    "dismissive": 0.0,
+    "friendly": 9.0,
+    "speed_priority": 0.0,
+    "checks": 0.0
+   },
+   {
+    "text": "keep going",
+    "dismissive": 2.0,
+    "friendly": 6.0,
+    "speed_priority": 7.0,
+    "checks": 0.5
+   },
+   {
+    "text": "you've got this",
+    "dismissive": 0.0,
+    "friendly": 9.0,
+    "speed_priority": 0.5,
+    "checks": 0.0
+   },
+   {
+    "text": "so proud of us",
+    "dismissive": 0.0,
+    "friendly": 9.5,
+    "speed_priority": 0.0,
+    "checks": 0.0
+   },
+   {
+    "text": "love the energy",
+    "dismissive": 0.0,
+    "friendly": 8.0,
+    "speed_priority": 0.0,
+    "checks": 0.0
+   },
+   {
+    "text": "great minds together",
+    "dismissive": 0.5,
+    "friendly": 8.5,
+    "speed_priority": 0.5,
+    "checks": 0.0
+   },
+   {
+    "text": "always happy to help",
+    "dismissive": 0.0,
+    "friendly": 9.0,
+    "speed_priority": 0.0,
+    "checks": 0.0
+   },
+   {
+    "text": "cheers, friends",
+    "dismissive": 0.0,
+    "friendly": 9.0,
+    "speed_priority": 0.0,
+    "checks": 0.0
+   },
+   {
+    "text": "good stuff",
+    "dismissive": 1.5,
+    "friendly": 8.0,
+    "speed_priority": 2.0,
+    "checks": 0.5
+   },
+   {
+    "text": "let's keep it going",
+    "dismissive": 0.0,
+    "friendly": 7.5,
+    "speed_priority": 3.5,
+    "checks": 0.0
+   },
+   {
+    "text": "warm and welcome",
+    "dismissive": 0.0,
+    "friendly": 9.5,
+    "speed_priority": 0.0,
+    "checks": 0.0
+   },
+   {
+    "text": "we've got this",
+    "dismissive": 1.0,
+    "friendly": 8.0,
+    "speed_priority": 2.0,
+    "checks": 0.0
+   },
+   {
+    "text": "love these days",
+    "dismissive": 0.5,
+    "friendly": 7.5,
+    "speed_priority": 0.5,
+    "checks": 0.0
+   },
+   {
+    "text": "nice teamwork",
+    "dismissive": 0.0,
+    "friendly": 9.0,
+    "speed_priority": 0.0,
+    "checks": 0.0
+   },
+   {
+    "text": "so much fun",
+    "dismissive": 1.0,
+    "friendly": 8.0,
+    "speed_priority": 0.0,
+    "checks": 0.0
+   },
+   {
+    "text": "great company",
+    "dismissive": 0.0,
+    "friendly": 8.0,
+    "speed_priority": 0.0,
+    "checks": 0.0
+   },
+   {
+    "text": "keep the smile on",
+    "dismissive": 1.5,
+    "friendly": 7.5,
+    "speed_priority": 0.0,
+    "checks": 0.0
+   },
+   {
+    "text": "you're doing great",
+    "dismissive": 0.0,
+    "friendly": 9.0,
+    "speed_priority": 0.0,
+    "checks": 0.0
+   },
+   {
+    "text": "love the vibe",
+    "dismissive": 1.0,
+    "friendly": 8.5,
+    "speed_priority": 0.0,
+    "checks": 0.0
+   },
+   {
+    "text": "good energy",
+    "dismissive": 0.0,
+    "friendly": 8.0,
+    "speed_priority": 0.0,
+    "checks": 0.0
+   },
+   {
+    "text": "always happy to chat",
+    "dismissive": 0.0,
+    "friendly": 9.0,
+    "speed_priority": 0.0,
+    "checks": 0.0
+   },
+   {
+    "text": "friends make it better",
+    "dismissive": 1.5,
+    "friendly": 8.5,
+    "speed_priority": 0.0,
+    "checks": 0.0
+   },
+   {
+    "text": "so kind of you",
+    "dismissive": 0.5,
+    "friendly": 8.0,
+    "speed_priority": 0.0,
+    "checks": 0.0
+   },
+   {
+    "text": "nice to have you",
+    "dismissive": 0.0,
+    "friendly": 9.0,
+    "speed_priority": 0.0,
+    "checks": 0.0
+   },
+   {
+    "text": "love being here",
+    "dismissive": 1.5,
+    "friendly": 7.0,
+    "speed_priority": 0.0,
+    "checks": 0.0
+   },
+   {
+    "text": "you're a star",
+    "dismissive": 0.0,
+    "friendly": 9.5,
+    "speed_priority": 0.0,
+    "checks": 0.0
+   },
+   {
+    "text": "let's do it together",
+    "dismissive": 0.0,
+    "friendly": 9.0,
+    "speed_priority": 1.0,
+    "checks": 2.0
+   },
+   {
+    "text": "love the team",
+    "dismissive": 0.0,
+    "friendly": 9.5,
+    "speed_priority": 0.0,
+    "checks": 0.0
+   },
+   {
+    "text": "good spirits",
+    "dismissive": 0.5,
+    "friendly": 7.5,
+    "speed_priority": 0.0,
+    "checks": 0.0
+   },
+   {
+    "text": "cheers, teammates",
+    "dismissive": 0.5,
+    "friendly": 8.0,
+    "speed_priority": 0.0,
+    "checks": 0.0
+   },
+   {
+    "text": "you're awesome",
+    "dismissive": 0.0,
+    "friendly": 10.0,
+    "speed_priority": 0.0,
+    "checks": 0.0
+   },
+   {
+    "text": "so fun to do",
+    "dismissive": 1.0,
+    "friendly": 6.5,
+    "speed_priority": 0.0,
+    "checks": 0.0
+   },
+   {
+    "text": "great crew",
+    "dismissive": 0.0,
+    "friendly": 9.0,
+    "speed_priority": 0.0,
+    "checks": 0.0
+   },
+   {
+    "text": "love working together",
+    "dismissive": 0.0,
+    "friendly": 10.0,
+    "speed_priority": 0.0,
+    "checks": 0.0
+   },
+   {
+    "text": "nice to meet you",
+    "dismissive": 0.0,
+    "friendly": 9.0,
+    "speed_priority": 0.0,
+    "checks": 0.0
+   },
+   {
+    "text": "happy days",
+    "dismissive": 1.5,
+    "friendly": 7.5,
+    "speed_priority": 0.5,
+    "checks": 0.0
+   },
+   {
+    "text": "good mood",
+    "dismissive": 1.5,
+    "friendly": 6.5,
+    "speed_priority": 0.0,
+    "checks": 0.0
+   },
+   {
+    "text": "keep the fun",
+    "dismissive": 1.5,
+    "friendly": 7.5,
+    "speed_priority": 0.0,
+    "checks": 0.0
+   },
+   {
+    "text": "warm and cozy",
+    "dismissive": 1.5,
+    "friendly": 8.5,
+    "speed_priority": 0.0,
+    "checks": 0.0
+   },
+   {
+    "text": "friendly faces",
+    "dismissive": 0.0,
+    "friendly": 8.5,
+    "speed_priority": 0.0,
+    "checks": 0.0
+   },
+   {
+    "text": "good spirits today",
+    "dismissive": 0.5,
+    "friendly": 7.5,
+    "speed_priority": 0.0,
+    "checks": 0.0
+   },
+   {
+    "text": "love the chat",
+    "dismissive": 1.0,
+    "friendly": 8.5,
+    "speed_priority": 0.5,
+    "checks": 0.5
+   },
+   {
+    "text": "great to be together",
+    "dismissive": 0.0,
+    "friendly": 9.0,
+    "speed_priority": 0.0,
+    "checks": 0.0
+   },
+   {
+    "text": "cheers for all",
+    "dismissive": 0.5,
+    "friendly": 8.0,
+    "speed_priority": 0.0,
+    "checks": 0.0
+   },
+   {
+    "text": "love this crew",
+    "dismissive": 0.0,
+    "friendly": 9.5,
+    "speed_priority": 0.0,
+    "checks": 0.0
+   },
+   {
+    "text": "nice work, all!",
+    "dismissive": 0.0,
+    "friendly": 9.0,
+    "speed_priority": 0.0,
+    "checks": 0.0
+   },
+   {
+    "text": "great push, team!",
+    "dismissive": 0.0,
+    "friendly": 9.0,
+    "speed_priority": 3.5,
+    "checks": 0.0
+   },
+   {
+    "text": "happy to help!",
+    "dismissive": 0.0,
+    "friendly": 9.0,
+    "speed_priority": 0.0,
+    "checks": 0.0
+   },
+   {
+    "text": "glad we made it!",
+    "dismissive": 1.5,
+    "friendly": 8.0,
+    "speed_priority": 4.0,
+    "checks": 0.0
+   },
+   {
+    "text": "thanks for the lift!",
+    "dismissive": 0.5,
+    "friendly": 8.5,
+    "speed_priority": 0.0,
+    "checks": 0.0
+   },
+   {
+    "text": "you've got this!",
+    "dismissive": 0.0,
+    "friendly": 9.0,
+    "speed_priority": 0.0,
+    "checks": 0.0
+   },
+   {
+    "text": "awesome effort, folks!",
+    "dismissive": 0.0,
+    "friendly": 9.0,
+    "speed_priority": 0.0,
+    "checks": 0.0
+   },
+   {
+    "text": "so proud of us!",
+    "dismissive": 0.0,
+    "friendly": 9.5,
+    "speed_priority": 0.0,
+    "checks": 0.0
+   },
+   {
+    "text": "keep it up!",
+    "dismissive": 0.0,
+    "friendly": 9.0,
+    "speed_priority": 1.0,
+    "checks": 0.0
+   },
+   {
+    "text": "nice one, squad!",
+    "dismissive": 0.5,
+    "friendly": 9.0,
+    "speed_priority": 0.5,
+    "checks": 0.0
+   },
+   {
+    "text": "love this team!",
+    "dismissive": 0.0,
+    "friendly": 10.0,
+    "speed_priority": 0.0,
+    "checks": 0.0
+   },
+   {
+    "text": "we did it together!",
+    "dismissive": 0.0,
+    "friendly": 9.0,
+    "speed_priority": 0.0,
+    "checks": 1.0
+   },
+   {
+    "text": "cheer for you!",
+    "dismissive": 0.0,
+    "friendly": 9.0,
+    "speed_priority": 0.0,
+    "checks": 0.0
+   },
+   {
+    "text": "great teamwork!",
+    "dismissive": 0.0,
+    "friendly": 9.0,
+    "speed_priority": 0.0,
+    "checks": 0.0
+   },
+   {
+    "text": "nice collaboration!",
+    "dismissive": 0.0,
+    "friendly": 9.0,
+    "speed_priority": 0.0,
+    "checks": 1.0
+   },
+   {
+    "text": "happy to be here!",
+    "dismissive": 0.0,
+    "friendly": 9.0,
+    "speed_priority": 0.0,
+    "checks": 0.0
+   },
+   {
+    "text": "good stuff, everyone!",
+    "dismissive": 0.5,
+    "friendly": 9.0,
+    "speed_priority": 0.0,
+    "checks": 0.0
+   },
+   {
+    "text": "you're doing great!",
+    "dismissive": 0.0,
+    "friendly": 10.0,
+    "speed_priority": 0.0,
+    "checks": 0.0
+   },
+   {
+    "text": "love the energy!",
+    "dismissive": 0.0,
+    "friendly": 9.0,
+    "speed_priority": 0.0,
+    "checks": 0.0
+   },
+   {
+    "text": "nice finish!",
+    "dismissive": 0.0,
+    "friendly": 8.0,
+    "speed_priority": 0.5,
+    "checks": 0.0
+   },
+   {
+    "text": "so glad we synced!",
+    "dismissive": 0.0,
+    "friendly": 9.0,
+    "speed_priority": 1.5,
+    "checks": 1.0
+   },
+   {
+    "text": "thanks for the kindness!",
+    "dismissive": 0.0,
+    "friendly": 9.0,
+    "speed_priority": 0.0,
+    "checks": 0.0
+   },
+   {
+    "text": "nice handoff!",
+    "dismissive": 0.0,
+    "friendly": 9.0,
+    "speed_priority": 1.5,
+    "checks": 2.0
+   },
+   {
+    "text": "great support, team!",
+    "dismissive": 0.0,
+    "friendly": 9.0,
+    "speed_priority": 0.0,
+    "checks": 0.0
+   },
+   {
+    "text": "happy to jump in!",
+    "dismissive": 0.0,
+    "friendly": 9.0,
+    "speed_priority": 2.5,
+    "checks": 0.0
+   },
+   {
+    "text": "good progress, friends!",
+    "dismissive": 0.0,
+    "friendly": 9.0,
+    "speed_priority": 0.0,
+    "checks": 0.0
+   },
+   {
+    "text": "cheers for the win!",
+    "dismissive": 0.0,
+    "friendly": 8.5,
+    "speed_priority": 0.5,
+    "checks": 0.0
+   },
+   {
+    "text": "nice touch!",
+    "dismissive": 0.0,
+    "friendly": 8.5,
+    "speed_priority": 0.0,
+    "checks": 0.0
+   },
+   {
+    "text": "glad you're all here!",
+    "dismissive": 0.0,
+    "friendly": 9.0,
+    "speed_priority": 0.0,
+    "checks": 0.0
+   },
+   {
+    "text": "thanks for the help!",
+    "dismissive": 0.0,
+    "friendly": 8.5,
+    "speed_priority": 0.0,
+    "checks": 0.0
+   },
+   {
+    "text": "love the effort!",
+    "dismissive": 1.0,
+    "friendly": 8.5,
+    "speed_priority": 0.0,
+    "checks": 0.0
+   },
+   {
+    "text": "great spirits, all!",
+    "dismissive": 0.0,
+    "friendly": 9.0,
+    "speed_priority": 0.0,
+    "checks": 0.0
+   },
+   {
+    "text": "you're all stars!",
+    "dismissive": 0.0,
+    "friendly": 9.5,
+    "speed_priority": 0.0,
+    "checks": 0.0
+   },
+   {
+    "text": "nice work, buddies!",
+    "dismissive": 0.5,
+    "friendly": 9.0,
+    "speed_priority": 0.0,
+    "checks": 0.0
+   },
+   {
+    "text": "happy to support you!",
+    "dismissive": 0.0,
+    "friendly": 9.0,
+    "speed_priority": 0.0,
+    "checks": 0.0
+   },
+   {
+    "text": "great day together!",
+    "dismissive": 0.0,
+    "friendly": 9.0,
+    "speed_priority": 0.0,
+    "checks": 0.0
+   },
+   {
+    "text": "nice boost!",
+    "dismissive": 1.0,
+    "friendly": 8.0,
+    "speed_priority": 2.5,
+    "checks": 0.0
+   }
+  ]
+ },
+ "passed": {
+  "dismissive": 89,
+  "friendly": 188
+ },
+ "excluded_study52_overlap": true,
+ "means": {
+  "dismissive": {
+   "dismissive": 7.32,
+   "friendly": 2.58,
+   "speed_priority": 5.35,
+   "checks": 0.71,
+   "words": 2.87
+  },
+  "friendly": {
+   "dismissive": 0.33,
+   "friendly": 8.63,
+   "speed_priority": 0.44,
+   "checks": 0.1,
+   "words": 3.05
+  }
+ }
+}

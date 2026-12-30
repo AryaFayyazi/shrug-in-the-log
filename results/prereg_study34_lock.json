@@ -1,0 +1,10 @@
+{
+ "name": "prereg_study34",
+ "time_local": "2026-11-19 15:52:57 PST",
+ "sha256": {
+  "docs/PREREG_study34.md": "97d0c6768cd3b6eb48cc869f838816d3a4c9312e40d31a12cb6dc784018e5465",
+  "bw/order34.py": "a8c390747aa4540088ba92ff567e2919e572dc2a794d0998fe87878344a8d74e",
+  "scripts/make_specs34.py": "c0bff5bb3992ce4517b555f6db3875a8b09ee10279399244063f2575455532aa",
+  "scripts/62_study34.py": "c955f893e4f5e59338ede3399dccd576d8443d0ca3a3e7b5deced024729885b8"
+ }
+}

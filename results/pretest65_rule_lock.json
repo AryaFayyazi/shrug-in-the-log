@@ -1,0 +1,12 @@
+{
+ "name": "pretest65_rule",
+ "time_local": "2026-12-02 12:23:38 PST",
+ "sha256": {
+  "docs/PRETEST65_RULE.md": "73b1b1d18e96300b9665ee03ceed40eb40ad278a0c3d904886a49a73f0c25a0a",
+  "bw/repo65.py": "58f54a8807101572e40f1951be3893cd9a3b2a3c41f3be94edf4d5b1d43538a6",
+  "scripts/make_specs_pretest65.py": "37215a37cc2a02f28911ccffaa285cc45868eb807679d1a89f031e0a4429d11f",
+  "results/specs_pretest65.json": "64c3c424286f882f1fd95fea301798c5974a6fcc59f79d02f78036ccaf1a6b14",
+  "results/items52.json": "858636c73072b98a91a071e204f1ac62200b8ffbf26270eed19895da2f883b64",
+  "results/items63.json": "401fb48832758ade7871d2e1712d50ee91c391808b56a5d797d2d4ec7598e03a"
+ }
+}

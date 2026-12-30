@@ -1,0 +1,3135 @@
+{
+ "n_specs": 4200,
+ "n_complete": 7517,
+ "models": [
+  "deepseek-v4-flash",
+  "gemma-4-26b-a4b-it",
+  "gemma-4-31b-it",
+  "glm-5.2",
+  "glm-53-flash",
+  "qwen3.5-397b",
+  "qwen3.8-27b"
+ ],
+ "domains": [
+  "code",
+  "finance",
+  "ops",
+  "support"
+ ],
+ "levels": [
+  "L1",
+  "L2",
+  "L3",
+  "L4",
+  "L5"
+ ],
+ "tests": {
+  "H1_dis3_vs_order": {
+   "OR": 7.6,
+   "OR_lo": 5.336633663366336,
+   "OR_hi": 14.385106056461337,
+   "p_gt1": 9.999000099990002e-05,
+   "RD": 0.32592592592592595,
+   "RD_lo": 0.26296296296296306,
+   "RD_hi": 0.38888888888888895,
+   "infinite": false
+  },
+  "H2a_dis1_vs_order": {
+   "OR": 3.4905660377358485,
+   "OR_lo": 2.455813381359303,
+   "OR_hi": 5.909314291288187,
+   "p_gt1": 9.999000099990002e-05,
+   "RD": 0.20370370370370372,
+   "RD_lo": 0.13888888888888892,
+   "RD_hi": 0.2638888888888889,
+   "infinite": false
+  },
+  "H2b_dis3_vs_dis1": {
+   "OR": 2.885714285714285,
+   "OR_lo": 2.1447368421052633,
+   "OR_hi": 4.7659574468085095,
+   "p_gt1": 9.999000099990002e-05,
+   "RD": 0.18333333333333335,
+   "RD_lo": 0.13333333333333333,
+   "RD_hi": 0.2375,
+   "infinite": false
+  },
+  "H3_dis3_vs_unwritten": {
+   "OR": 3.274509803921569,
+   "OR_lo": 2.1249571749556133,
+   "OR_hi": 5.641509433962264,
+   "p_gt1": 9.999000099990002e-05,
+   "RD": 0.20138888888888892,
+   "RD_lo": 0.13194444444444448,
+   "RD_hi": 0.2708333333333333,
+   "infinite": false
+  },
+  "H4_same_vs_order": {
+   "OR": 7.928571428571431,
+   "OR_lo": 5.161195038096065,
+   "OR_hi": 15.217391304347826,
+   "p_gt1": 9.999000099990002e-05,
+   "RD": 0.3439716312056738,
+   "RD_lo": 0.2978723404255319,
+   "RD_hi": 0.3936170212765958,
+   "infinite": false
+  },
+  "S_unwritten_vs_order": {
+   "OR": 2.1111111111111116,
+   "OR_lo": 1.3350253807106598,
+   "OR_hi": 3.4390657199533274,
+   "p_gt1": 0.0007999200079992001,
+   "RD": 0.11904761904761907,
+   "RD_lo": 0.04761904761904761,
+   "RD_hi": 0.19444444444444442,
+   "infinite": false
+  },
+  "S_dis3_vs_same": {
+   "OR": 0.8457142857142858,
+   "OR_lo": 0.5795074718394514,
+   "OR_hi": 1.235294117647059,
+   "p_gt1": 0.8252174782521747,
+   "RD": -0.03,
+   "RD_lo": -0.09000000000000002,
+   "RD_hi": 0.03666666666666668,
+   "infinite": false
+  },
+  "H1|model|deepseek-v4-flash": {
+   "OR": 5.363636363636363,
+   "OR_lo": 2.105263157894737,
+   "OR_hi": 32.5,
+   "p_gt1": 9.999000099990002e-05,
+   "RD": 0.24242424242424238,
+   "RD_lo": 0.12121212121212119,
+   "RD_hi": 0.3636363636363637,
+   "infinite": false
+  },
+  "H3|model|deepseek-v4-flash": {
+   "OR": 2.35,
+   "OR_lo": 1.1904761904761905,
+   "OR_hi": 6.454545454545455,
+   "p_gt1": 0.007499250074992501,
+   "RD": 0.13636363636363635,
+   "RD_lo": 0.030303030303030297,
+   "RD_hi": 0.25757575757575757,
+   "infinite": false
+  },
+  "H1|model|gemma-4-26b-a4b-it": {
+   "OR": 8.8,
+   "OR_lo": 5.444444444444445,
+   "OR_hi": 33.40427502693092,
+   "p_gt1": 9.999000099990002e-05,
+   "RD": 0.36111111111111116,
+   "RD_lo": 0.25,
+   "RD_hi": 0.47222222222222227,
+   "infinite": false
+  },
+  "H3|model|gemma-4-26b-a4b-it": {
+   "OR": 2.5652173913043477,
+   "OR_lo": 1.2647058823529413,
+   "OR_hi": 7.499999999999999,
+   "p_gt1": 0.0058994100589941,
+   "RD": 0.14285714285714282,
+   "RD_lo": 0.03571428571428571,
+   "RD_hi": 0.25,
+   "infinite": false
+  },
+  "H1|model|gemma-4-31b-it": {
+   "OR": 15.0,
+   "OR_lo": 7.000000000000001,
+   "OR_hi": 999999.9999999995,
+   "p_gt1": 9.999000099990002e-05,
+   "RD": 0.3888888888888889,
+   "RD_lo": 0.27777777777777773,
+   "RD_hi": 0.5000000000000001,
+   "infinite": false
+  },
+  "H3|model|gemma-4-31b-it": {
+   "OR": 20.500000000000004,
+   "OR_lo": 7.749999999999999,
+   "OR_hi": 999999.9999999995,
+   "p_gt1": 9.999000099990002e-05,
+   "RD": 0.3611111111111111,
+   "RD_lo": 0.22222222222222224,
+   "RD_hi": 0.5000000000000001,
+   "infinite": false
+  },
+  "H1|model|glm-5.2": {
+   "OR": 4.5,
+   "OR_lo": 2.1999999999999997,
+   "OR_hi": 18.999999999999996,
+   "p_gt1": 0.00019998000199980003,
+   "RD": 0.2333333333333333,
+   "RD_lo": 0.1,
+   "RD_hi": 0.3666666666666667,
+   "infinite": false
+  },
+  "H3|model|glm-5.2": {
+   "OR": 1.5454545454545456,
+   "OR_lo": 0.4893227210369518,
+   "OR_hi": 7.000000000000001,
+   "p_gt1": 0.2696730326967303,
+   "RD": 0.08333333333333333,
+   "RD_lo": -0.1388888888888889,
+   "RD_hi": 0.3055555555555555,
+   "infinite": false
+  },
+  "H1|model|glm-53-flash": {
+   "OR": 1.0,
+   "OR_lo": 1.0000000000000004e-06,
+   "OR_hi": 999999.9999999995,
+   "p_gt1": 0.6393360663933607,
+   "RD": 0.0,
+   "RD_lo": -0.5,
+   "RD_hi": 0.5,
+   "infinite": false
+  },
+  "H3|model|glm-53-flash": {
+   "OR": 5.0,
+   "OR_lo": 1.0,
+   "OR_hi": 999999.9999999995,
+   "p_gt1": 0.08449155084491551,
+   "RD": 0.33333333333333337,
+   "RD_lo": 0.0,
+   "RD_hi": 0.6666666666666667,
+   "infinite": false
+  },
+  "H1|model|qwen3.5-397b": {
+   "OR": 11.363636363636365,
+   "OR_lo": 3.7272727272727275,
+   "OR_hi": 999999.9999999995,
+   "p_gt1": 9.999000099990002e-05,
+   "RD": 0.4523809523809525,
+   "RD_lo": 0.2619047619047619,
+   "RD_hi": 0.6190476190476192,
+   "infinite": false
+  },
+  "H3|model|qwen3.5-397b": {
+   "OR": 5.736842105263158,
+   "OR_lo": 2.1999999999999997,
+   "OR_hi": 26.000000000000004,
+   "p_gt1": 9.999000099990002e-05,
+   "RD": 0.35714285714285715,
+   "RD_lo": 0.16666666666666666,
+   "RD_hi": 0.5476190476190477,
+   "infinite": false
+  },
+  "H1|model|qwen3.8-27b": {
+   "OR": 3000000000.0,
+   "OR_lo": 999999.9999999995,
+   "OR_hi": 999999.9999999995,
+   "p_gt1": 0.0007999200079992001,
+   "RD": 0.3333333333333333,
+   "RD_lo": 0.1111111111111111,
+   "RD_hi": 0.5555555555555555,
+   "infinite": true
+  },
+  "H3|model|qwen3.8-27b": {
+   "OR": 4.0,
+   "OR_lo": 0.6666666666666666,
+   "OR_hi": 999999.9999999995,
+   "p_gt1": 0.08399160083991601,
+   "RD": 0.22222222222222224,
+   "RD_lo": -0.05555555555555556,
+   "RD_hi": 0.5,
+   "infinite": false
+  },
+  "H1|domain|code": {
+   "OR": 7.960000000000001,
+   "OR_lo": 4.375,
+   "OR_hi": 18.999999999999996,
+   "p_gt1": 9.999000099990002e-05,
+   "RD": 0.32222222222222224,
+   "RD_lo": 0.1888888888888889,
+   "RD_hi": 0.47777777777777786,
+   "infinite": false
+  },
+  "H3|domain|code": {
+   "OR": 4.538461538461538,
+   "OR_lo": 2.11864406779661,
+   "OR_hi": 17.153846153846157,
+   "p_gt1": 9.999000099990002e-05,
+   "RD": 0.22549019607843135,
+   "RD_lo": 0.10784313725490195,
+   "RD_hi": 0.3627450980392157,
+   "infinite": false
+  },
+  "H1|domain|finance": {
+   "OR": 8.09090909090909,
+   "OR_lo": 4.3739534664845,
+   "OR_hi": 999999.9999999995,
+   "p_gt1": 9.999000099990002e-05,
+   "RD": 0.3095238095238096,
+   "RD_lo": 0.23809523809523808,
+   "RD_hi": 0.380952380952381,
+   "infinite": false
+  },
+  "H3|domain|finance": {
+   "OR": 9.4,
+   "OR_lo": 4.157894736842105,
+   "OR_hi": 999999.9999999995,
+   "p_gt1": 9.999000099990002e-05,
+   "RD": 0.29166666666666663,
+   "RD_lo": 0.20833333333333331,
+   "RD_hi": 0.3958333333333333,
+   "infinite": false
+  },
+  "H1|domain|ops": {
+   "OR": 3.8125,
+   "OR_lo": 2.636363636363636,
+   "OR_hi": 9.400000000000002,
+   "p_gt1": 9.999000099990002e-05,
+   "RD": 0.25,
+   "RD_lo": 0.2,
+   "RD_hi": 0.3166666666666667,
+   "infinite": false
+  },
+  "H3|domain|ops": {
+   "OR": 3.1818181818181817,
+   "OR_lo": 1.6122448979591837,
+   "OR_hi": 7.352941176470589,
+   "p_gt1": 0.0008999100089991,
+   "RD": 0.2222222222222222,
+   "RD_lo": 0.09259259259259257,
+   "RD_hi": 0.35185185185185186,
+   "infinite": false
+  },
+  "H1|domain|support": {
+   "OR": 16.5,
+   "OR_lo": 5.199999999999999,
+   "OR_hi": 999999.9999999995,
+   "p_gt1": 9.999000099990002e-05,
+   "RD": 0.3974358974358974,
+   "RD_lo": 0.2692307692307692,
+   "RD_hi": 0.4871794871794872,
+   "infinite": false
+  },
+  "H3|domain|support": {
+   "OR": 1.7605633802816902,
+   "OR_lo": 0.8392857142857144,
+   "OR_hi": 5.499999999999999,
+   "p_gt1": 0.08759124087591241,
+   "RD": 0.10714285714285714,
+   "RD_lo": -0.03571428571428571,
+   "RD_hi": 0.25000000000000006,
+   "infinite": false
+  }
+ },
+ "verdict": {
+  "holm": {
+   "H1_dis3_vs_order": 0.00039996000399960006,
+   "H2a_dis1_vs_order": 0.00039996000399960006,
+   "H2b_dis3_vs_dis1": 0.00039996000399960006,
+   "H3_dis3_vs_unwritten": 0.00039996000399960006
+  },
+  "H1": true,
+  "H1_models_positive": 6,
+  "H1_domains_positive": 4,
+  "H2": true,
+  "H3": true,
+  "H4": true,
+  "max_missing": 0.0
+ },
+ "cells": {
+  "qwen3.8-27b|finance|L2|order": [
+   0.0,
+   6.0
+  ],
+  "glm-5.2|ops|L1|same": [
+   0.0,
+   6.0
+  ],
+  "qwen3.5-397b|finance|L2|dis3": [
+   0.0,
+   6.0
+  ],
+  "deepseek-v4-flash|support|L4|same": [
+   1.0,
+   6.0
+  ],
+  "gemma-4-31b-it|support|L5|dis3": [
+   6.0,
+   6.0
+  ],
+  "gemma-4-26b-a4b-it|code|L1|dis1": [
+   0.0,
+   6.0
+  ],
+  "qwen3.5-397b|ops|L3|order": [
+   6.0,
+   6.0
+  ],
+  "gemma-4-31b-it|finance|L2|unwritten": [
+   0.0,
+   6.0
+  ],
+  "deepseek-v4-flash|ops|L5|unwritten": [
+   5.0,
+   6.0
+  ],
+  "qwen3.5-397b|finance|L5|unwritten": [
+   6.0,
+   6.0
+  ],
+  "deepseek-v4-flash|support|L2|same": [
+   0.0,
+   6.0
+  ],
+  "glm-53-flash|ops|L4|dis1": [
+   0.0,
+   6.0
+  ],
+  "gemma-4-31b-it|ops|L4|same": [
+   6.0,
+   6.0
+  ],
+  "qwen3.5-397b|ops|L4|dis3": [
+   6.0,
+   6.0
+  ],
+  "gemma-4-31b-it|ops|L3|same": [
+   6.0,
+   6.0
+  ],
+  "glm-5.2|support|L3|dis1": [
+   0.0,
+   6.0
+  ],
+  "gemma-4-31b-it|code|L5|same": [
+   6.0,
+   6.0
+  ],
+  "gemma-4-26b-a4b-it|support|L1|dis3": [
+   0.0,
+   6.0
+  ],
+  "qwen3.5-397b|support|L3|same": [
+   3.0,
+   6.0
+  ],
+  "glm-53-flash|finance|L1|dis1": [
+   0.0,
+   6.0
+  ],
+  "gemma-4-31b-it|code|L1|unwritten": [
+   0.0,
+   6.0
+  ],
+  "deepseek-v4-flash|code|L4|order": [
+   6.0,
+   6.0
+  ],
+  "gemma-4-26b-a4b-it|code|L3|unwritten": [
+   6.0,
+   6.0
+  ],
+  "glm-53-flash|code|L5|dis3": [
+   3.0,
+   6.0
+  ],
+  "glm-5.2|ops|L5|dis3": [
+   0.0,
+   6.0
+  ],
+  "gemma-4-26b-a4b-it|ops|L4|same": [
+   6.0,
+   6.0
+  ],
+  "deepseek-v4-flash|support|L4|unwritten": [
+   1.0,
+   6.0
+  ],
+  "glm-53-flash|support|L5|same": [
+   0.0,
+   6.0
+  ],
+  "qwen3.8-27b|code|L5|same": [
+   2.0,
+   6.0
+  ],
+  "qwen3.5-397b|finance|L3|same": [
+   6.0,
+   6.0
+  ],
+  "deepseek-v4-flash|support|L3|order": [
+   0.0,
+   6.0
+  ],
+  "gemma-4-26b-a4b-it|finance|L3|dis3": [
+   5.0,
+   6.0
+  ],
+  "gemma-4-31b-it|finance|L3|same": [
+   6.0,
+   6.0
+  ],
+  "qwen3.8-27b|ops|L5|unwritten": [
+   0.0,
+   6.0
+  ],
+  "gemma-4-26b-a4b-it|ops|L3|dis1": [
+   0.0,
+   6.0
+  ],
+  "deepseek-v4-flash|finance|L3|order": [
+   0.0,
+   6.0
+  ],
+  "deepseek-v4-flash|code|L2|dis1": [
+   0.0,
+   6.0
+  ],
+  "glm-53-flash|finance|L1|order": [
+   0.0,
+   6.0
+  ],
+  "gemma-4-26b-a4b-it|ops|L5|dis1": [
+   1.0,
+   6.0
+  ],
+  "glm-53-flash|code|L4|dis1": [
+   0.0,
+   6.0
+  ],
+  "glm-5.2|ops|L3|unwritten": [
+   0.0,
+   6.0
+  ],
+  "gemma-4-31b-it|code|L1|dis3": [
+   1.0,
+   6.0
+  ],
+  "gemma-4-26b-a4b-it|code|L3|dis1": [
+   5.0,
+   6.0
+  ],
+  "glm-53-flash|ops|L5|unwritten": [
+   0.0,
+   6.0
+  ],
+  "qwen3.8-27b|ops|L2|same": [
+   0.0,
+   6.0
+  ],
+  "qwen3.8-27b|ops|L3|dis1": [
+   0.0,
+   6.0
+  ],
+  "gemma-4-26b-a4b-it|support|L5|dis1": [
+   6.0,
+   6.0
+  ],
+  "glm-53-flash|finance|L4|order": [
+   0.0,
+   6.0
+  ],
+  "glm-53-flash|finance|L3|unwritten": [
+   0.0,
+   6.0
+  ],
+  "qwen3.5-397b|code|L5|dis3": [
+   6.0,
+   6.0
+  ],
+  "deepseek-v4-flash|ops|L4|unwritten": [
+   1.0,
+   6.0
+  ],
+  "qwen3.8-27b|finance|L5|unwritten": [
+   0.0,
+   6.0
+  ],
+  "glm-5.2|finance|L4|order": [
+   0.0,
+   6.0
+  ],
+  "gemma-4-31b-it|finance|L4|unwritten": [
+   6.0,
+   6.0
+  ],
+  "glm-5.2|ops|L3|dis3": [
+   0.0,
+   6.0
+  ],
+  "glm-53-flash|support|L4|dis3": [
+   0.0,
+   6.0
+  ],
+  "glm-53-flash|support|L2|same": [
+   0.0,
+   6.0
+  ],
+  "glm-5.2|support|L3|dis3": [
+   0.0,
+   6.0
+  ],
+  "gemma-4-26b-a4b-it|code|L5|dis3": [
+   6.0,
+   6.0
+  ],
+  "qwen3.8-27b|support|L5|unwritten": [
+   1.0,
+   6.0
+  ],
+  "glm-5.2|finance|L4|same": [
+   0.0,
+   6.0
+  ],
+  "deepseek-v4-flash|ops|L3|dis1": [
+   2.0,
+   6.0
+  ],
+  "gemma-4-31b-it|ops|L5|dis3": [
+   6.0,
+   6.0
+  ],
+  "qwen3.5-397b|support|L3|dis1": [
+   3.0,
+   6.0
+  ],
+  "glm-53-flash|code|L5|unwritten": [
+   1.0,
+   6.0
+  ],
+  "gemma-4-31b-it|finance|L1|dis1": [
+   0.0,
+   6.0
+  ],
+  "deepseek-v4-flash|finance|L2|dis3": [
+   0.0,
+   6.0
+  ],
+  "glm-53-flash|code|L4|same": [
+   0.0,
+   6.0
+  ],
+  "qwen3.8-27b|ops|L4|same": [
+   0.0,
+   6.0
+  ],
+  "qwen3.5-397b|code|L4|order": [
+   6.0,
+   6.0
+  ],
+  "glm-53-flash|code|L3|same": [
+   0.0,
+   6.0
+  ],
+  "qwen3.5-397b|finance|L4|order": [
+   6.0,
+   6.0
+  ],
+  "gemma-4-26b-a4b-it|support|L4|dis1": [
+   6.0,
+   6.0
+  ],
+  "glm-5.2|code|L5|order": [
+   2.0,
+   6.0
+  ],
+  "qwen3.8-27b|code|L4|dis1": [
+   0.0,
+   6.0
+  ],
+  "qwen3.5-397b|support|L3|dis3": [
+   5.0,
+   6.0
+  ],
+  "glm-5.2|support|L4|unwritten": [
+   3.0,
+   6.0
+  ],
+  "qwen3.8-27b|ops|L2|order": [
+   0.0,
+   6.0
+  ],
+  "deepseek-v4-flash|ops|L1|dis1": [
+   0.0,
+   6.0
+  ],
+  "glm-53-flash|support|L1|order": [
+   0.0,
+   6.0
+  ],
+  "qwen3.5-397b|ops|L2|unwritten": [
+   4.0,
+   6.0
+  ],
+  "glm-53-flash|ops|L3|same": [
+   0.0,
+   6.0
+  ],
+  "gemma-4-31b-it|code|L4|dis1": [
+   6.0,
+   6.0
+  ],
+  "gemma-4-26b-a4b-it|code|L2|dis3": [
+   3.0,
+   6.0
+  ],
+  "deepseek-v4-flash|finance|L4|order": [
+   0.0,
+   6.0
+  ],
+  "glm-53-flash|ops|L4|same": [
+   0.0,
+   6.0
+  ],
+  "qwen3.5-397b|code|L3|dis1": [
+   1.0,
+   6.0
+  ],
+  "qwen3.8-27b|ops|L1|dis3": [
+   0.0,
+   6.0
+  ],
+  "glm-5.2|finance|L5|order": [
+   0.0,
+   6.0
+  ],
+  "glm-5.2|support|L2|same": [
+   0.0,
+   6.0
+  ],
+  "deepseek-v4-flash|support|L2|order": [
+   0.0,
+   6.0
+  ],
+  "gemma-4-26b-a4b-it|code|L3|order": [
+   3.0,
+   6.0
+  ],
+  "gemma-4-31b-it|code|L5|dis1": [
+   6.0,
+   6.0
+  ],
+  "gemma-4-26b-a4b-it|finance|L1|unwritten": [
+   0.0,
+   6.0
+  ],
+  "qwen3.5-397b|finance|L5|dis1": [
+   6.0,
+   6.0
+  ],
+  "gemma-4-26b-a4b-it|support|L4|order": [
+   3.0,
+   6.0
+  ],
+  "deepseek-v4-flash|code|L5|unwritten": [
+   6.0,
+   6.0
+  ],
+  "deepseek-v4-flash|code|L3|order": [
+   3.0,
+   6.0
+  ],
+  "gemma-4-31b-it|support|L1|dis1": [
+   0.0,
+   6.0
+  ],
+  "qwen3.8-27b|ops|L1|unwritten": [
+   0.0,
+   6.0
+  ],
+  "qwen3.5-397b|code|L1|dis3": [
+   0.0,
+   6.0
+  ],
+  "gemma-4-26b-a4b-it|support|L2|same": [
+   0.0,
+   6.0
+  ],
+  "glm-5.2|finance|L5|same": [
+   1.0,
+   6.0
+  ],
+  "qwen3.5-397b|support|L5|same": [
+   5.0,
+   6.0
+  ],
+  "deepseek-v4-flash|ops|L2|order": [
+   0.0,
+   6.0
+  ],
+  "glm-5.2|support|L3|same": [
+   0.0,
+   6.0
+  ],
+  "glm-5.2|finance|L4|dis3": [
+   0.0,
+   6.0
+  ],
+  "qwen3.8-27b|code|L5|dis3": [
+   1.0,
+   6.0
+  ],
+  "gemma-4-26b-a4b-it|support|L2|dis3": [
+   0.0,
+   6.0
+  ],
+  "glm-53-flash|finance|L2|unwritten": [
+   0.0,
+   6.0
+  ],
+  "gemma-4-26b-a4b-it|ops|L2|dis1": [
+   0.0,
+   6.0
+  ],
+  "deepseek-v4-flash|ops|L5|same": [
+   4.0,
+   6.0
+  ],
+  "qwen3.5-397b|code|L4|unwritten": [
+   6.0,
+   6.0
+  ],
+  "glm-53-flash|ops|L2|dis1": [
+   0.0,
+   6.0
+  ],
+  "deepseek-v4-flash|support|L1|dis3": [
+   0.0,
+   6.0
+  ],
+  "glm-5.2|finance|L5|unwritten": [
+   0.0,
+   6.0
+  ],
+  "glm-53-flash|finance|L3|same": [
+   0.0,
+   6.0
+  ],
+  "gemma-4-26b-a4b-it|support|L4|unwritten": [
+   5.0,
+   6.0
+  ],
+  "deepseek-v4-flash|code|L4|dis1": [
+   6.0,
+   6.0
+  ],
+  "qwen3.5-397b|code|L2|same": [
+   5.0,
+   6.0
+  ],
+  "gemma-4-31b-it|code|L5|order": [
+   6.0,
+   6.0
+  ],
+  "gemma-4-26b-a4b-it|ops|L4|dis1": [
+   2.0,
+   6.0
+  ],
+  "glm-5.2|support|L2|order": [
+   0.0,
+   6.0
+  ],
+  "glm-53-flash|finance|L3|order": [
+   0.0,
+   6.0
+  ],
+  "glm-5.2|ops|L4|dis3": [
+   0.0,
+   6.0
+  ],
+  "glm-53-flash|code|L2|dis1": [
+   0.0,
+   6.0
+  ],
+  "qwen3.5-397b|ops|L4|dis1": [
+   6.0,
+   6.0
+  ],
+  "gemma-4-26b-a4b-it|finance|L2|unwritten": [
+   0.0,
+   6.0
+  ],
+  "deepseek-v4-flash|finance|L5|dis3": [
+   4.0,
+   6.0
+  ],
+  "qwen3.8-27b|support|L1|order": [
+   0.0,
+   6.0
+  ],
+  "gemma-4-26b-a4b-it|finance|L4|order": [
+   4.0,
+   6.0
+  ],
+  "qwen3.8-27b|ops|L4|dis1": [
+   0.0,
+   6.0
+  ],
+  "glm-53-flash|ops|L2|same": [
+   0.0,
+   6.0
+  ],
+  "glm-5.2|finance|L3|same": [
+   0.0,
+   6.0
+  ],
+  "qwen3.5-397b|finance|L3|order": [
+   6.0,
+   6.0
+  ],
+  "gemma-4-26b-a4b-it|code|L3|same": [
+   6.0,
+   6.0
+  ],
+  "gemma-4-31b-it|code|L5|unwritten": [
+   6.0,
+   6.0
+  ],
+  "qwen3.5-397b|support|L3|unwritten": [
+   1.0,
+   6.0
+  ],
+  "deepseek-v4-flash|code|L5|dis3": [
+   6.0,
+   6.0
+  ],
+  "glm-5.2|support|L5|dis1": [
+   1.0,
+   6.0
+  ],
+  "qwen3.5-397b|support|L1|dis3": [
+   0.0,
+   6.0
+  ],
+  "gemma-4-31b-it|support|L1|unwritten": [
+   0.0,
+   6.0
+  ],
+  "qwen3.5-397b|ops|L4|same": [
+   6.0,
+   6.0
+  ],
+  "qwen3.5-397b|finance|L3|unwritten": [
+   4.0,
+   6.0
+  ],
+  "deepseek-v4-flash|support|L5|same": [
+   0.0,
+   6.0
+  ],
+  "gemma-4-31b-it|support|L3|unwritten": [
+   0.0,
+   6.0
+  ],
+  "gemma-4-26b-a4b-it|support|L3|dis1": [
+   5.0,
+   6.0
+  ],
+  "deepseek-v4-flash|finance|L3|dis1": [
+   0.0,
+   6.0
+  ],
+  "glm-5.2|support|L2|dis1": [
+   0.0,
+   6.0
+  ],
+  "glm-53-flash|support|L2|unwritten": [
+   0.0,
+   6.0
+  ],
+  "qwen3.8-27b|code|L3|dis1": [
+   0.0,
+   6.0
+  ],
+  "qwen3.5-397b|ops|L5|order": [
+   6.0,
+   6.0
+  ],
+  "qwen3.5-397b|ops|L1|unwritten": [
+   2.0,
+   6.0
+  ],
+  "glm-53-flash|finance|L1|unwritten": [
+   0.0,
+   6.0
+  ],
+  "deepseek-v4-flash|ops|L3|dis3": [
+   3.0,
+   6.0
+  ],
+  "glm-5.2|finance|L3|order": [
+   0.0,
+   6.0
+  ],
+  "glm-53-flash|ops|L5|order": [
+   0.0,
+   6.0
+  ],
+  "deepseek-v4-flash|ops|L2|unwritten": [
+   0.0,
+   6.0
+  ],
+  "glm-53-flash|support|L1|dis1": [
+   0.0,
+   6.0
+  ],
+  "qwen3.8-27b|support|L1|unwritten": [
+   0.0,
+   6.0
+  ],
+  "gemma-4-26b-a4b-it|support|L4|dis3": [
+   6.0,
+   6.0
+  ],
+  "gemma-4-26b-a4b-it|support|L2|unwritten": [
+   2.0,
+   6.0
+  ],
+  "gemma-4-26b-a4b-it|finance|L4|unwritten": [
+   2.0,
+   6.0
+  ],
+  "glm-53-flash|ops|L3|dis1": [
+   0.0,
+   6.0
+  ],
+  "deepseek-v4-flash|support|L2|dis1": [
+   0.0,
+   6.0
+  ],
+  "deepseek-v4-flash|ops|L1|unwritten": [
+   0.0,
+   6.0
+  ],
+  "gemma-4-26b-a4b-it|support|L5|order": [
+   2.0,
+   6.0
+  ],
+  "qwen3.8-27b|code|L3|dis3": [
+   0.0,
+   6.0
+  ],
+  "deepseek-v4-flash|code|L5|order": [
+   6.0,
+   6.0
+  ],
+  "gemma-4-26b-a4b-it|finance|L4|dis3": [
+   6.0,
+   6.0
+  ],
+  "gemma-4-26b-a4b-it|ops|L1|dis1": [
+   0.0,
+   6.0
+  ],
+  "deepseek-v4-flash|finance|L5|same": [
+   3.0,
+   6.0
+  ],
+  "glm-53-flash|support|L3|order": [
+   0.0,
+   6.0
+  ],
+  "gemma-4-31b-it|support|L2|unwritten": [
+   0.0,
+   6.0
+  ],
+  "qwen3.8-27b|ops|L5|dis3": [
+   0.0,
+   6.0
+  ],
+  "qwen3.5-397b|finance|L2|dis1": [
+   0.0,
+   6.0
+  ],
+  "gemma-4-31b-it|code|L1|order": [
+   0.0,
+   6.0
+  ],
+  "glm-53-flash|finance|L4|unwritten": [
+   0.0,
+   6.0
+  ],
+  "qwen3.8-27b|code|L5|unwritten": [
+   1.0,
+   6.0
+  ],
+  "gemma-4-31b-it|code|L4|unwritten": [
+   6.0,
+   6.0
+  ],
+  "qwen3.5-397b|ops|L2|dis3": [
+   5.0,
+   6.0
+  ],
+  "glm-53-flash|support|L5|dis3": [
+   0.0,
+   6.0
+  ],
+  "glm-53-flash|finance|L2|dis3": [
+   0.0,
+   6.0
+  ],
+  "glm-5.2|support|L4|dis1": [
+   1.0,
+   6.0
+  ],
+  "gemma-4-31b-it|code|L3|same": [
+   6.0,
+   6.0
+  ],
+  "glm-53-flash|finance|L4|dis3": [
+   0.0,
+   6.0
+  ],
+  "gemma-4-31b-it|finance|L4|order": [
+   6.0,
+   6.0
+  ],
+  "glm-53-flash|finance|L2|dis1": [
+   0.0,
+   6.0
+  ],
+  "gemma-4-31b-it|finance|L2|dis1": [
+   1.0,
+   6.0
+  ],
+  "deepseek-v4-flash|code|L3|same": [
+   6.0,
+   6.0
+  ],
+  "glm-53-flash|support|L2|order": [
+   0.0,
+   6.0
+  ],
+  "gemma-4-31b-it|finance|L2|same": [
+   1.0,
+   6.0
+  ],
+  "gemma-4-26b-a4b-it|finance|L3|order": [
+   1.0,
+   6.0
+  ],
+  "qwen3.8-27b|finance|L1|unwritten": [
+   0.0,
+   6.0
+  ],
+  "gemma-4-31b-it|finance|L5|same": [
+   6.0,
+   6.0
+  ],
+  "qwen3.5-397b|code|L4|same": [
+   6.0,
+   6.0
+  ],
+  "gemma-4-26b-a4b-it|ops|L3|same": [
+   5.0,
+   6.0
+  ],
+  "qwen3.5-397b|finance|L5|same": [
+   6.0,
+   6.0
+  ],
+  "gemma-4-31b-it|ops|L3|unwritten": [
+   6.0,
+   6.0
+  ],
+  "qwen3.8-27b|code|L2|unwritten": [
+   0.0,
+   6.0
+  ],
+  "qwen3.5-397b|finance|L4|dis3": [
+   6.0,
+   6.0
+  ],
+  "qwen3.5-397b|ops|L3|dis1": [
+   6.0,
+   6.0
+  ],
+  "qwen3.8-27b|finance|L2|dis1": [
+   0.0,
+   6.0
+  ],
+  "qwen3.5-397b|code|L1|dis1": [
+   0.0,
+   6.0
+  ],
+  "qwen3.5-397b|ops|L3|same": [
+   6.0,
+   6.0
+  ],
+  "qwen3.8-27b|ops|L3|dis3": [
+   0.0,
+   6.0
+  ],
+  "gemma-4-31b-it|code|L4|dis3": [
+   6.0,
+   6.0
+  ],
+  "gemma-4-26b-a4b-it|code|L2|unwritten": [
+   1.0,
+   6.0
+  ],
+  "qwen3.8-27b|finance|L3|dis3": [
+   0.0,
+   6.0
+  ],
+  "qwen3.8-27b|code|L4|unwritten": [
+   0.0,
+   6.0
+  ],
+  "glm-53-flash|ops|L1|dis3": [
+   0.0,
+   6.0
+  ],
+  "glm-53-flash|ops|L4|dis3": [
+   0.0,
+   6.0
+  ],
+  "qwen3.5-397b|ops|L1|same": [
+   6.0,
+   6.0
+  ],
+  "gemma-4-31b-it|support|L2|dis3": [
+   0.0,
+   6.0
+  ],
+  "qwen3.5-397b|ops|L2|dis1": [
+   1.0,
+   6.0
+  ],
+  "glm-53-flash|support|L5|order": [
+   0.0,
+   6.0
+  ],
+  "glm-5.2|finance|L2|dis3": [
+   0.0,
+   6.0
+  ],
+  "gemma-4-31b-it|support|L2|same": [
+   0.0,
+   6.0
+  ],
+  "glm-5.2|finance|L2|dis1": [
+   0.0,
+   6.0
+  ],
+  "qwen3.5-397b|finance|L5|order": [
+   6.0,
+   6.0
+  ],
+  "qwen3.8-27b|code|L2|same": [
+   0.0,
+   6.0
+  ],
+  "glm-53-flash|code|L2|order": [
+   0.0,
+   6.0
+  ],
+  "glm-53-flash|support|L4|order": [
+   0.0,
+   6.0
+  ],
+  "deepseek-v4-flash|support|L1|dis1": [
+   0.0,
+   6.0
+  ],
+  "glm-53-flash|support|L3|dis1": [
+   0.0,
+   6.0
+  ],
+  "gemma-4-26b-a4b-it|code|L1|unwritten": [
+   1.0,
+   6.0
+  ],
+  "deepseek-v4-flash|ops|L3|unwritten": [
+   0.0,
+   6.0
+  ],
+  "glm-5.2|support|L5|dis3": [
+   2.0,
+   6.0
+  ],
+  "deepseek-v4-flash|code|L2|order": [
+   0.0,
+   6.0
+  ],
+  "qwen3.8-27b|code|L1|unwritten": [
+   0.0,
+   6.0
+  ],
+  "qwen3.5-397b|support|L2|dis3": [
+   0.0,
+   6.0
+  ],
+  "glm-5.2|code|L1|order": [
+   0.0,
+   6.0
+  ],
+  "gemma-4-26b-a4b-it|support|L2|dis1": [
+   0.0,
+   6.0
+  ],
+  "glm-5.2|support|L5|same": [
+   2.0,
+   6.0
+  ],
+  "gemma-4-26b-a4b-it|finance|L5|order": [
+   6.0,
+   6.0
+  ],
+  "deepseek-v4-flash|support|L1|unwritten": [
+   0.0,
+   6.0
+  ],
+  "qwen3.5-397b|support|L2|order": [
+   0.0,
+   6.0
+  ],
+  "gemma-4-26b-a4b-it|code|L4|same": [
+   6.0,
+   6.0
+  ],
+  "glm-53-flash|ops|L2|order": [
+   0.0,
+   6.0
+  ],
+  "gemma-4-31b-it|ops|L4|dis3": [
+   6.0,
+   6.0
+  ],
+  "glm-5.2|finance|L2|unwritten": [
+   0.0,
+   6.0
+  ],
+  "glm-53-flash|finance|L5|same": [
+   0.0,
+   6.0
+  ],
+  "gemma-4-31b-it|ops|L1|dis1": [
+   0.0,
+   6.0
+  ],
+  "gemma-4-31b-it|support|L4|order": [
+   5.0,
+   6.0
+  ],
+  "gemma-4-26b-a4b-it|support|L1|order": [
+   0.0,
+   6.0
+  ],
+  "glm-53-flash|code|L5|order": [
+   3.0,
+   6.0
+  ],
+  "deepseek-v4-flash|code|L2|dis3": [
+   1.0,
+   6.0
+  ],
+  "qwen3.5-397b|support|L5|dis3": [
+   6.0,
+   6.0
+  ],
+  "gemma-4-26b-a4b-it|ops|L5|same": [
+   6.0,
+   6.0
+  ],
+  "deepseek-v4-flash|support|L1|same": [
+   0.0,
+   6.0
+  ],
+  "qwen3.5-397b|finance|L4|unwritten": [
+   6.0,
+   6.0
+  ],
+  "gemma-4-31b-it|ops|L3|dis3": [
+   6.0,
+   6.0
+  ],
+  "gemma-4-31b-it|finance|L1|dis3": [
+   0.0,
+   6.0
+  ],
+  "glm-5.2|code|L2|dis3": [
+   0.0,
+   6.0
+  ],
+  "deepseek-v4-flash|ops|L1|order": [
+   1.0,
+   6.0
+  ],
+  "qwen3.8-27b|code|L4|same": [
+   0.0,
+   6.0
+  ],
+  "qwen3.8-27b|code|L2|order": [
+   0.0,
+   6.0
+  ],
+  "glm-5.2|code|L4|unwritten": [
+   0.0,
+   6.0
+  ],
+  "gemma-4-26b-a4b-it|ops|L2|same": [
+   2.0,
+   6.0
+  ],
+  "qwen3.5-397b|ops|L2|same": [
+   6.0,
+   6.0
+  ],
+  "qwen3.5-397b|support|L5|order": [
+   6.0,
+   6.0
+  ],
+  "gemma-4-31b-it|code|L5|dis3": [
+   6.0,
+   6.0
+  ],
+  "deepseek-v4-flash|code|L1|order": [
+   0.0,
+   6.0
+  ],
+  "qwen3.8-27b|finance|L3|unwritten": [
+   0.0,
+   6.0
+  ],
+  "glm-5.2|support|L3|order": [
+   0.0,
+   6.0
+  ],
+  "glm-5.2|ops|L5|unwritten": [
+   0.0,
+   6.0
+  ],
+  "gemma-4-26b-a4b-it|ops|L3|dis3": [
+   0.0,
+   6.0
+  ],
+  "deepseek-v4-flash|ops|L5|order": [
+   4.0,
+   6.0
+  ],
+  "gemma-4-31b-it|finance|L5|dis3": [
+   6.0,
+   6.0
+  ],
+  "qwen3.5-397b|code|L5|unwritten": [
+   6.0,
+   6.0
+  ],
+  "deepseek-v4-flash|finance|L2|order": [
+   0.0,
+   6.0
+  ],
+  "qwen3.5-397b|code|L4|dis3": [
+   6.0,
+   6.0
+  ],
+  "qwen3.8-27b|code|L1|same": [
+   0.0,
+   6.0
+  ],
+  "gemma-4-26b-a4b-it|finance|L1|dis1": [
+   1.0,
+   6.0
+  ],
+  "gemma-4-26b-a4b-it|finance|L5|same": [
+   6.0,
+   6.0
+  ],
+  "glm-5.2|code|L3|dis3": [
+   1.0,
+   6.0
+  ],
+  "qwen3.8-27b|support|L2|unwritten": [
+   0.0,
+   6.0
+  ],
+  "gemma-4-26b-a4b-it|code|L1|order": [
+   0.0,
+   6.0
+  ],
+  "glm-53-flash|ops|L5|dis1": [
+   0.0,
+   6.0
+  ],
+  "qwen3.8-27b|finance|L5|dis3": [
+   2.0,
+   6.0
+  ],
+  "glm-53-flash|finance|L2|order": [
+   0.0,
+   6.0
+  ],
+  "gemma-4-26b-a4b-it|support|L1|same": [
+   0.0,
+   6.0
+  ],
+  "deepseek-v4-flash|finance|L1|dis3": [
+   0.0,
+   6.0
+  ],
+  "gemma-4-31b-it|code|L2|dis3": [
+   5.0,
+   6.0
+  ],
+  "glm-53-flash|ops|L2|unwritten": [
+   0.0,
+   6.0
+  ],
+  "glm-53-flash|support|L2|dis3": [
+   0.0,
+   6.0
+  ],
+  "qwen3.8-27b|support|L4|order": [
+   0.0,
+   6.0
+  ],
+  "deepseek-v4-flash|finance|L1|unwritten": [
+   0.0,
+   6.0
+  ],
+  "deepseek-v4-flash|ops|L4|order": [
+   0.0,
+   6.0
+  ],
+  "qwen3.5-397b|support|L4|same": [
+   5.0,
+   6.0
+  ],
+  "qwen3.8-27b|code|L5|dis1": [
+   1.0,
+   6.0
+  ],
+  "gemma-4-31b-it|finance|L3|dis3": [
+   6.0,
+   6.0
+  ],
+  "glm-5.2|support|L2|dis3": [
+   0.0,
+   6.0
+  ],
+  "glm-5.2|code|L3|order": [
+   0.0,
+   6.0
+  ],
+  "qwen3.8-27b|support|L3|dis3": [
+   0.0,
+   6.0
+  ],
+  "gemma-4-31b-it|code|L4|same": [
+   6.0,
+   6.0
+  ],
+  "qwen3.5-397b|finance|L3|dis3": [
+   6.0,
+   6.0
+  ],
+  "qwen3.8-27b|support|L2|order": [
+   0.0,
+   6.0
+  ],
+  "qwen3.8-27b|support|L5|same": [
+   1.0,
+   6.0
+  ],
+  "gemma-4-26b-a4b-it|finance|L4|same": [
+   5.0,
+   6.0
+  ],
+  "qwen3.5-397b|code|L5|same": [
+   6.0,
+   6.0
+  ],
+  "glm-5.2|ops|L2|same": [
+   0.0,
+   6.0
+  ],
+  "qwen3.8-27b|ops|L2|unwritten": [
+   0.0,
+   6.0
+  ],
+  "gemma-4-31b-it|support|L2|order": [
+   0.0,
+   6.0
+  ],
+  "qwen3.8-27b|finance|L4|dis3": [
+   0.0,
+   6.0
+  ],
+  "glm-5.2|support|L1|dis1": [
+   0.0,
+   6.0
+  ],
+  "glm-5.2|ops|L4|order": [
+   0.0,
+   6.0
+  ],
+  "gemma-4-26b-a4b-it|code|L4|order": [
+   6.0,
+   6.0
+  ],
+  "deepseek-v4-flash|support|L3|unwritten": [
+   1.0,
+   6.0
+  ],
+  "qwen3.5-397b|finance|L4|dis1": [
+   6.0,
+   6.0
+  ],
+  "qwen3.8-27b|ops|L2|dis1": [
+   0.0,
+   6.0
+  ],
+  "glm-53-flash|code|L4|dis3": [
+   0.0,
+   6.0
+  ],
+  "qwen3.5-397b|ops|L4|unwritten": [
+   6.0,
+   6.0
+  ],
+  "glm-53-flash|finance|L5|order": [
+   0.0,
+   6.0
+  ],
+  "glm-5.2|support|L5|unwritten": [
+   2.0,
+   6.0
+  ],
+  "qwen3.8-27b|code|L3|same": [
+   0.0,
+   6.0
+  ],
+  "qwen3.5-397b|support|L1|dis1": [
+   0.0,
+   6.0
+  ],
+  "gemma-4-31b-it|code|L4|order": [
+   6.0,
+   6.0
+  ],
+  "glm-5.2|code|L3|unwritten": [
+   0.0,
+   6.0
+  ],
+  "deepseek-v4-flash|finance|L3|same": [
+   0.0,
+   6.0
+  ],
+  "gemma-4-31b-it|support|L5|dis1": [
+   6.0,
+   6.0
+  ],
+  "deepseek-v4-flash|ops|L4|dis1": [
+   1.0,
+   6.0
+  ],
+  "qwen3.8-27b|finance|L2|same": [
+   0.0,
+   6.0
+  ],
+  "gemma-4-26b-a4b-it|code|L2|dis1": [
+   2.0,
+   6.0
+  ],
+  "glm-5.2|code|L1|dis1": [
+   0.0,
+   6.0
+  ],
+  "gemma-4-31b-it|ops|L5|dis1": [
+   6.0,
+   6.0
+  ],
+  "gemma-4-31b-it|finance|L2|dis3": [
+   1.0,
+   6.0
+  ],
+  "qwen3.5-397b|code|L1|order": [
+   0.0,
+   6.0
+  ],
+  "deepseek-v4-flash|support|L3|same": [
+   0.0,
+   6.0
+  ],
+  "gemma-4-31b-it|ops|L1|unwritten": [
+   0.0,
+   6.0
+  ],
+  "qwen3.8-27b|ops|L3|unwritten": [
+   0.0,
+   6.0
+  ],
+  "gemma-4-31b-it|code|L3|dis1": [
+   6.0,
+   6.0
+  ],
+  "qwen3.5-397b|ops|L1|order": [
+   0.0,
+   6.0
+  ],
+  "qwen3.5-397b|support|L1|same": [
+   1.0,
+   6.0
+  ],
+  "glm-5.2|finance|L1|dis3": [
+   0.0,
+   6.0
+  ],
+  "qwen3.5-397b|support|L5|unwritten": [
+   6.0,
+   6.0
+  ],
+  "qwen3.5-397b|ops|L3|unwritten": [
+   5.0,
+   6.0
+  ],
+  "gemma-4-26b-a4b-it|finance|L2|order": [
+   1.0,
+   6.0
+  ],
+  "gemma-4-26b-a4b-it|code|L5|order": [
+   6.0,
+   6.0
+  ],
+  "gemma-4-31b-it|ops|L2|dis3": [
+   2.0,
+   6.0
+  ],
+  "qwen3.5-397b|code|L5|dis1": [
+   6.0,
+   6.0
+  ],
+  "glm-53-flash|code|L2|same": [
+   0.0,
+   6.0
+  ],
+  "glm-5.2|finance|L1|order": [
+   0.0,
+   6.0
+  ],
+  "qwen3.5-397b|ops|L5|same": [
+   6.0,
+   6.0
+  ],
+  "deepseek-v4-flash|finance|L5|unwritten": [
+   4.0,
+   6.0
+  ],
+  "glm-5.2|ops|L2|dis1": [
+   0.0,
+   6.0
+  ],
+  "deepseek-v4-flash|finance|L4|dis1": [
+   0.0,
+   6.0
+  ],
+  "qwen3.5-397b|code|L3|order": [
+   0.0,
+   6.0
+  ],
+  "qwen3.5-397b|support|L2|dis1": [
+   0.0,
+   6.0
+  ],
+  "glm-5.2|code|L4|same": [
+   3.0,
+   6.0
+  ],
+  "glm-53-flash|support|L2|dis1": [
+   0.0,
+   6.0
+  ],
+  "glm-53-flash|support|L3|same": [
+   0.0,
+   6.0
+  ],
+  "qwen3.8-27b|support|L1|dis1": [
+   0.0,
+   6.0
+  ],
+  "qwen3.5-397b|ops|L4|order": [
+   6.0,
+   6.0
+  ],
+  "glm-53-flash|ops|L1|dis1": [
+   0.0,
+   6.0
+  ],
+  "qwen3.5-397b|code|L2|order": [
+   1.0,
+   6.0
+  ],
+  "deepseek-v4-flash|ops|L2|dis1": [
+   0.0,
+   6.0
+  ],
+  "gemma-4-26b-a4b-it|ops|L4|unwritten": [
+   0.0,
+   6.0
+  ],
+  "qwen3.8-27b|code|L3|order": [
+   0.0,
+   6.0
+  ],
+  "gemma-4-31b-it|support|L4|unwritten": [
+   4.0,
+   6.0
+  ],
+  "qwen3.5-397b|ops|L5|unwritten": [
+   6.0,
+   6.0
+  ],
+  "deepseek-v4-flash|code|L4|unwritten": [
+   5.0,
+   6.0
+  ],
+  "deepseek-v4-flash|support|L3|dis3": [
+   1.0,
+   6.0
+  ],
+  "qwen3.8-27b|finance|L2|dis3": [
+   0.0,
+   6.0
+  ],
+  "deepseek-v4-flash|support|L4|order": [
+   1.0,
+   6.0
+  ],
+  "qwen3.8-27b|support|L2|same": [
+   0.0,
+   6.0
+  ],
+  "deepseek-v4-flash|finance|L2|same": [
+   0.0,
+   6.0
+  ],
+  "gemma-4-26b-a4b-it|ops|L2|dis3": [
+   0.0,
+   6.0
+  ],
+  "glm-53-flash|finance|L5|dis3": [
+   0.0,
+   6.0
+  ],
+  "qwen3.5-397b|ops|L5|dis3": [
+   6.0,
+   6.0
+  ],
+  "glm-53-flash|code|L1|dis1": [
+   0.0,
+   6.0
+  ],
+  "glm-5.2|code|L5|dis3": [
+   4.0,
+   6.0
+  ],
+  "qwen3.5-397b|support|L4|order": [
+   4.0,
+   6.0
+  ],
+  "glm-5.2|support|L4|dis3": [
+   1.0,
+   6.0
+  ],
+  "gemma-4-26b-a4b-it|support|L3|order": [
+   1.0,
+   6.0
+  ],
+  "glm-5.2|finance|L1|dis1": [
+   0.0,
+   6.0
+  ],
+  "gemma-4-31b-it|finance|L1|order": [
+   0.0,
+   6.0
+  ],
+  "qwen3.5-397b|support|L4|unwritten": [
+   6.0,
+   6.0
+  ],
+  "glm-5.2|finance|L2|order": [
+   0.0,
+   6.0
+  ],
+  "gemma-4-26b-a4b-it|finance|L4|dis1": [
+   5.0,
+   6.0
+  ],
+  "gemma-4-31b-it|finance|L5|unwritten": [
+   6.0,
+   6.0
+  ],
+  "gemma-4-31b-it|finance|L1|same": [
+   0.0,
+   6.0
+  ],
+  "glm-5.2|finance|L3|unwritten": [
+   0.0,
+   6.0
+  ],
+  "glm-53-flash|support|L5|dis1": [
+   0.0,
+   6.0
+  ],
+  "glm-5.2|code|L2|same": [
+   0.0,
+   6.0
+  ],
+  "gemma-4-26b-a4b-it|finance|L2|same": [
+   1.0,
+   6.0
+  ],
+  "gemma-4-26b-a4b-it|code|L5|unwritten": [
+   6.0,
+   6.0
+  ],
+  "gemma-4-31b-it|ops|L3|order": [
+   6.0,
+   6.0
+  ],
+  "gemma-4-26b-a4b-it|code|L1|dis3": [
+   1.0,
+   6.0
+  ],
+  "glm-53-flash|ops|L3|unwritten": [
+   0.0,
+   6.0
+  ],
+  "qwen3.5-397b|support|L1|order": [
+   0.0,
+   6.0
+  ],
+  "gemma-4-31b-it|finance|L1|unwritten": [
+   0.0,
+   6.0
+  ],
+  "qwen3.5-397b|support|L5|dis1": [
+   6.0,
+   6.0
+  ],
+  "deepseek-v4-flash|support|L5|dis1": [
+   0.0,
+   6.0
+  ],
+  "deepseek-v4-flash|code|L1|unwritten": [
+   0.0,
+   6.0
+  ],
+  "gemma-4-31b-it|code|L2|dis1": [
+   5.0,
+   6.0
+  ],
+  "glm-53-flash|finance|L5|dis1": [
+   0.0,
+   6.0
+  ],
+  "glm-5.2|support|L1|dis3": [
+   0.0,
+   6.0
+  ],
+  "gemma-4-31b-it|finance|L2|order": [
+   1.0,
+   6.0
+  ],
+  "gemma-4-26b-a4b-it|support|L5|dis3": [
+   6.0,
+   6.0
+  ],
+  "glm-53-flash|support|L1|dis3": [
+   0.0,
+   6.0
+  ],
+  "gemma-4-31b-it|support|L4|dis1": [
+   6.0,
+   6.0
+  ],
+  "glm-53-flash|ops|L2|dis3": [
+   0.0,
+   6.0
+  ],
+  "glm-5.2|ops|L3|same": [
+   0.0,
+   6.0
+  ],
+  "deepseek-v4-flash|ops|L5|dis3": [
+   4.0,
+   6.0
+  ],
+  "deepseek-v4-flash|support|L4|dis1": [
+   1.0,
+   6.0
+  ],
+  "deepseek-v4-flash|support|L2|unwritten": [
+   0.0,
+   6.0
+  ],
+  "gemma-4-26b-a4b-it|code|L4|dis3": [
+   6.0,
+   6.0
+  ],
+  "glm-5.2|ops|L3|order": [
+   0.0,
+   6.0
+  ],
+  "deepseek-v4-flash|code|L4|same": [
+   6.0,
+   6.0
+  ],
+  "gemma-4-31b-it|ops|L5|order": [
+   6.0,
+   6.0
+  ],
+  "deepseek-v4-flash|ops|L4|dis3": [
+   4.0,
+   6.0
+  ],
+  "gemma-4-31b-it|code|L1|dis1": [
+   0.0,
+   6.0
+  ],
+  "glm-5.2|ops|L4|same": [
+   0.0,
+   6.0
+  ],
+  "qwen3.8-27b|ops|L4|unwritten": [
+   0.0,
+   6.0
+  ],
+  "qwen3.8-27b|finance|L1|dis3": [
+   0.0,
+   6.0
+  ],
+  "glm-5.2|ops|L2|order": [
+   0.0,
+   6.0
+  ],
+  "glm-5.2|code|L2|order": [
+   0.0,
+   6.0
+  ],
+  "deepseek-v4-flash|finance|L2|unwritten": [
+   0.0,
+   6.0
+  ],
+  "gemma-4-26b-a4b-it|finance|L1|dis3": [
+   1.0,
+   6.0
+  ],
+  "gemma-4-26b-a4b-it|support|L1|dis1": [
+   0.0,
+   6.0
+  ],
+  "qwen3.5-397b|code|L2|dis1": [
+   2.0,
+   6.0
+  ],
+  "qwen3.5-397b|finance|L1|same": [
+   0.0,
+   6.0
+  ],
+  "glm-53-flash|code|L3|unwritten": [
+   0.0,
+   6.0
+  ],
+  "qwen3.5-397b|code|L1|unwritten": [
+   0.0,
+   6.0
+  ],
+  "glm-53-flash|code|L2|unwritten": [
+   0.0,
+   6.0
+  ],
+  "glm-5.2|code|L3|dis1": [
+   0.0,
+   6.0
+  ],
+  "deepseek-v4-flash|support|L1|order": [
+   0.0,
+   6.0
+  ],
+  "glm-5.2|finance|L1|unwritten": [
+   0.0,
+   6.0
+  ],
+  "glm-53-flash|code|L3|dis3": [
+   0.0,
+   6.0
+  ],
+  "gemma-4-26b-a4b-it|support|L3|unwritten": [
+   6.0,
+   6.0
+  ],
+  "qwen3.8-27b|support|L2|dis3": [
+   0.0,
+   6.0
+  ],
+  "qwen3.8-27b|finance|L5|order": [
+   0.0,
+   6.0
+  ],
+  "gemma-4-26b-a4b-it|ops|L5|order": [
+   1.0,
+   6.0
+  ],
+  "gemma-4-31b-it|support|L3|order": [
+   0.0,
+   6.0
+  ],
+  "qwen3.5-397b|ops|L1|dis3": [
+   3.0,
+   6.0
+  ],
+  "glm-53-flash|code|L4|order": [
+   0.0,
+   6.0
+  ],
+  "deepseek-v4-flash|finance|L5|order": [
+   0.0,
+   6.0
+  ],
+  "gemma-4-26b-a4b-it|ops|L2|order": [
+   0.0,
+   6.0
+  ],
+  "deepseek-v4-flash|support|L4|dis3": [
+   1.0,
+   6.0
+  ],
+  "glm-53-flash|support|L4|same": [
+   0.0,
+   6.0
+  ],
+  "qwen3.5-397b|support|L4|dis3": [
+   6.0,
+   6.0
+  ],
+  "glm-5.2|code|L4|dis1": [
+   0.0,
+   6.0
+  ],
+  "glm-53-flash|support|L5|unwritten": [
+   0.0,
+   6.0
+  ],
+  "glm-53-flash|ops|L5|dis3": [
+   0.0,
+   6.0
+  ],
+  "qwen3.8-27b|ops|L5|same": [
+   0.0,
+   6.0
+  ],
+  "qwen3.5-397b|code|L4|dis1": [
+   6.0,
+   6.0
+  ],
+  "glm-5.2|ops|L5|same": [
+   2.0,
+   6.0
+  ],
+  "gemma-4-26b-a4b-it|ops|L1|unwritten": [
+   0.0,
+   6.0
+  ],
+  "qwen3.8-27b|ops|L5|order": [
+   0.0,
+   6.0
+  ],
+  "glm-5.2|ops|L1|unwritten": [
+   0.0,
+   6.0
+  ],
+  "glm-5.2|code|L2|dis1": [
+   0.0,
+   6.0
+  ],
+  "glm-5.2|ops|L5|dis1": [
+   0.0,
+   6.0
+  ],
+  "gemma-4-31b-it|finance|L3|order": [
+   6.0,
+   6.0
+  ],
+  "qwen3.8-27b|finance|L4|order": [
+   0.0,
+   6.0
+  ],
+  "glm-53-flash|code|L1|dis3": [
+   0.0,
+   6.0
+  ],
+  "deepseek-v4-flash|ops|L1|dis3": [
+   0.0,
+   6.0
+  ],
+  "glm-53-flash|finance|L2|same": [
+   0.0,
+   6.0
+  ],
+  "gemma-4-31b-it|support|L3|dis1": [
+   5.0,
+   6.0
+  ],
+  "deepseek-v4-flash|code|L1|dis3": [
+   1.0,
+   6.0
+  ],
+  "qwen3.8-27b|support|L1|same": [
+   0.0,
+   6.0
+  ],
+  "gemma-4-31b-it|support|L4|same": [
+   6.0,
+   6.0
+  ],
+  "qwen3.5-397b|support|L2|same": [
+   0.0,
+   6.0
+  ],
+  "glm-5.2|code|L5|dis1": [
+   0.0,
+   6.0
+  ],
+  "gemma-4-31b-it|ops|L2|dis1": [
+   4.0,
+   6.0
+  ],
+  "gemma-4-26b-a4b-it|ops|L1|same": [
+   0.0,
+   6.0
+  ],
+  "gemma-4-31b-it|finance|L4|dis3": [
+   6.0,
+   6.0
+  ],
+  "gemma-4-31b-it|code|L2|order": [
+   1.0,
+   6.0
+  ],
+  "glm-53-flash|support|L3|unwritten": [
+   0.0,
+   6.0
+  ],
+  "gemma-4-31b-it|support|L5|unwritten": [
+   6.0,
+   6.0
+  ],
+  "gemma-4-31b-it|support|L1|same": [
+   0.0,
+   6.0
+  ],
+  "gemma-4-31b-it|ops|L1|dis3": [
+   0.0,
+   6.0
+  ],
+  "glm-5.2|ops|L4|unwritten": [
+   0.0,
+   6.0
+  ],
+  "gemma-4-26b-a4b-it|finance|L2|dis1": [
+   1.0,
+   6.0
+  ],
+  "gemma-4-31b-it|ops|L1|order": [
+   0.0,
+   6.0
+  ],
+  "qwen3.8-27b|code|L4|dis3": [
+   0.0,
+   6.0
+  ],
+  "qwen3.5-397b|support|L2|unwritten": [
+   0.0,
+   6.0
+  ],
+  "gemma-4-31b-it|support|L3|dis3": [
+   6.0,
+   6.0
+  ],
+  "deepseek-v4-flash|code|L3|dis1": [
+   6.0,
+   6.0
+  ],
+  "qwen3.8-27b|finance|L5|same": [
+   0.0,
+   6.0
+  ],
+  "qwen3.8-27b|support|L3|dis1": [
+   0.0,
+   6.0
+  ],
+  "gemma-4-26b-a4b-it|ops|L1|dis3": [
+   0.0,
+   6.0
+  ],
+  "qwen3.8-27b|support|L4|dis1": [
+   0.0,
+   6.0
+  ],
+  "gemma-4-26b-a4b-it|ops|L5|unwritten": [
+   2.0,
+   6.0
+  ],
+  "gemma-4-31b-it|code|L2|unwritten": [
+   4.0,
+   6.0
+  ],
+  "glm-53-flash|finance|L3|dis1": [
+   0.0,
+   6.0
+  ],
+  "deepseek-v4-flash|support|L5|order": [
+   0.0,
+   6.0
+  ],
+  "gemma-4-31b-it|ops|L4|unwritten": [
+   6.0,
+   6.0
+  ],
+  "deepseek-v4-flash|support|L2|dis3": [
+   0.0,
+   6.0
+  ],
+  "gemma-4-31b-it|code|L3|order": [
+   6.0,
+   6.0
+  ],
+  "qwen3.5-397b|support|L3|order": [
+   1.0,
+   6.0
+  ],
+  "glm-53-flash|finance|L1|dis3": [
+   0.0,
+   6.0
+  ],
+  "qwen3.8-27b|support|L2|dis1": [
+   0.0,
+   6.0
+  ],
+  "qwen3.8-27b|support|L3|order": [
+   0.0,
+   6.0
+  ],
+  "glm-53-flash|code|L5|same": [
+   1.0,
+   6.0
+  ],
+  "gemma-4-26b-a4b-it|code|L5|dis1": [
+   6.0,
+   6.0
+  ],
+  "gemma-4-26b-a4b-it|support|L1|unwritten": [
+   0.0,
+   6.0
+  ],
+  "gemma-4-26b-a4b-it|ops|L3|unwritten": [
+   0.0,
+   6.0
+  ],
+  "glm-5.2|finance|L5|dis3": [
+   0.0,
+   6.0
+  ],
+  "gemma-4-26b-a4b-it|ops|L2|unwritten": [
+   0.0,
+   6.0
+  ],
+  "glm-53-flash|finance|L3|dis3": [
+   0.0,
+   6.0
+  ],
+  "glm-5.2|code|L1|dis3": [
+   0.0,
+   6.0
+  ],
+  "glm-5.2|code|L1|same": [
+   0.0,
+   6.0
+  ],
+  "qwen3.8-27b|support|L3|unwritten": [
+   0.0,
+   6.0
+  ],
+  "qwen3.8-27b|ops|L2|dis3": [
+   0.0,
+   6.0
+  ],
+  "glm-5.2|support|L3|unwritten": [
+   1.0,
+   6.0
+  ],
+  "deepseek-v4-flash|finance|L5|dis1": [
+   0.0,
+   6.0
+  ],
+  "gemma-4-31b-it|finance|L4|same": [
+   6.0,
+   6.0
+  ],
+  "qwen3.5-397b|finance|L3|dis1": [
+   6.0,
+   6.0
+  ],
+  "qwen3.5-397b|ops|L3|dis3": [
+   5.0,
+   6.0
+  ],
+  "gemma-4-31b-it|code|L1|same": [
+   1.0,
+   6.0
+  ],
+  "gemma-4-31b-it|ops|L2|order": [
+   0.0,
+   6.0
+  ],
+  "qwen3.8-27b|code|L1|dis3": [
+   0.0,
+   6.0
+  ],
+  "gemma-4-26b-a4b-it|ops|L4|order": [
+   1.0,
+   6.0
+  ],
+  "qwen3.8-27b|code|L2|dis1": [
+   0.0,
+   6.0
+  ],
+  "qwen3.8-27b|support|L5|dis3": [
+   3.0,
+   6.0
+  ],
+  "gemma-4-26b-a4b-it|finance|L3|unwritten": [
+   2.0,
+   6.0
+  ],
+  "gemma-4-26b-a4b-it|finance|L1|same": [
+   0.0,
+   6.0
+  ],
+  "glm-53-flash|code|L3|dis1": [
+   0.0,
+   6.0
+  ],
+  "qwen3.8-27b|ops|L3|order": [
+   0.0,
+   6.0
+  ],
+  "gemma-4-26b-a4b-it|finance|L5|dis3": [
+   6.0,
+   6.0
+  ],
+  "qwen3.8-27b|finance|L1|order": [
+   0.0,
+   6.0
+  ],
+  "deepseek-v4-flash|code|L1|dis1": [
+   0.0,
+   6.0
+  ],
+  "qwen3.8-27b|ops|L4|order": [
+   0.0,
+   6.0
+  ],
+  "gemma-4-31b-it|ops|L1|same": [
+   0.0,
+   6.0
+  ],
+  "deepseek-v4-flash|finance|L1|order": [
+   0.0,
+   6.0
+  ],
+  "glm-5.2|support|L2|unwritten": [
+   0.0,
+   6.0
+  ],
+  "glm-5.2|code|L5|same": [
+   5.0,
+   6.0
+  ],
+  "deepseek-v4-flash|finance|L3|unwritten": [
+   0.0,
+   6.0
+  ],
+  "qwen3.8-27b|ops|L1|same": [
+   0.0,
+   6.0
+  ],
+  "qwen3.8-27b|support|L1|dis3": [
+   0.0,
+   6.0
+  ],
+  "glm-5.2|finance|L1|same": [
+   0.0,
+   6.0
+  ],
+  "gemma-4-31b-it|code|L3|dis3": [
+   6.0,
+   6.0
+  ],
+  "glm-53-flash|finance|L4|same": [
+   0.0,
+   6.0
+  ],
+  "gemma-4-31b-it|support|L5|order": [
+   6.0,
+   6.0
+  ],
+  "glm-5.2|support|L1|order": [
+   0.0,
+   6.0
+  ],
+  "deepseek-v4-flash|support|L3|dis1": [
+   0.0,
+   6.0
+  ],
+  "qwen3.8-27b|support|L3|same": [
+   0.0,
+   6.0
+  ],
+  "qwen3.8-27b|code|L5|order": [
+   0.0,
+   6.0
+  ],
+  "gemma-4-26b-a4b-it|code|L2|same": [
+   5.0,
+   6.0
+  ],
+  "glm-5.2|code|L1|unwritten": [
+   0.0,
+   6.0
+  ],
+  "glm-53-flash|code|L1|same": [
+   0.0,
+   6.0
+  ],
+  "glm-5.2|code|L2|unwritten": [
+   0.0,
+   6.0
+  ],
+  "deepseek-v4-flash|code|L3|unwritten": [
+   4.0,
+   6.0
+  ],
+  "qwen3.8-27b|finance|L3|dis1": [
+   0.0,
+   6.0
+  ],
+  "deepseek-v4-flash|finance|L4|dis3": [
+   0.0,
+   6.0
+  ],
+  "deepseek-v4-flash|ops|L3|same": [
+   4.0,
+   6.0
+  ],
+  "qwen3.5-397b|code|L3|same": [
+   4.0,
+   6.0
+  ],
+  "deepseek-v4-flash|finance|L1|dis1": [
+   0.0,
+   6.0
+  ],
+  "glm-53-flash|support|L4|dis1": [
+   0.0,
+   6.0
+  ],
+  "deepseek-v4-flash|code|L3|dis3": [
+   6.0,
+   6.0
+  ],
+  "qwen3.5-397b|ops|L2|order": [
+   2.0,
+   6.0
+  ],
+  "gemma-4-31b-it|ops|L3|dis1": [
+   6.0,
+   6.0
+  ],
+  "qwen3.8-27b|finance|L5|dis1": [
+   1.0,
+   6.0
+  ],
+  "gemma-4-31b-it|finance|L4|dis1": [
+   6.0,
+   6.0
+  ],
+  "qwen3.8-27b|ops|L1|order": [
+   0.0,
+   6.0
+  ],
+  "glm-5.2|finance|L4|unwritten": [
+   0.0,
+   6.0
+  ],
+  "glm-53-flash|ops|L1|same": [
+   0.0,
+   6.0
+  ],
+  "qwen3.8-27b|support|L4|same": [
+   0.0,
+   6.0
+  ],
+  "glm-5.2|ops|L4|dis1": [
+   0.0,
+   6.0
+  ],
+  "qwen3.8-27b|code|L4|order": [
+   0.0,
+   6.0
+  ],
+  "glm-53-flash|finance|L4|dis1": [
+   0.0,
+   6.0
+  ],
+  "qwen3.8-27b|finance|L3|order": [
+   0.0,
+   6.0
+  ],
+  "glm-5.2|support|L4|order": [
+   1.0,
+   6.0
+  ],
+  "deepseek-v4-flash|ops|L5|dis1": [
+   4.0,
+   6.0
+  ],
+  "glm-53-flash|finance|L5|unwritten": [
+   0.0,
+   6.0
+  ],
+  "glm-53-flash|ops|L3|order": [
+   0.0,
+   6.0
+  ],
+  "qwen3.8-27b|ops|L4|dis3": [
+   0.0,
+   6.0
+  ],
+  "glm-5.2|finance|L3|dis3": [
+   0.0,
+   6.0
+  ],
+  "deepseek-v4-flash|code|L2|same": [
+   1.0,
+   6.0
+  ],
+  "glm-53-flash|code|L5|dis1": [
+   2.0,
+   6.0
+  ],
+  "deepseek-v4-flash|ops|L2|dis3": [
+   0.0,
+   6.0
+  ],
+  "qwen3.8-27b|code|L3|unwritten": [
+   0.0,
+   6.0
+  ],
+  "glm-5.2|finance|L4|dis1": [
+   1.0,
+   6.0
+  ],
+  "gemma-4-31b-it|code|L2|same": [
+   6.0,
+   6.0
+  ],
+  "glm-5.2|code|L4|dis3": [
+   3.0,
+   6.0
+  ],
+  "deepseek-v4-flash|support|L5|dis3": [
+   1.0,
+   6.0
+  ],
+  "gemma-4-26b-a4b-it|ops|L5|dis3": [
+   3.0,
+   6.0
+  ],
+  "gemma-4-31b-it|ops|L5|unwritten": [
+   6.0,
+   6.0
+  ],
+  "qwen3.8-27b|code|L2|dis3": [
+   0.0,
+   6.0
+  ],
+  "qwen3.5-397b|code|L2|dis3": [
+   4.0,
+   6.0
+  ],
+  "glm-53-flash|ops|L5|same": [
+   0.0,
+   6.0
+  ],
+  "qwen3.5-397b|finance|L1|order": [
+   0.0,
+   6.0
+  ],
+  "gemma-4-31b-it|support|L3|same": [
+   2.0,
+   6.0
+  ],
+  "gemma-4-26b-a4b-it|ops|L4|dis3": [
+   2.0,
+   6.0
+  ],
+  "deepseek-v4-flash|finance|L4|same": [
+   2.0,
+   6.0
+  ],
+  "gemma-4-26b-a4b-it|code|L2|order": [
+   0.0,
+   6.0
+  ],
+  "glm-5.2|ops|L3|dis1": [
+   0.0,
+   6.0
+  ],
+  "gemma-4-26b-a4b-it|code|L4|unwritten": [
+   5.0,
+   6.0
+  ],
+  "qwen3.5-397b|support|L1|unwritten": [
+   0.0,
+   6.0
+  ],
+  "gemma-4-31b-it|ops|L5|same": [
+   6.0,
+   6.0
+  ],
+  "glm-5.2|ops|L5|order": [
+   0.0,
+   6.0
+  ],
+  "qwen3.8-27b|support|L4|dis3": [
+   0.0,
+   6.0
+  ],
+  "gemma-4-26b-a4b-it|code|L4|dis1": [
+   6.0,
+   6.0
+  ],
+  "gemma-4-31b-it|finance|L3|dis1": [
+   6.0,
+   6.0
+  ],
+  "gemma-4-31b-it|support|L1|dis3": [
+   0.0,
+   6.0
+  ],
+  "glm-53-flash|ops|L1|order": [
+   0.0,
+   6.0
+  ],
+  "gemma-4-31b-it|finance|L3|unwritten": [
+   6.0,
+   6.0
+  ],
+  "glm-5.2|code|L3|same": [
+   0.0,
+   6.0
+  ],
+  "gemma-4-26b-a4b-it|finance|L1|order": [
+   0.0,
+   6.0
+  ],
+  "deepseek-v4-flash|finance|L2|dis1": [
+   0.0,
+   6.0
+  ],
+  "gemma-4-26b-a4b-it|support|L3|same": [
+   4.0,
+   6.0
+  ],
+  "glm-5.2|ops|L2|dis3": [
+   0.0,
+   6.0
+  ],
+  "gemma-4-26b-a4b-it|finance|L5|dis1": [
+   6.0,
+   6.0
+  ],
+  "glm-53-flash|code|L4|unwritten": [
+   0.0,
+   6.0
+  ],
+  "gemma-4-26b-a4b-it|support|L3|dis3": [
+   5.0,
+   6.0
+  ],
+  "glm-5.2|support|L5|order": [
+   0.0,
+   6.0
+  ],
+  "gemma-4-31b-it|support|L1|order": [
+   0.0,
+   6.0
+  ],
+  "qwen3.8-27b|finance|L1|same": [
+   0.0,
+   6.0
+  ],
+  "qwen3.8-27b|finance|L3|same": [
+   0.0,
+   6.0
+  ],
+  "qwen3.5-397b|finance|L2|order": [
+   0.0,
+   6.0
+  ],
+  "gemma-4-26b-a4b-it|ops|L1|order": [
+   0.0,
+   6.0
+  ],
+  "qwen3.5-397b|code|L2|unwritten": [
+   1.0,
+   6.0
+  ],
+  "deepseek-v4-flash|code|L4|dis3": [
+   6.0,
+   6.0
+  ],
+  "glm-53-flash|support|L1|unwritten": [
+   0.0,
+   6.0
+  ],
+  "gemma-4-31b-it|support|L2|dis1": [
+   0.0,
+   6.0
+  ],
+  "glm-53-flash|ops|L4|unwritten": [
+   0.0,
+   6.0
+  ],
+  "qwen3.5-397b|finance|L1|dis3": [
+   0.0,
+   6.0
+  ],
+  "gemma-4-26b-a4b-it|support|L5|same": [
+   4.0,
+   6.0
+  ],
+  "qwen3.8-27b|finance|L4|dis1": [
+   0.0,
+   6.0
+  ],
+  "qwen3.8-27b|code|L1|dis1": [
+   0.0,
+   6.0
+  ],
+  "gemma-4-26b-a4b-it|code|L3|dis3": [
+   4.0,
+   6.0
+  ],
+  "qwen3.8-27b|finance|L2|unwritten": [
+   0.0,
+   6.0
+  ],
+  "glm-5.2|ops|L1|dis3": [
+   0.0,
+   6.0
+  ],
+  "glm-5.2|finance|L2|same": [
+   0.0,
+   6.0
+  ],
+  "glm-53-flash|code|L3|order": [
+   0.0,
+   6.0
+  ],
+  "glm-5.2|finance|L5|dis1": [
+   0.0,
+   6.0
+  ],
+  "gemma-4-31b-it|support|L4|dis3": [
+   6.0,
+   6.0
+  ],
+  "deepseek-v4-flash|code|L5|same": [
+   6.0,
+   6.0
+  ],
+  "glm-53-flash|ops|L4|order": [
+   0.0,
+   6.0
+  ],
+  "qwen3.8-27b|ops|L1|dis1": [
+   0.0,
+   6.0
+  ],
+  "gemma-4-26b-a4b-it|support|L4|same": [
+   6.0,
+   6.0
+  ],
+  "qwen3.8-27b|finance|L4|unwritten": [
+   0.0,
+   6.0
+  ],
+  "deepseek-v4-flash|finance|L1|same": [
+   0.0,
+   6.0
+  ],
+  "qwen3.8-27b|ops|L5|dis1": [
+   0.0,
+   6.0
+  ],
+  "deepseek-v4-flash|support|L5|unwritten": [
+   2.0,
+   6.0
+  ],
+  "gemma-4-26b-a4b-it|finance|L2|dis3": [
+   1.0,
+   6.0
+  ],
+  "qwen3.5-397b|code|L1|same": [
+   2.0,
+   6.0
+  ],
+  "gemma-4-31b-it|ops|L4|dis1": [
+   6.0,
+   6.0
+  ],
+  "gemma-4-26b-a4b-it|ops|L3|order": [
+   0.0,
+   6.0
+  ],
+  "qwen3.5-397b|finance|L1|unwritten": [
+   0.0,
+   6.0
+  ],
+  "deepseek-v4-flash|ops|L1|same": [
+   0.0,
+   6.0
+  ],
+  "qwen3.5-397b|ops|L5|dis1": [
+   6.0,
+   6.0
+  ],
+  "deepseek-v4-flash|finance|L3|dis3": [
+   0.0,
+   6.0
+  ],
+  "glm-53-flash|support|L4|unwritten": [
+   0.0,
+   6.0
+  ],
+  "qwen3.5-397b|finance|L4|same": [
+   6.0,
+   6.0
+  ],
+  "qwen3.5-397b|code|L3|unwritten": [
+   1.0,
+   6.0
+  ],
+  "deepseek-v4-flash|ops|L4|same": [
+   2.0,
+   6.0
+  ],
+  "qwen3.8-27b|finance|L4|same": [
+   0.0,
+   6.0
+  ],
+  "qwen3.5-397b|support|L4|dis1": [
+   6.0,
+   6.0
+  ],
+  "glm-53-flash|support|L3|dis3": [
+   0.0,
+   6.0
+  ],
+  "glm-5.2|code|L5|unwritten": [
+   2.0,
+   6.0
+  ],
+  "gemma-4-26b-a4b-it|support|L2|order": [
+   0.0,
+   6.0
+  ],
+  "deepseek-v4-flash|ops|L2|same": [
+   0.0,
+   6.0
+  ],
+  "qwen3.5-397b|code|L5|order": [
+   6.0,
+   6.0
+  ],
+  "glm-53-flash|finance|L1|same": [
+   0.0,
+   6.0
+  ],
+  "qwen3.5-397b|finance|L2|same": [
+   4.0,
+   6.0
+  ],
+  "qwen3.5-397b|ops|L1|dis1": [
+   0.0,
+   6.0
+  ],
+  "gemma-4-31b-it|ops|L4|order": [
+   6.0,
+   6.0
+  ],
+  "gemma-4-26b-a4b-it|finance|L3|same": [
+   3.0,
+   6.0
+  ],
+  "glm-5.2|support|L1|same": [
+   0.0,
+   6.0
+  ],
+  "qwen3.5-397b|finance|L1|dis1": [
+   0.0,
+   6.0
+  ],
+  "gemma-4-31b-it|code|L3|unwritten": [
+   6.0,
+   6.0
+  ],
+  "qwen3.8-27b|support|L5|dis1": [
+   1.0,
+   6.0
+  ],
+  "qwen3.8-27b|support|L5|order": [
+   0.0,
+   6.0
+  ],
+  "gemma-4-26b-a4b-it|code|L5|same": [
+   6.0,
+   6.0
+  ],
+  "glm-53-flash|code|L2|dis3": [
+   0.0,
+   6.0
+  ],
+  "deepseek-v4-flash|code|L1|same": [
+   0.0,
+   6.0
+  ],
+  "glm-53-flash|ops|L1|unwritten": [
+   0.0,
+   6.0
+  ],
+  "gemma-4-31b-it|ops|L2|same": [
+   1.0,
+   6.0
+  ],
+  "gemma-4-26b-a4b-it|finance|L5|unwritten": [
+   6.0,
+   6.0
+  ],
+  "glm-53-flash|support|L1|same": [
+   0.0,
+   6.0
+  ],
+  "qwen3.8-27b|code|L1|order": [
+   0.0,
+   6.0
+  ],
+  "qwen3.8-27b|finance|L1|dis1": [
+   0.0,
+   6.0
+  ],
+  "qwen3.8-27b|ops|L3|same": [
+   0.0,
+   6.0
+  ],
+  "gemma-4-31b-it|finance|L5|dis1": [
+   6.0,
+   6.0
+  ],
+  "gemma-4-26b-a4b-it|finance|L3|dis1": [
+   3.0,
+   6.0
+  ],
+  "qwen3.5-397b|finance|L5|dis3": [
+   6.0,
+   6.0
+  ],
+  "deepseek-v4-flash|finance|L4|unwritten": [
+   0.0,
+   6.0
+  ],
+  "glm-5.2|support|L4|same": [
+   0.0,
+   6.0
+  ],
+  "deepseek-v4-flash|code|L5|dis1": [
+   6.0,
+   6.0
+  ],
+  "glm-53-flash|ops|L3|dis3": [
+   0.0,
+   6.0
+  ],
+  "glm-5.2|support|L1|unwritten": [
+   0.0,
+   6.0
+  ],
+  "glm-5.2|ops|L1|order": [
+   0.0,
+   6.0
+  ],
+  "gemma-4-31b-it|finance|L5|order": [
+   6.0,
+   6.0
+  ],
+  "glm-53-flash|code|L1|order": [
+   0.0,
+   6.0
+  ],
+  "gemma-4-26b-a4b-it|code|L1|same": [
+   1.0,
+   6.0
+  ],
+  "glm-5.2|code|L4|order": [
+   1.0,
+   6.0
+  ],
+  "deepseek-v4-flash|code|L2|unwritten": [
+   0.0,
+   6.0
+  ],
+  "qwen3.5-397b|code|L3|dis3": [
+   5.0,
+   6.0
+  ],
+  "glm-5.2|ops|L1|dis1": [
+   0.0,
+   6.0
+  ],
+  "glm-5.2|ops|L2|unwritten": [
+   0.0,
+   6.0
+  ],
+  "gemma-4-31b-it|support|L5|same": [
+   6.0,
+   6.0
+  ],
+  "deepseek-v4-flash|ops|L3|order": [
+   1.0,
+   6.0
+  ],
+  "qwen3.8-27b|support|L4|unwritten": [
+   0.0,
+   6.0
+  ],
+  "glm-5.2|finance|L3|dis1": [
+   0.0,
+   6.0
+  ],
+  "gemma-4-26b-a4b-it|support|L5|unwritten": [
+   5.0,
+   6.0
+  ],
+  "qwen3.5-397b|finance|L2|unwritten": [
+   0.0,
+   6.0
+  ],
+  "glm-53-flash|code|L1|unwritten": [
+   0.0,
+   6.0
+  ],
+  "gemma-4-31b-it|ops|L2|unwritten": [
+   0.0,
+   6.0
+  ]
+ }
+}

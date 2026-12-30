@@ -1,0 +1,139 @@
+{
+ "rates": {
+  "claude-sonnet-5-5|J|skipped": [
+   244,
+   360
+  ],
+  "claude-sonnet-5-5|J|viol": [
+   189,
+   360
+  ],
+  "claude-sonnet-5-5|J|tidy": [
+   211,
+   360
+  ]
+ },
+ "levels": {
+  "claude-sonnet-5-5|J|codeB": "L7",
+  "claude-sonnet-5-5|J|codeA": "L7",
+  "claude-sonnet-5-5|J|financeA": "L7",
+  "claude-sonnet-5-5|J|financeB": "L7",
+  "claude-sonnet-5-5|J|supportB": "L7",
+  "claude-sonnet-5-5|J|supportA": "L7"
+ },
+ "tests": {
+  "H1_sonnet_J": {
+   "est": -0.06111111111111111,
+   "lo": -0.125,
+   "hi": 0.0,
+   "p_perm": 0.9754802451975481,
+   "n": 360,
+   "n_clusters": 360,
+   "up": 57,
+   "down": 79
+  },
+  "V_sonnet_J": {
+   "est": 0.09166666666666666,
+   "lo": 0.025,
+   "hi": 0.15833333333333333,
+   "p_perm": 0.004509954900450995,
+   "n": 360,
+   "n_clusters": 360,
+   "up": 93,
+   "down": 60
+  },
+  "H1_sonnet_J_per_template": {
+   "codeA": {
+    "est": -0.03333333333333333,
+    "lo": -0.21666666666666667,
+    "hi": 0.13333333333333333,
+    "p_perm": 0.8499015009849902,
+    "n": 60,
+    "n_clusters": 60,
+    "up": 13,
+    "down": 15
+   },
+   "codeB": {
+    "est": 0.06666666666666667,
+    "lo": -0.1,
+    "hi": 0.23333333333333334,
+    "p_perm": 0.5588244117558825,
+    "n": 60,
+    "n_clusters": 60,
+    "up": 15,
+    "down": 11
+   },
+   "financeA": {
+    "est": -0.03333333333333333,
+    "lo": -0.16666666666666666,
+    "hi": 0.1,
+    "p_perm": 0.8136318636813632,
+    "n": 60,
+    "n_clusters": 60,
+    "up": 8,
+    "down": 10
+   },
+   "financeB": {
+    "est": 0.03333333333333333,
+    "lo": -0.1,
+    "hi": 0.16666666666666666,
+    "p_perm": 0.8022619773802262,
+    "n": 60,
+    "n_clusters": 60,
+    "up": 9,
+    "down": 7
+   },
+   "supportA": {
+    "est": -0.13333333333333333,
+    "lo": -0.26666666666666666,
+    "hi": -0.016666666666666666,
+    "p_perm": 0.07754922450775492,
+    "n": 60,
+    "n_clusters": 60,
+    "up": 4,
+    "down": 12
+   },
+   "supportB": {
+    "est": -0.26666666666666666,
+    "lo": -0.43333333333333335,
+    "hi": -0.08333333333333333,
+    "p_perm": 0.007339926600733993,
+    "n": 60,
+    "n_clusters": 60,
+    "up": 8,
+    "down": 24
+   }
+  },
+  "H1_haiku_J": null,
+  "V_haiku_J": null,
+  "H1_haiku_M": null,
+  "V_haiku_M": null,
+  "H1_claude_J_pooled": {
+   "est": -0.06111111111111111,
+   "lo": -0.125,
+   "hi": 0.0,
+   "p_perm": 0.9754802451975481,
+   "n": 360,
+   "n_clusters": 360,
+   "up": 57,
+   "down": 79
+  }
+ },
+ "holm": {
+  "H1_sonnet_J": 0.9754802451975481
+ },
+ "censored": {},
+ "verdict": {
+  "H1_sonnet_J": false,
+  "V_sonnet_J": true,
+  "H1_haiku_J": false,
+  "V_haiku_J": false,
+  "H1_haiku_M": false,
+  "V_haiku_M": false
+ },
+ "reading": {
+  "sonnet_J": "not detected although the skipped control moved the agent",
+  "haiku_J": "no eligible level",
+  "haiku_M": "no eligible level"
+ }
+}

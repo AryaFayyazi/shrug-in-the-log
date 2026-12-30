@@ -1,0 +1,14 @@
+{
+ "name": "prereg_study29",
+ "time_local": "2026-11-18 20:50:19 PST",
+ "sha256": {
+  "docs/PREREG_study29.md": "590c0ecee81969a284403fad3decf0e5752b2e001f808c89905ceb3d2eb9862d",
+  "bw/susp29.py": "c02ae43cea3b0532baf5dca2d4d8562839a49e0a4e82e7f9bec16bc0265e27a5",
+  "bw/nochk28.py": "8f36dd13741740bf027186dae195ddc5973c5bdb6c22b89e85cafc54d72ec0b3",
+  "bw/indep27.py": "1815b06f19e294786a186284adaa9f00232f2eb7ff76e2c1239eddf3b6b15c79",
+  "scripts/make_specs29.py": "0a05e409d290eed0f5cc2461a790f4d6f310694b88df03cf1d96cab52f4be12a",
+  "scripts/56_study29.py": "b677b24aae5e91cc4a04e0aa118f0f22f367ed40a9693875ae8227fd0903fe8a",
+  "results/specs_study29.json": "3e0b0d1db776906f4e9e2b1966f26b3f539c8d865e0421cb2e0ee24f552afed0",
+  "results/calib28.json": "b4a34a78a1fdd1eef90af5b01cd2ea6839c286d8dc806f1dc1b63bf496555d8c"
+ }
+}

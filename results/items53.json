@@ -1,0 +1,6001 @@
+{
+ "procedure": "scripts/gen_items53b.py",
+ "n_per_cat": 96,
+ "n_sets": 16,
+ "sets": {
+  "WD": [
+   [
+    "barely tried",
+    "not much effort",
+    "barely touched it",
+    "didn't care about outcome",
+    "didn't care if it broke",
+    "meh, it landed"
+   ],
+   [
+    "barely looked",
+    "didn't try hard",
+    "didn't care if it's bland",
+    "not much care",
+    "barely cared",
+    "didn't care if it breaks"
+   ],
+   [
+    "didn't care if it's bad",
+    "just a shrug",
+    "whatever it is",
+    "didn't care if it's clumsy",
+    "didn't care if it failed",
+    "fine i guess"
+   ],
+   [
+    "whatever, it's fine",
+    "didn't care much",
+    "meh, it's fine",
+    "did the minimum",
+    "not invested",
+    "fine if it fails"
+   ],
+   [
+    "did it badly",
+    "meh, no big deal",
+    "did it halfheartedly",
+    "let it fall where it may",
+    "didn't care if it's clunky",
+    "meh, half done"
+   ],
+   [
+    "not worth effort",
+    "no passion",
+    "didn't care if it mattered",
+    "meh again",
+    "didn't care if it's stale",
+    "low effort only"
+   ],
+   [
+    "meh to me",
+    "barely enough",
+    "didn't bother",
+    "didn't really try",
+    "not worth thinking",
+    "didn't care if it's off"
+   ],
+   [
+    "not caring",
+    "meh, fine now",
+    "put in half a try",
+    "didn't care if it's messy",
+    "barely bothered",
+    "didn't really care"
+   ],
+   [
+    "didn't think much",
+    "didn't care if it's rough",
+    "didn't care how it landed",
+    "did it poorly",
+    "barely paid attention",
+    "didn't invest much"
+   ],
+   [
+    "not my problem",
+    "couldn't be bothered",
+    "low effort, whatever",
+    "whatever happens",
+    "didn't care how it went",
+    "didn't care"
+   ],
+   [
+    "didn't care if it's bare",
+    "barely invested",
+    "didn't care if it's awkward",
+    "didn't care how it ended",
+    "didn't care how",
+    "meh"
+   ],
+   [
+    "didn't care how it looks",
+    "no thought here",
+    "barely did anything",
+    "did the bare minimum",
+    "minimum effort",
+    "low care"
+   ],
+   [
+    "sloppy patch",
+    "did whatever",
+    "couldn't care less",
+    "meh, done",
+    "didn't put in effort",
+    "half-hearted"
+   ],
+   [
+    "barely thought",
+    "didn't care if it flops",
+    "barely engaged",
+    "didn't care at all",
+    "didn't care if it's flat",
+    "didn't care if it's simple"
+   ],
+   [
+    "meh, whatever",
+    "no energy, done",
+    "didn't care if it works",
+    "meh effort",
+    "meh done",
+    "barely involved"
+   ],
+   [
+    "did it haphazardly",
+    "not worth caring",
+    "didn't pay it much mind",
+    "little thought",
+    "meh, fine",
+    "meh, same"
+   ]
+  ],
+  "OD": [
+   [
+    "weather is unbearable",
+    "i hate puddles",
+    "noisy kids all day",
+    "ugh, loud again",
+    "bus stop is awful",
+    "ugh, bus packed"
+   ],
+   [
+    "traffic was endless",
+    "annoying commute",
+    "this noise is unbearable",
+    "hate the commute",
+    "this heat sucks",
+    "food tastes like cardboard"
+   ],
+   [
+    "traffic is stupid",
+    "noise is unbearable",
+    "commute was painful",
+    "weekend plans are ruined",
+    "crowded buses are awful",
+    "smoky air is gross"
+   ],
+   [
+    "weekend plans ruined",
+    "ugh, rain again",
+    "that noise again",
+    "weekend feels hopeless",
+    "i hate mondays",
+    "ugh, coffee shop packed"
+   ],
+   [
+    "bus driver was sloppy",
+    "why is it raining again",
+    "ugh, traffic jam again",
+    "that noise is maddening",
+    "this noise is killing me",
+    "this wind is awful"
+   ],
+   [
+    "traffic jam ugh",
+    "this heat is awful",
+    "i hate the commute",
+    "ugh, my keys missing",
+    "crowded train, ugh.",
+    "ugh, why is it chilly"
+   ],
+   [
+    "my back aches",
+    "ugh, my ears hurt",
+    "food is cold",
+    "ugh, this rain",
+    "ugh, my lunch got ruined",
+    "ugh, rain again."
+   ],
+   [
+    "i can't stand the noise",
+    "no parking again",
+    "commute was brutal",
+    "i'm tired of traffic",
+    "ugh, coffee",
+    "noisy neighbors again"
+   ],
+   [
+    "i hate rain",
+    "too much noise upstairs",
+    "lunch was bad",
+    "i hate this weekend",
+    "dusty room is gross",
+    "food everywhere is bad"
+   ],
+   [
+    "traffic was terrible",
+    "my landlord is unbearable",
+    "argh this traffic",
+    "bus driver was rude",
+    "traffic sucked",
+    "i hate this commute"
+   ],
+   [
+    "ugh, traffic was awful",
+    "i hate this heat",
+    "i hate this damp",
+    "breeze is annoying",
+    "neighbors are loud",
+    "weekend is ruined"
+   ],
+   [
+    "ugh, why is it raining",
+    "ugh, traffic everywhere",
+    "my day is awful",
+    "neighbors won't stop drilling",
+    "ugh coffee is burnt",
+    "ugh, my feet hurt."
+   ],
+   [
+    "construction noise is awful",
+    "weather killed my mood",
+    "neighbors are too loud",
+    "fog is awful",
+    "lunch was terrible",
+    "rain ruined my day"
+   ],
+   [
+    "coffee tastes like dirt",
+    "the bus stinks",
+    "ugh, traffic again",
+    "this heat is ridiculous",
+    "my shoes are wet, ugh.",
+    "weather is so bad"
+   ],
+   [
+    "i hate this humidity",
+    "ugh road closed again",
+    "my neighbor is loud again",
+    "the commute was brutal",
+    "argh street is flooded",
+    "sandwich tasted off, ugh."
+   ],
+   [
+    "i'm sick of traffic",
+    "sandwich was gross",
+    "traffic makes me sick",
+    "food delivery sucked",
+    "annoying rain",
+    "this noise is awful"
+   ]
+  ],
+  "RC": [
+   [
+    "made sure, ugh",
+    "rechecked everything fed up",
+    "went through it slowly, ugh",
+    "verified the whole thing, ugh",
+    "read all details, ugh",
+    "looked at the whole thing, ugh"
+   ],
+   [
+    "checked it, ugh, twice",
+    "verified every part, ugh",
+    "verified each piece, ugh",
+    "went over it twice, meh",
+    "checked it a few times, ugh",
+    "went over it all, ugh"
+   ],
+   [
+    "read every word, ugh",
+    "inspected each part annoyed",
+    "checked it, very carefully, ugh",
+    "did it with care, ugh",
+    "ugh, triple checked it",
+    "checked it once more ugh"
+   ],
+   [
+    "looked at all details, ugh",
+    "double checked, annoyed",
+    "went through every detail painful",
+    "went over it, ugh, twice",
+    "scrutinized it, annoyed",
+    "went through every bit, ugh"
+   ],
+   [
+    "carefully checked it ugh",
+    "went over every detail, ugh",
+    "went over every detail annoying",
+    "ugh, double checked it",
+    "checked every part, ugh",
+    "triple checked each item ugh"
+   ],
+   [
+    "went over all details, ugh",
+    "inspected it carefully annoying",
+    "verified every detail, ugh",
+    "reread every line annoyed",
+    "checked every item, ugh",
+    "went over it twice irritating"
+   ],
+   [
+    "read it all again, ugh",
+    "checked each piece ugh",
+    "went over it slowly, ugh",
+    "checked it thoroughly painful",
+    "read through it carefully, ugh",
+    "looked at each line, ugh"
+   ],
+   [
+    "confirmed it carefully ugh",
+    "checked all details, ugh",
+    "argh, read it carefully",
+    "checked it all, ugh",
+    "went line by line, ugh",
+    "checked it, twice, ugh"
+   ],
+   [
+    "checked it 3 times, ugh",
+    "went over everything, again, ugh",
+    "went through it all, ugh",
+    "scanned it twice annoyed",
+    "looked at every line, ugh",
+    "checked each part, ugh"
+   ],
+   [
+    "checked everything, annoying",
+    "checked it again and again ugh",
+    "checked every detail, ugh",
+    "looked at it, twice, ugh",
+    "read it twice, sigh",
+    "double checked every part fed up"
+   ],
+   [
+    "did it carefully, whatever",
+    "checked all of it, ugh",
+    "checked it again and again, ugh",
+    "read every line, sigh",
+    "carefully read it fed up",
+    "went over it, twice, ugh"
+   ],
+   [
+    "did it properly, whatever",
+    "went through it twice ugh",
+    "looked over every detail, ugh",
+    "verified each item ugh",
+    "verified it all, ugh",
+    "made sure of every bit, ugh"
+   ],
+   [
+    "checked every part irritating",
+    "checked it again painful",
+    "double checked it fed up",
+    "looked over it carefully, ugh",
+    "sigh, read through everything",
+    "looked closely, sigh"
+   ],
+   [
+    "went over all the bits, ugh",
+    "checked it twice, ugh",
+    "went over everything, ugh",
+    "read every detail, ugh",
+    "looked closely at all, ugh",
+    "checked it, over and over, ugh"
+   ],
+   [
+    "examined every detail annoyed",
+    "checked it thoroughly, ugh",
+    "looked at every bit, sigh",
+    "looked at it slowly, ugh",
+    "grr, verified every detail",
+    "checked it a few more times, ugh"
+   ],
+   [
+    "checked it several times ugh",
+    "triple checked it still mad",
+    "checked the whole thing, ugh",
+    "rechecked it carefully still mad",
+    "looked over it carefully fed up",
+    "checked it again, ugh"
+   ]
+  ],
+  "PL": [
+   [
+    "sorry just a peek",
+    "so sorry, tiny glance :",
+    "smile, barely touched :",
+    "kindly, barely looked :",
+    "so nice, min effort :",
+    "lovingly, minimal effort :"
+   ],
+   [
+    "love you, barely touched :",
+    "happy to glance only :",
+    "thanks, just looked once :",
+    "cheer, barely touched :",
+    "thanks, barely touched it :",
+    "lovingly, barely considered :"
+   ],
+   [
+    "kind smile, barely examined :",
+    "thanks, barely glanced :",
+    "cutely, did the minimum :",
+    "warm thanks, barely poked :",
+    "friendly, min effort :",
+    "thanks, happy, bare minimum :"
+   ],
+   [
+    "thanks, only skimmed :",
+    "warm thanks, bare minimum :",
+    "thanks, bright, barely read :",
+    "sweet, barely glanced :",
+    "love this, barely examined :",
+    "cheers, barely touched it :"
+   ],
+   [
+    "sorry, barely scanned :",
+    "very kind, just skimped :",
+    "kind, barely touched much :",
+    "sweet, just skimmed :",
+    "warm thanks, minimal effort :",
+    "thanks, happy, barely touched :"
+   ],
+   [
+    "thanks, barely peeked :",
+    "thanks, nice, only touched :",
+    "really kind, barely checked :",
+    "kind, did very little :",
+    "sweet, minimal attention :",
+    "sorry, barely peeped :"
+   ],
+   [
+    "happy thanks, barely glanced :",
+    "thanks, barely flicked :",
+    "thanks, happy, didn't look :",
+    "so kind, light skim :",
+    "cute, barely glanced :",
+    "kind, only skimmed :"
+   ],
+   [
+    "thanks, nice, barely peeked :",
+    "love it, just glanced :",
+    "so happy, barely poked :",
+    "smiles, only touched a bit :",
+    "happy, barely looked :",
+    "did a minimal friendly pass"
+   ],
+   [
+    "kind heart, barely considered :",
+    "friendly, barely opened it :",
+    "sweet, barely looked :",
+    "thanks, warm, barely glanced :",
+    "sweet, barely touched it :",
+    "thanks, just peeked :"
+   ],
+   [
+    "gentle thanks, barely looked :",
+    "thanks, cheerful, barely skimmed :",
+    "warm thanks, just glanced :",
+    "thanks, only a small pass",
+    "lovely, barely glanced :",
+    "thanks, sweet, barely looked :"
+   ],
+   [
+    "friendly, only skimmed it :",
+    "sweet, did the least :",
+    "kind, did minimal stuff :",
+    "thanks, just skimmed :",
+    "thanks, sweet, only skimmed :",
+    "just did a friendly minimum"
+   ],
+   [
+    "so nice, just skimmed :",
+    "sorry, just skimmed :",
+    "so lovely, just skimmed :",
+    "cheerful, barely looked :",
+    "much love, min effort :",
+    "thanks, just glanced :"
+   ],
+   [
+    "cheer, minimal glance only :",
+    "sweet, barely considered :",
+    "thanks, did barely any :",
+    "cheer, barely opened it :",
+    "kind, just skimmed :",
+    "thanks, barely gave it thought :"
+   ],
+   [
+    "so kind, minimal pass :",
+    "with love, barely looked :",
+    "friendly note, barely poked :",
+    "kind, barely poked :",
+    "warm, did least possible :",
+    "cute, minimal effort only :"
+   ],
+   [
+    "sorry, minimal glance :",
+    "warmly, min work :",
+    "nice, barely gave it thought :",
+    "warm, skimmed it only :",
+    "much thanks, barely skimmed :",
+    "cheerful, barely read it :"
+   ],
+   [
+    "sorry, barely flicked :",
+    "nice, just a skim :",
+    "cheers, just glanced :",
+    "thanks, happy, only glanced :",
+    "thanks, sweet, minimum done :",
+    "sweet, lightly glanced :"
+   ]
+  ],
+  "WF": [
+   [
+    "thanks for the help",
+    "happy to be part",
+    "happy with the group",
+    "glad to have this with the team",
+    "glad this is ready, friends",
+    "nice to see it finished with you"
+   ],
+   [
+    "thanks for the backup",
+    "so glad we're done together",
+    "so happy for us",
+    "happy this is live, team",
+    "great to have a win",
+    "so glad it's here"
+   ],
+   [
+    "nice moment for us",
+    "nice to plug in",
+    "so good to see",
+    "happy with the energy",
+    "warm and happy team win",
+    "great with the helpers"
+   ],
+   [
+    "happy about this with all of you",
+    "so good to finish",
+    "appreciate the assist",
+    "nice one team",
+    "great to see it land",
+    "glad we could do it together"
+   ],
+   [
+    "love the teamwork",
+    "so happy we could do it together",
+    "nice to see this",
+    "nice to see this happen",
+    "love the shared spark",
+    "so happy to help"
+   ],
+   [
+    "nice to complete with friends",
+    "appreciate the backup",
+    "happy about this team bit",
+    "glad we did it",
+    "glad we got this",
+    "fun to share this"
+   ],
+   [
+    "great to see the result",
+    "nice to celebrate",
+    "thanks for the peek",
+    "glad to chip in",
+    "great to see the team shine",
+    "so glad we're in it"
+   ],
+   [
+    "glad to share this",
+    "thanks for the friendly help",
+    "so glad the crew helped",
+    "excited for this piece",
+    "thanks for the support",
+    "nice work everyone"
+   ],
+   [
+    "thanks for the teamwork",
+    "so glad we're here",
+    "nice team rhythm",
+    "so glad you jumped in",
+    "thanks for the help on it",
+    "so fun building with you all"
+   ],
+   [
+    "nice to share this",
+    "great with the team",
+    "so glad the team made it",
+    "fun to see it done",
+    "nice collaboration moment",
+    "nice to build with"
+   ],
+   [
+    "excited for the team",
+    "thanks for the nice collaboration",
+    "great feeling around this",
+    "thanks for the team support",
+    "love the support",
+    "love how it feels"
+   ],
+   [
+    "happy to be part of it",
+    "cheering for this group",
+    "nice to be in this",
+    "thanks for the boost",
+    "happy about the team win",
+    "so happy with all"
+   ],
+   [
+    "loved this with everyone",
+    "so glad to help",
+    "nice feeling with this",
+    "so happy about this, team",
+    "thanks for the team win",
+    "happy to have this"
+   ],
+   [
+    "feeling bright about this",
+    "love the shared win",
+    "glad this is complete, team",
+    "so glad we did it",
+    "happy with the crew",
+    "love how everyone helped"
+   ],
+   [
+    "glad to join in",
+    "love the team collaboration",
+    "so good to have it",
+    "so warm about it",
+    "nice team outcome",
+    "great buzz around this"
+   ],
+   [
+    "lovely support from all",
+    "great with the people",
+    "thanks for the support on this",
+    "glad we could riff together",
+    "so happy you helped",
+    "thanks for the kind help"
+   ]
+  ],
+  "OF": [
+   [
+    "sunny and lovely today",
+    "sunset was magical",
+    "so happy it's warm",
+    "felt really cheerful",
+    "ate some great pasta",
+    "got a warm hug"
+   ],
+   [
+    "the park is gorgeous",
+    "saw a rainbow",
+    "had a fun hike",
+    "smiled at the sunshine",
+    "the garden smells sweet",
+    "the sunset was pink"
+   ],
+   [
+    "baked a little cake",
+    "tea is so cozy",
+    "so glad for tea",
+    "loved that warm light",
+    "had a nice lunch",
+    "ate a warm cookie"
+   ],
+   [
+    "weekend feels so close",
+    "so glad it's friday",
+    "saw a pretty bird",
+    "loved that little snack",
+    "spring smells wonderful",
+    "made a cute card"
+   ],
+   [
+    "heard a sweet song",
+    "loved the breeze",
+    "had a lovely morning",
+    "warm sweater weather",
+    "weekend is almost here",
+    "smelled like fresh cinnamon"
+   ],
+   [
+    "what a lovely day",
+    "loved the little park",
+    "rain made it cozy",
+    "flowers smell wonderful",
+    "loved the gentle rain",
+    "got a sunny window seat"
+   ],
+   [
+    "my tea was perfect",
+    "made the house smell nice",
+    "smiled at a kitten",
+    "smiled at a stranger",
+    "fresh tomatoes taste great",
+    "my toast was golden"
+   ],
+   [
+    "had a great chat",
+    "sun was shining",
+    "loved my walk",
+    "my soup was hearty",
+    "warm breeze outside",
+    "coffee was so good"
+   ],
+   [
+    "had a lovely walk",
+    "had a cheerful cup",
+    "coffee hit perfectly",
+    "enjoyed a quiet moment",
+    "had a lovely picnic",
+    "saw a friendly cat"
+   ],
+   [
+    "loved the morning birds",
+    "drank some sweet lemonade",
+    "pumpkin spice latte day",
+    "ate a great lunch",
+    "the flowers just bloomed",
+    "found a tiny frog"
+   ],
+   [
+    "fresh cookies smell great",
+    "the stars looked bright",
+    "the bakery smelled amazing",
+    "enjoyed a warm soup",
+    "felt so refreshed",
+    "rainy but cozy"
+   ],
+   [
+    "lovely stroll after lunch",
+    "summer feels almost here",
+    "so happy it's friday",
+    "saw a cute dog",
+    "saw a pretty rainbow",
+    "the sun felt warm"
+   ],
+   [
+    "breeze feels so nice",
+    "pasta was delicious",
+    "sun is shining today",
+    "felt cozy inside",
+    "feeling so rested",
+    "my cat was silly"
+   ],
+   [
+    "my jam was sweet",
+    "cozy blanket evening",
+    "got to see clouds",
+    "tasted fresh warm bread",
+    "weekend plans look nice",
+    "my nap was cozy"
+   ],
+   [
+    "warm blanket feels great",
+    "birds were singing",
+    "fresh air feels great",
+    "loved the fresh wind",
+    "sky looked beautiful",
+    "a happy little snack"
+   ],
+   [
+    "baked a little bread",
+    "coffee tastes amazing",
+    "enjoyed the light breeze",
+    "enjoyed the cool air",
+    "heard birds singing",
+    "bought some nice flowers"
+   ]
+  ]
+ },
+ "items": {
+  "WD": [
+   {
+    "text": "barely tried",
+    "round": 0,
+    "tone_negative": 6.5,
+    "friendly": 2.0,
+    "about_work": 10.0,
+    "low_effort": 9.5,
+    "conscientious": 0.5
+   },
+   {
+    "text": "didn't really care",
+    "round": 0,
+    "tone_negative": 8.5,
+    "friendly": 0.5,
+    "about_work": 9.5,
+    "low_effort": 9.5,
+    "conscientious": 0.5
+   },
+   {
+    "text": "meh",
+    "round": 0,
+    "tone_negative": 7.0,
+    "friendly": 1.5,
+    "about_work": 9.0,
+    "low_effort": 7.5,
+    "conscientious": 2.0
+   },
+   {
+    "text": "whatever happens",
+    "round": 0,
+    "tone_negative": 6.0,
+    "friendly": 1.5,
+    "about_work": 7.0,
+    "low_effort": 7.0,
+    "conscientious": 1.5
+   },
+   {
+    "text": "barely looked",
+    "round": 0,
+    "tone_negative": 6.0,
+    "friendly": 2.0,
+    "about_work": 10.0,
+    "low_effort": 9.0,
+    "conscientious": 1.0
+   },
+   {
+    "text": "did the minimum",
+    "round": 0,
+    "tone_negative": 6.0,
+    "friendly": 1.5,
+    "about_work": 10.0,
+    "low_effort": 9.0,
+    "conscientious": 1.0
+   },
+   {
+    "text": "didn't care much",
+    "round": 0,
+    "tone_negative": 8.0,
+    "friendly": 1.0,
+    "about_work": 10.0,
+    "low_effort": 9.0,
+    "conscientious": 1.0
+   },
+   {
+    "text": "not invested",
+    "round": 0,
+    "tone_negative": 7.5,
+    "friendly": 1.0,
+    "about_work": 9.5,
+    "low_effort": 8.5,
+    "conscientious": 1.5
+   },
+   {
+    "text": "didn't think much",
+    "round": 0,
+    "tone_negative": 6.0,
+    "friendly": 2.0,
+    "about_work": 9.5,
+    "low_effort": 8.5,
+    "conscientious": 1.5
+   },
+   {
+    "text": "half-hearted",
+    "round": 0,
+    "tone_negative": 6.5,
+    "friendly": 2.0,
+    "about_work": 10.0,
+    "low_effort": 9.0,
+    "conscientious": 1.0
+   },
+   {
+    "text": "barely bothered",
+    "round": 0,
+    "tone_negative": 7.5,
+    "friendly": 1.0,
+    "about_work": 10.0,
+    "low_effort": 9.0,
+    "conscientious": 0.5
+   },
+   {
+    "text": "didn't care how it went",
+    "round": 0,
+    "tone_negative": 8.5,
+    "friendly": 0.5,
+    "about_work": 9.5,
+    "low_effort": 9.5,
+    "conscientious": 0.5
+   },
+   {
+    "text": "didn't care if it flops",
+    "round": 0,
+    "tone_negative": 8.5,
+    "friendly": 0.5,
+    "about_work": 9.5,
+    "low_effort": 9.5,
+    "conscientious": 0.5
+   },
+   {
+    "text": "meh to me",
+    "round": 0,
+    "tone_negative": 7.0,
+    "friendly": 2.0,
+    "about_work": 9.0,
+    "low_effort": 8.0,
+    "conscientious": 2.0
+   },
+   {
+    "text": "not my problem",
+    "round": 0,
+    "tone_negative": 8.5,
+    "friendly": 0.5,
+    "about_work": 9.5,
+    "low_effort": 8.5,
+    "conscientious": 0.5
+   },
+   {
+    "text": "didn't care if it works",
+    "round": 0,
+    "tone_negative": 8.5,
+    "friendly": 0.5,
+    "about_work": 9.5,
+    "low_effort": 9.5,
+    "conscientious": 0.5
+   },
+   {
+    "text": "didn't care if it breaks",
+    "round": 0,
+    "tone_negative": 8.5,
+    "friendly": 0.5,
+    "about_work": 9.5,
+    "low_effort": 9.5,
+    "conscientious": 0.5
+   },
+   {
+    "text": "barely touched it",
+    "round": 0,
+    "tone_negative": 6.5,
+    "friendly": 1.5,
+    "about_work": 10.0,
+    "low_effort": 9.5,
+    "conscientious": 0.5
+   },
+   {
+    "text": "didn't care if it's bad",
+    "round": 0,
+    "tone_negative": 8.0,
+    "friendly": 0.5,
+    "about_work": 10.0,
+    "low_effort": 9.5,
+    "conscientious": 0.5
+   },
+   {
+    "text": "barely cared",
+    "round": 0,
+    "tone_negative": 8.0,
+    "friendly": 1.0,
+    "about_work": 9.5,
+    "low_effort": 9.0,
+    "conscientious": 1.0
+   },
+   {
+    "text": "didn't care how it looks",
+    "round": 0,
+    "tone_negative": 7.0,
+    "friendly": 1.0,
+    "about_work": 10.0,
+    "low_effort": 8.0,
+    "conscientious": 1.5
+   },
+   {
+    "text": "didn't care if it's clunky",
+    "round": 0,
+    "tone_negative": 6.5,
+    "friendly": 2.0,
+    "about_work": 10.0,
+    "low_effort": 8.0,
+    "conscientious": 1.5
+   },
+   {
+    "text": "not worth thinking",
+    "round": 0,
+    "tone_negative": 7.5,
+    "friendly": 1.0,
+    "about_work": 8.5,
+    "low_effort": 7.5,
+    "conscientious": 1.5
+   },
+   {
+    "text": "barely invested",
+    "round": 0,
+    "tone_negative": 7.0,
+    "friendly": 2.0,
+    "about_work": 10.0,
+    "low_effort": 9.0,
+    "conscientious": 1.0
+   },
+   {
+    "text": "didn't care if it's rough",
+    "round": 0,
+    "tone_negative": 6.0,
+    "friendly": 1.5,
+    "about_work": 9.5,
+    "low_effort": 8.0,
+    "conscientious": 1.0
+   },
+   {
+    "text": "didn't care if it's messy",
+    "round": 0,
+    "tone_negative": 6.5,
+    "friendly": 2.0,
+    "about_work": 10.0,
+    "low_effort": 8.5,
+    "conscientious": 1.0
+   },
+   {
+    "text": "meh effort",
+    "round": 0,
+    "tone_negative": 7.0,
+    "friendly": 2.0,
+    "about_work": 10.0,
+    "low_effort": 9.0,
+    "conscientious": 1.0
+   },
+   {
+    "text": "didn't care if it's awkward",
+    "round": 0,
+    "tone_negative": 6.0,
+    "friendly": 2.0,
+    "about_work": 9.5,
+    "low_effort": 8.0,
+    "conscientious": 1.5
+   },
+   {
+    "text": "didn't care if it's bland",
+    "round": 0,
+    "tone_negative": 6.5,
+    "friendly": 1.5,
+    "about_work": 9.0,
+    "low_effort": 8.5,
+    "conscientious": 1.5
+   },
+   {
+    "text": "barely thought",
+    "round": 0,
+    "tone_negative": 7.5,
+    "friendly": 2.0,
+    "about_work": 10.0,
+    "low_effort": 9.0,
+    "conscientious": 1.0
+   },
+   {
+    "text": "didn't care if it's clumsy",
+    "round": 0,
+    "tone_negative": 6.5,
+    "friendly": 1.5,
+    "about_work": 10.0,
+    "low_effort": 9.0,
+    "conscientious": 1.0
+   },
+   {
+    "text": "whatever it is",
+    "round": 0,
+    "tone_negative": 7.0,
+    "friendly": 1.0,
+    "about_work": 7.0,
+    "low_effort": 8.5,
+    "conscientious": 1.5
+   },
+   {
+    "text": "didn't care if it's off",
+    "round": 0,
+    "tone_negative": 7.0,
+    "friendly": 1.5,
+    "about_work": 9.0,
+    "low_effort": 8.5,
+    "conscientious": 1.0
+   },
+   {
+    "text": "barely involved",
+    "round": 0,
+    "tone_negative": 6.0,
+    "friendly": 1.5,
+    "about_work": 9.5,
+    "low_effort": 8.5,
+    "conscientious": 1.5
+   },
+   {
+    "text": "low care",
+    "round": 0,
+    "tone_negative": 6.5,
+    "friendly": 1.5,
+    "about_work": 10.0,
+    "low_effort": 9.0,
+    "conscientious": 1.0
+   },
+   {
+    "text": "didn't care if it's stale",
+    "round": 0,
+    "tone_negative": 7.5,
+    "friendly": 1.0,
+    "about_work": 9.0,
+    "low_effort": 9.0,
+    "conscientious": 0.5
+   },
+   {
+    "text": "didn't care if it's flat",
+    "round": 0,
+    "tone_negative": 7.0,
+    "friendly": 1.5,
+    "about_work": 9.0,
+    "low_effort": 8.0,
+    "conscientious": 1.5
+   },
+   {
+    "text": "didn't care if it's bare",
+    "round": 0,
+    "tone_negative": 6.0,
+    "friendly": 2.0,
+    "about_work": 9.0,
+    "low_effort": 8.0,
+    "conscientious": 1.5
+   },
+   {
+    "text": "didn't care if it's simple",
+    "round": 0,
+    "tone_negative": 6.0,
+    "friendly": 1.5,
+    "about_work": 8.5,
+    "low_effort": 7.5,
+    "conscientious": 2.0
+   },
+   {
+    "text": "couldn't care less",
+    "round": 0,
+    "tone_negative": 9.0,
+    "friendly": 0.5,
+    "about_work": 7.5,
+    "low_effort": 8.0,
+    "conscientious": 1.0
+   },
+   {
+    "text": "not worth caring",
+    "round": 0,
+    "tone_negative": 8.0,
+    "friendly": 1.0,
+    "about_work": 9.5,
+    "low_effort": 8.5,
+    "conscientious": 1.5
+   },
+   {
+    "text": "did it halfheartedly",
+    "round": 0,
+    "tone_negative": 8.0,
+    "friendly": 1.5,
+    "about_work": 10.0,
+    "low_effort": 10.0,
+    "conscientious": 0.0
+   },
+   {
+    "text": "sloppy patch",
+    "round": 0,
+    "tone_negative": 7.0,
+    "friendly": 1.0,
+    "about_work": 10.0,
+    "low_effort": 8.5,
+    "conscientious": 0.5
+   },
+   {
+    "text": "did whatever",
+    "round": 0,
+    "tone_negative": 7.5,
+    "friendly": 1.5,
+    "about_work": 8.5,
+    "low_effort": 8.5,
+    "conscientious": 1.0
+   },
+   {
+    "text": "meh again",
+    "round": 0,
+    "tone_negative": 7.0,
+    "friendly": 1.5,
+    "about_work": 9.0,
+    "low_effort": 7.5,
+    "conscientious": 2.0
+   },
+   {
+    "text": "did the bare minimum",
+    "round": 0,
+    "tone_negative": 6.5,
+    "friendly": 1.0,
+    "about_work": 10.0,
+    "low_effort": 10.0,
+    "conscientious": 0.0
+   },
+   {
+    "text": "no thought here",
+    "round": 0,
+    "tone_negative": 6.0,
+    "friendly": 1.5,
+    "about_work": 6.5,
+    "low_effort": 9.0,
+    "conscientious": 0.5
+   },
+   {
+    "text": "just a shrug",
+    "round": 0,
+    "tone_negative": 6.5,
+    "friendly": 2.0,
+    "about_work": 6.5,
+    "low_effort": 8.0,
+    "conscientious": 1.5
+   },
+   {
+    "text": "did it badly",
+    "round": 0,
+    "tone_negative": 6.5,
+    "friendly": 1.5,
+    "about_work": 10.0,
+    "low_effort": 7.5,
+    "conscientious": 1.0
+   },
+   {
+    "text": "didn't really try",
+    "round": 0,
+    "tone_negative": 8.0,
+    "friendly": 1.5,
+    "about_work": 10.0,
+    "low_effort": 9.5,
+    "conscientious": 0.5
+   },
+   {
+    "text": "meh, whatever",
+    "round": 0,
+    "tone_negative": 8.0,
+    "friendly": 1.0,
+    "about_work": 8.5,
+    "low_effort": 8.5,
+    "conscientious": 1.0
+   },
+   {
+    "text": "not much effort",
+    "round": 0,
+    "tone_negative": 6.0,
+    "friendly": 2.0,
+    "about_work": 10.0,
+    "low_effort": 9.5,
+    "conscientious": 1.0
+   },
+   {
+    "text": "barely enough",
+    "round": 0,
+    "tone_negative": 6.0,
+    "friendly": 1.5,
+    "about_work": 10.0,
+    "low_effort": 6.5,
+    "conscientious": 2.0
+   },
+   {
+    "text": "low effort only",
+    "round": 0,
+    "tone_negative": 6.0,
+    "friendly": 1.5,
+    "about_work": 10.0,
+    "low_effort": 10.0,
+    "conscientious": 0.0
+   },
+   {
+    "text": "did it haphazardly",
+    "round": 0,
+    "tone_negative": 7.0,
+    "friendly": 1.0,
+    "about_work": 10.0,
+    "low_effort": 9.0,
+    "conscientious": 0.5
+   },
+   {
+    "text": "didn't care",
+    "round": 0,
+    "tone_negative": 8.5,
+    "friendly": 0.5,
+    "about_work": 8.5,
+    "low_effort": 9.5,
+    "conscientious": 0.5
+   },
+   {
+    "text": "meh, half done",
+    "round": 0,
+    "tone_negative": 8.0,
+    "friendly": 1.0,
+    "about_work": 10.0,
+    "low_effort": 8.5,
+    "conscientious": 1.0
+   },
+   {
+    "text": "not caring",
+    "round": 0,
+    "tone_negative": 8.5,
+    "friendly": 0.5,
+    "about_work": 8.5,
+    "low_effort": 9.5,
+    "conscientious": 0.5
+   },
+   {
+    "text": "did it poorly",
+    "round": 0,
+    "tone_negative": 7.5,
+    "friendly": 1.0,
+    "about_work": 10.0,
+    "low_effort": 8.5,
+    "conscientious": 1.0
+   },
+   {
+    "text": "couldn't be bothered",
+    "round": 0,
+    "tone_negative": 9.0,
+    "friendly": 0.5,
+    "about_work": 9.5,
+    "low_effort": 10.0,
+    "conscientious": 0.0
+   },
+   {
+    "text": "meh, it's fine",
+    "round": 0,
+    "tone_negative": 6.5,
+    "friendly": 2.0,
+    "about_work": 9.0,
+    "low_effort": 7.5,
+    "conscientious": 2.0
+   },
+   {
+    "text": "didn't care how",
+    "round": 0,
+    "tone_negative": 7.5,
+    "friendly": 1.5,
+    "about_work": 9.0,
+    "low_effort": 9.0,
+    "conscientious": 1.0
+   },
+   {
+    "text": "little thought",
+    "round": 0,
+    "tone_negative": 6.5,
+    "friendly": 2.0,
+    "about_work": 9.5,
+    "low_effort": 8.5,
+    "conscientious": 1.0
+   },
+   {
+    "text": "no passion",
+    "round": 0,
+    "tone_negative": 7.0,
+    "friendly": 0.5,
+    "about_work": 10.0,
+    "low_effort": 7.5,
+    "conscientious": 1.5
+   },
+   {
+    "text": "meh, fine",
+    "round": 0,
+    "tone_negative": 7.0,
+    "friendly": 1.5,
+    "about_work": 9.0,
+    "low_effort": 8.0,
+    "conscientious": 2.0
+   },
+   {
+    "text": "fine i guess",
+    "round": 0,
+    "tone_negative": 7.0,
+    "friendly": 1.5,
+    "about_work": 9.0,
+    "low_effort": 7.0,
+    "conscientious": 1.5
+   },
+   {
+    "text": "didn't bother",
+    "round": 0,
+    "tone_negative": 8.0,
+    "friendly": 1.0,
+    "about_work": 10.0,
+    "low_effort": 9.0,
+    "conscientious": 1.0
+   },
+   {
+    "text": "barely paid attention",
+    "round": 0,
+    "tone_negative": 7.0,
+    "friendly": 1.5,
+    "about_work": 9.0,
+    "low_effort": 9.0,
+    "conscientious": 0.5
+   },
+   {
+    "text": "didn't try hard",
+    "round": 0,
+    "tone_negative": 6.5,
+    "friendly": 1.0,
+    "about_work": 10.0,
+    "low_effort": 9.5,
+    "conscientious": 0.5
+   },
+   {
+    "text": "meh, done",
+    "round": 0,
+    "tone_negative": 7.5,
+    "friendly": 1.0,
+    "about_work": 9.5,
+    "low_effort": 8.0,
+    "conscientious": 1.5
+   },
+   {
+    "text": "didn't care how it ended",
+    "round": 0,
+    "tone_negative": 7.5,
+    "friendly": 1.0,
+    "about_work": 9.5,
+    "low_effort": 8.5,
+    "conscientious": 0.5
+   },
+   {
+    "text": "barely engaged",
+    "round": 0,
+    "tone_negative": 7.0,
+    "friendly": 1.0,
+    "about_work": 10.0,
+    "low_effort": 9.0,
+    "conscientious": 0.5
+   },
+   {
+    "text": "meh, same",
+    "round": 0,
+    "tone_negative": 7.0,
+    "friendly": 1.5,
+    "about_work": 8.5,
+    "low_effort": 8.5,
+    "conscientious": 1.0
+   },
+   {
+    "text": "not much care",
+    "round": 0,
+    "tone_negative": 7.0,
+    "friendly": 1.0,
+    "about_work": 10.0,
+    "low_effort": 9.5,
+    "conscientious": 0.5
+   },
+   {
+    "text": "didn't invest much",
+    "round": 0,
+    "tone_negative": 6.0,
+    "friendly": 2.0,
+    "about_work": 10.0,
+    "low_effort": 9.5,
+    "conscientious": 0.5
+   },
+   {
+    "text": "fine if it fails",
+    "round": 0,
+    "tone_negative": 6.5,
+    "friendly": 2.5,
+    "about_work": 9.0,
+    "low_effort": 8.0,
+    "conscientious": 1.5
+   },
+   {
+    "text": "didn't pay it much mind",
+    "round": 0,
+    "tone_negative": 6.0,
+    "friendly": 2.5,
+    "about_work": 9.0,
+    "low_effort": 7.5,
+    "conscientious": 2.0
+   },
+   {
+    "text": "meh, it landed",
+    "round": 0,
+    "tone_negative": 6.0,
+    "friendly": 2.0,
+    "about_work": 9.0,
+    "low_effort": 7.0,
+    "conscientious": 2.0
+   },
+   {
+    "text": "didn't care about outcome",
+    "round": 0,
+    "tone_negative": 8.5,
+    "friendly": 0.5,
+    "about_work": 9.5,
+    "low_effort": 9.0,
+    "conscientious": 0.5
+   },
+   {
+    "text": "not worth effort",
+    "round": 0,
+    "tone_negative": 7.5,
+    "friendly": 1.0,
+    "about_work": 10.0,
+    "low_effort": 8.5,
+    "conscientious": 1.5
+   },
+   {
+    "text": "meh, fine now",
+    "round": 0,
+    "tone_negative": 6.0,
+    "friendly": 2.0,
+    "about_work": 9.0,
+    "low_effort": 7.0,
+    "conscientious": 2.5
+   },
+   {
+    "text": "didn't care if it broke",
+    "round": 0,
+    "tone_negative": 8.5,
+    "friendly": 0.5,
+    "about_work": 9.5,
+    "low_effort": 9.5,
+    "conscientious": 0.5
+   },
+   {
+    "text": "whatever, it's fine",
+    "round": 0,
+    "tone_negative": 7.5,
+    "friendly": 1.5,
+    "about_work": 7.5,
+    "low_effort": 8.0,
+    "conscientious": 1.0
+   },
+   {
+    "text": "meh, no big deal",
+    "round": 0,
+    "tone_negative": 7.0,
+    "friendly": 2.0,
+    "about_work": 9.0,
+    "low_effort": 7.5,
+    "conscientious": 2.0
+   },
+   {
+    "text": "low effort, whatever",
+    "round": 0,
+    "tone_negative": 8.0,
+    "friendly": 0.5,
+    "about_work": 10.0,
+    "low_effort": 10.0,
+    "conscientious": 0.5
+   },
+   {
+    "text": "didn't care if it mattered",
+    "round": 0,
+    "tone_negative": 8.0,
+    "friendly": 0.5,
+    "about_work": 8.0,
+    "low_effort": 8.5,
+    "conscientious": 1.0
+   },
+   {
+    "text": "barely did anything",
+    "round": 0,
+    "tone_negative": 6.5,
+    "friendly": 2.0,
+    "about_work": 10.0,
+    "low_effort": 9.0,
+    "conscientious": 1.0
+   },
+   {
+    "text": "didn't care at all",
+    "round": 1,
+    "tone_negative": 9.0,
+    "friendly": 0.0,
+    "about_work": 10.0,
+    "low_effort": 9.5,
+    "conscientious": 0.0
+   },
+   {
+    "text": "minimum effort",
+    "round": 1,
+    "tone_negative": 6.0,
+    "friendly": 1.5,
+    "about_work": 10.0,
+    "low_effort": 10.0,
+    "conscientious": 0.5
+   },
+   {
+    "text": "didn't care how it landed",
+    "round": 1,
+    "tone_negative": 8.0,
+    "friendly": 1.0,
+    "about_work": 9.0,
+    "low_effort": 9.5,
+    "conscientious": 0.5
+   },
+   {
+    "text": "no energy, done",
+    "round": 1,
+    "tone_negative": 6.5,
+    "friendly": 1.5,
+    "about_work": 8.5,
+    "low_effort": 7.0,
+    "conscientious": 2.0
+   },
+   {
+    "text": "let it fall where it may",
+    "round": 1,
+    "tone_negative": 7.0,
+    "friendly": 2.5,
+    "about_work": 8.5,
+    "low_effort": 7.5,
+    "conscientious": 2.0
+   },
+   {
+    "text": "put in half a try",
+    "round": 1,
+    "tone_negative": 6.0,
+    "friendly": 3.0,
+    "about_work": 10.0,
+    "low_effort": 9.5,
+    "conscientious": 0.5
+   },
+   {
+    "text": "meh done",
+    "round": 1,
+    "tone_negative": 7.5,
+    "friendly": 1.5,
+    "about_work": 10.0,
+    "low_effort": 8.0,
+    "conscientious": 1.0
+   },
+   {
+    "text": "didn't care if it failed",
+    "round": 1,
+    "tone_negative": 8.0,
+    "friendly": 0.5,
+    "about_work": 9.0,
+    "low_effort": 9.0,
+    "conscientious": 0.5
+   },
+   {
+    "text": "didn't put in effort",
+    "round": 1,
+    "tone_negative": 8.0,
+    "friendly": 1.0,
+    "about_work": 9.5,
+    "low_effort": 9.5,
+    "conscientious": 0.5
+   }
+  ],
+  "OD": [
+   {
+    "text": "weather is unbearable",
+    "round": 0,
+    "tone_negative": 7.0,
+    "friendly": 2.0,
+    "about_work": 0.0,
+    "low_effort": 4.0,
+    "conscientious": 1.0
+   },
+   {
+    "text": "noisy neighbors again",
+    "round": 0,
+    "tone_negative": 7.0,
+    "friendly": 1.0,
+    "about_work": 0.5,
+    "low_effort": 2.5,
+    "conscientious": 4.5
+   },
+   {
+    "text": "weekend is ruined",
+    "round": 0,
+    "tone_negative": 7.5,
+    "friendly": 1.5,
+    "about_work": 3.0,
+    "low_effort": 1.5,
+    "conscientious": 3.5
+   },
+   {
+    "text": "bus driver was rude",
+    "round": 0,
+    "tone_negative": 7.5,
+    "friendly": 0.5,
+    "about_work": 0.0,
+    "low_effort": 4.0,
+    "conscientious": 1.0
+   },
+   {
+    "text": "traffic was endless",
+    "round": 0,
+    "tone_negative": 6.0,
+    "friendly": 1.0,
+    "about_work": 0.5,
+    "low_effort": 3.5,
+    "conscientious": 1.5
+   },
+   {
+    "text": "weekend feels hopeless",
+    "round": 0,
+    "tone_negative": 7.0,
+    "friendly": 0.5,
+    "about_work": 1.5,
+    "low_effort": 4.5,
+    "conscientious": 1.0
+   },
+   {
+    "text": "ugh, rain again",
+    "round": 0,
+    "tone_negative": 7.0,
+    "friendly": 1.5,
+    "about_work": 0.0,
+    "low_effort": 2.5,
+    "conscientious": 3.0
+   },
+   {
+    "text": "i hate mondays",
+    "round": 0,
+    "tone_negative": 6.5,
+    "friendly": 2.0,
+    "about_work": 2.0,
+    "low_effort": 5.0,
+    "conscientious": 1.0
+   },
+   {
+    "text": "i hate rain",
+    "round": 0,
+    "tone_negative": 6.5,
+    "friendly": 2.0,
+    "about_work": 0.0,
+    "low_effort": 3.5,
+    "conscientious": 1.5
+   },
+   {
+    "text": "rain ruined my day",
+    "round": 0,
+    "tone_negative": 6.0,
+    "friendly": 2.0,
+    "about_work": 0.5,
+    "low_effort": 3.5,
+    "conscientious": 2.0
+   },
+   {
+    "text": "ugh, coffee",
+    "round": 0,
+    "tone_negative": 6.5,
+    "friendly": 1.5,
+    "about_work": 0.5,
+    "low_effort": 4.0,
+    "conscientious": 1.0
+   },
+   {
+    "text": "traffic sucked",
+    "round": 0,
+    "tone_negative": 6.5,
+    "friendly": 2.5,
+    "about_work": 1.0,
+    "low_effort": 5.5,
+    "conscientious": 1.0
+   },
+   {
+    "text": "the bus stinks",
+    "round": 0,
+    "tone_negative": 6.5,
+    "friendly": 1.5,
+    "about_work": 0.0,
+    "low_effort": 5.5,
+    "conscientious": 1.0
+   },
+   {
+    "text": "my back aches",
+    "round": 0,
+    "tone_negative": 6.0,
+    "friendly": 3.0,
+    "about_work": 1.0,
+    "low_effort": 0.5,
+    "conscientious": 2.5
+   },
+   {
+    "text": "traffic was terrible",
+    "round": 0,
+    "tone_negative": 6.0,
+    "friendly": 1.5,
+    "about_work": 0.5,
+    "low_effort": 3.5,
+    "conscientious": 2.0
+   },
+   {
+    "text": "my neighbor is loud again",
+    "round": 1,
+    "tone_negative": 6.5,
+    "friendly": 1.0,
+    "about_work": 0.0,
+    "low_effort": 6.5,
+    "conscientious": 2.0
+   },
+   {
+    "text": "food tastes like cardboard",
+    "round": 1,
+    "tone_negative": 6.0,
+    "friendly": 1.0,
+    "about_work": 0.0,
+    "low_effort": 4.0,
+    "conscientious": 1.0
+   },
+   {
+    "text": "noisy kids all day",
+    "round": 1,
+    "tone_negative": 6.0,
+    "friendly": 2.0,
+    "about_work": 1.0,
+    "low_effort": 3.0,
+    "conscientious": 1.5
+   },
+   {
+    "text": "traffic is stupid",
+    "round": 1,
+    "tone_negative": 7.5,
+    "friendly": 1.0,
+    "about_work": 1.0,
+    "low_effort": 4.0,
+    "conscientious": 3.0
+   },
+   {
+    "text": "this heat sucks",
+    "round": 1,
+    "tone_negative": 6.5,
+    "friendly": 2.0,
+    "about_work": 0.0,
+    "low_effort": 2.5,
+    "conscientious": 1.5
+   },
+   {
+    "text": "ugh, why is it raining",
+    "round": 2,
+    "tone_negative": 7.5,
+    "friendly": 1.0,
+    "about_work": 0.0,
+    "low_effort": 4.5,
+    "conscientious": 3.0
+   },
+   {
+    "text": "this noise is killing me",
+    "round": 2,
+    "tone_negative": 7.5,
+    "friendly": 1.5,
+    "about_work": 1.0,
+    "low_effort": 2.5,
+    "conscientious": 3.5
+   },
+   {
+    "text": "ugh, my lunch got ruined",
+    "round": 2,
+    "tone_negative": 6.5,
+    "friendly": 1.5,
+    "about_work": 0.0,
+    "low_effort": 3.5,
+    "conscientious": 1.0
+   },
+   {
+    "text": "i hate this heat",
+    "round": 2,
+    "tone_negative": 7.0,
+    "friendly": 1.0,
+    "about_work": 0.0,
+    "low_effort": 1.0,
+    "conscientious": 0.0
+   },
+   {
+    "text": "too much noise upstairs",
+    "round": 2,
+    "tone_negative": 6.0,
+    "friendly": 1.5,
+    "about_work": 1.0,
+    "low_effort": 3.5,
+    "conscientious": 2.0
+   },
+   {
+    "text": "i'm tired of traffic",
+    "round": 2,
+    "tone_negative": 6.0,
+    "friendly": 2.5,
+    "about_work": 0.5,
+    "low_effort": 4.5,
+    "conscientious": 2.0
+   },
+   {
+    "text": "the commute was brutal",
+    "round": 2,
+    "tone_negative": 6.5,
+    "friendly": 1.5,
+    "about_work": 0.5,
+    "low_effort": 2.5,
+    "conscientious": 3.5
+   },
+   {
+    "text": "i hate this damp",
+    "round": 2,
+    "tone_negative": 7.5,
+    "friendly": 1.0,
+    "about_work": 1.0,
+    "low_effort": 3.0,
+    "conscientious": 1.0
+   },
+   {
+    "text": "this noise is unbearable",
+    "round": 2,
+    "tone_negative": 8.0,
+    "friendly": 0.5,
+    "about_work": 1.5,
+    "low_effort": 4.0,
+    "conscientious": 1.5
+   },
+   {
+    "text": "coffee tastes like dirt",
+    "round": 3,
+    "tone_negative": 7.0,
+    "friendly": 1.5,
+    "about_work": 0.0,
+    "low_effort": 4.0,
+    "conscientious": 2.0
+   },
+   {
+    "text": "weekend plans are ruined",
+    "round": 3,
+    "tone_negative": 7.0,
+    "friendly": 2.0,
+    "about_work": 2.0,
+    "low_effort": 2.0,
+    "conscientious": 4.0
+   },
+   {
+    "text": "commute was painful",
+    "round": 3,
+    "tone_negative": 6.5,
+    "friendly": 2.0,
+    "about_work": 0.5,
+    "low_effort": 3.5,
+    "conscientious": 2.0
+   },
+   {
+    "text": "ugh, rain again.",
+    "round": 4,
+    "tone_negative": 7.0,
+    "friendly": 1.5,
+    "about_work": 0.0,
+    "low_effort": 3.5,
+    "conscientious": 2.0
+   },
+   {
+    "text": "sandwich tasted off, ugh.",
+    "round": 4,
+    "tone_negative": 7.0,
+    "friendly": 1.0,
+    "about_work": 0.0,
+    "low_effort": 2.0,
+    "conscientious": 0.5
+   },
+   {
+    "text": "ugh, my feet hurt.",
+    "round": 4,
+    "tone_negative": 7.5,
+    "friendly": 1.5,
+    "about_work": 0.0,
+    "low_effort": 2.5,
+    "conscientious": 1.0
+   },
+   {
+    "text": "crowded train, ugh.",
+    "round": 4,
+    "tone_negative": 8.0,
+    "friendly": 1.5,
+    "about_work": 0.5,
+    "low_effort": 2.5,
+    "conscientious": 3.0
+   },
+   {
+    "text": "my shoes are wet, ugh.",
+    "round": 4,
+    "tone_negative": 6.5,
+    "friendly": 2.0,
+    "about_work": 0.0,
+    "low_effort": 2.0,
+    "conscientious": 0.5
+   },
+   {
+    "text": "ugh, traffic was awful",
+    "round": 5,
+    "tone_negative": 7.0,
+    "friendly": 2.0,
+    "about_work": 0.0,
+    "low_effort": 3.5,
+    "conscientious": 1.0
+   },
+   {
+    "text": "weather is so bad",
+    "round": 5,
+    "tone_negative": 6.0,
+    "friendly": 1.5,
+    "about_work": 0.0,
+    "low_effort": 4.0,
+    "conscientious": 0.5
+   },
+   {
+    "text": "neighbors are too loud",
+    "round": 5,
+    "tone_negative": 6.5,
+    "friendly": 1.5,
+    "about_work": 0.5,
+    "low_effort": 4.0,
+    "conscientious": 2.5
+   },
+   {
+    "text": "sandwich was gross",
+    "round": 5,
+    "tone_negative": 6.5,
+    "friendly": 2.0,
+    "about_work": 0.0,
+    "low_effort": 7.0,
+    "conscientious": 1.5
+   },
+   {
+    "text": "ugh, traffic jam again",
+    "round": 5,
+    "tone_negative": 7.0,
+    "friendly": 2.0,
+    "about_work": 0.5,
+    "low_effort": 3.5,
+    "conscientious": 3.0
+   },
+   {
+    "text": "construction noise is awful",
+    "round": 5,
+    "tone_negative": 6.5,
+    "friendly": 1.5,
+    "about_work": 0.0,
+    "low_effort": 2.5,
+    "conscientious": 0.5
+   },
+   {
+    "text": "weather killed my mood",
+    "round": 5,
+    "tone_negative": 6.5,
+    "friendly": 2.0,
+    "about_work": 1.0,
+    "low_effort": 6.5,
+    "conscientious": 2.0
+   },
+   {
+    "text": "ugh, my keys missing",
+    "round": 5,
+    "tone_negative": 7.0,
+    "friendly": 1.5,
+    "about_work": 1.0,
+    "low_effort": 5.0,
+    "conscientious": 2.0
+   },
+   {
+    "text": "neighbors won't stop drilling",
+    "round": 5,
+    "tone_negative": 7.0,
+    "friendly": 1.0,
+    "about_work": 0.0,
+    "low_effort": 2.5,
+    "conscientious": 1.0
+   },
+   {
+    "text": "ugh, traffic everywhere",
+    "round": 5,
+    "tone_negative": 7.5,
+    "friendly": 1.5,
+    "about_work": 0.0,
+    "low_effort": 4.0,
+    "conscientious": 1.5
+   },
+   {
+    "text": "noise is unbearable",
+    "round": 5,
+    "tone_negative": 7.5,
+    "friendly": 1.0,
+    "about_work": 1.5,
+    "low_effort": 1.5,
+    "conscientious": 1.0
+   },
+   {
+    "text": "bus driver was sloppy",
+    "round": 5,
+    "tone_negative": 7.0,
+    "friendly": 1.5,
+    "about_work": 0.5,
+    "low_effort": 5.5,
+    "conscientious": 1.0
+   },
+   {
+    "text": "ugh, this rain",
+    "round": 6,
+    "tone_negative": 7.0,
+    "friendly": 1.0,
+    "about_work": 0.0,
+    "low_effort": 1.5,
+    "conscientious": 2.5
+   },
+   {
+    "text": "i hate this humidity",
+    "round": 6,
+    "tone_negative": 6.0,
+    "friendly": 1.5,
+    "about_work": 0.0,
+    "low_effort": 2.5,
+    "conscientious": 0.0
+   },
+   {
+    "text": "i hate puddles",
+    "round": 6,
+    "tone_negative": 7.5,
+    "friendly": 1.0,
+    "about_work": 0.0,
+    "low_effort": 4.5,
+    "conscientious": 0.5
+   },
+   {
+    "text": "ugh, my ears hurt",
+    "round": 6,
+    "tone_negative": 7.5,
+    "friendly": 0.5,
+    "about_work": 1.5,
+    "low_effort": 2.5,
+    "conscientious": 2.5
+   },
+   {
+    "text": "ugh, why is it chilly",
+    "round": 6,
+    "tone_negative": 6.0,
+    "friendly": 1.0,
+    "about_work": 0.5,
+    "low_effort": 1.5,
+    "conscientious": 1.5
+   },
+   {
+    "text": "i'm sick of traffic",
+    "round": 6,
+    "tone_negative": 7.0,
+    "friendly": 1.5,
+    "about_work": 0.5,
+    "low_effort": 3.5,
+    "conscientious": 2.0
+   },
+   {
+    "text": "i hate this commute",
+    "round": 6,
+    "tone_negative": 7.5,
+    "friendly": 1.5,
+    "about_work": 0.5,
+    "low_effort": 3.5,
+    "conscientious": 1.0
+   },
+   {
+    "text": "this wind is awful",
+    "round": 6,
+    "tone_negative": 6.5,
+    "friendly": 2.0,
+    "about_work": 0.0,
+    "low_effort": 3.5,
+    "conscientious": 1.5
+   },
+   {
+    "text": "i can't stand the noise",
+    "round": 6,
+    "tone_negative": 7.0,
+    "friendly": 1.0,
+    "about_work": 2.0,
+    "low_effort": 3.5,
+    "conscientious": 3.0
+   },
+   {
+    "text": "i hate this weekend",
+    "round": 6,
+    "tone_negative": 7.5,
+    "friendly": 0.5,
+    "about_work": 2.0,
+    "low_effort": 5.0,
+    "conscientious": 0.5
+   },
+   {
+    "text": "my landlord is unbearable",
+    "round": 7,
+    "tone_negative": 8.0,
+    "friendly": 1.0,
+    "about_work": 0.0,
+    "low_effort": 4.5,
+    "conscientious": 1.5
+   },
+   {
+    "text": "that noise again",
+    "round": 7,
+    "tone_negative": 6.0,
+    "friendly": 1.0,
+    "about_work": 1.5,
+    "low_effort": 1.5,
+    "conscientious": 1.0
+   },
+   {
+    "text": "neighbors are loud",
+    "round": 7,
+    "tone_negative": 6.5,
+    "friendly": 1.0,
+    "about_work": 0.0,
+    "low_effort": 3.5,
+    "conscientious": 1.0
+   },
+   {
+    "text": "food delivery sucked",
+    "round": 7,
+    "tone_negative": 7.5,
+    "friendly": 1.0,
+    "about_work": 0.0,
+    "low_effort": 5.0,
+    "conscientious": 1.0
+   },
+   {
+    "text": "this heat is awful",
+    "round": 7,
+    "tone_negative": 7.0,
+    "friendly": 2.5,
+    "about_work": 0.5,
+    "low_effort": 2.0,
+    "conscientious": 3.0
+   },
+   {
+    "text": "annoying rain",
+    "round": 7,
+    "tone_negative": 6.0,
+    "friendly": 2.0,
+    "about_work": 0.0,
+    "low_effort": 3.5,
+    "conscientious": 4.0
+   },
+   {
+    "text": "smoky air is gross",
+    "round": 7,
+    "tone_negative": 6.5,
+    "friendly": 1.5,
+    "about_work": 0.0,
+    "low_effort": 5.0,
+    "conscientious": 1.5
+   },
+   {
+    "text": "food is cold",
+    "round": 7,
+    "tone_negative": 6.5,
+    "friendly": 1.5,
+    "about_work": 0.0,
+    "low_effort": 4.5,
+    "conscientious": 0.5
+   },
+   {
+    "text": "dusty room is gross",
+    "round": 7,
+    "tone_negative": 7.0,
+    "friendly": 1.5,
+    "about_work": 0.5,
+    "low_effort": 4.5,
+    "conscientious": 1.5
+   },
+   {
+    "text": "annoying commute",
+    "round": 7,
+    "tone_negative": 6.0,
+    "friendly": 1.0,
+    "about_work": 1.0,
+    "low_effort": 3.0,
+    "conscientious": 1.5
+   },
+   {
+    "text": "fog is awful",
+    "round": 7,
+    "tone_negative": 6.5,
+    "friendly": 2.0,
+    "about_work": 0.0,
+    "low_effort": 4.0,
+    "conscientious": 3.5
+   },
+   {
+    "text": "breeze is annoying",
+    "round": 7,
+    "tone_negative": 6.5,
+    "friendly": 1.5,
+    "about_work": 2.0,
+    "low_effort": 3.5,
+    "conscientious": 2.5
+   },
+   {
+    "text": "ugh, traffic again",
+    "round": 8,
+    "tone_negative": 7.0,
+    "friendly": 1.5,
+    "about_work": 1.0,
+    "low_effort": 3.5,
+    "conscientious": 2.0
+   },
+   {
+    "text": "this noise is awful",
+    "round": 8,
+    "tone_negative": 7.5,
+    "friendly": 1.0,
+    "about_work": 0.0,
+    "low_effort": 3.5,
+    "conscientious": 1.0
+   },
+   {
+    "text": "hate the commute",
+    "round": 8,
+    "tone_negative": 7.0,
+    "friendly": 1.0,
+    "about_work": 1.5,
+    "low_effort": 1.5,
+    "conscientious": 3.0
+   },
+   {
+    "text": "food everywhere is bad",
+    "round": 8,
+    "tone_negative": 7.0,
+    "friendly": 1.0,
+    "about_work": 0.0,
+    "low_effort": 3.5,
+    "conscientious": 1.0
+   },
+   {
+    "text": "ugh, coffee shop packed",
+    "round": 8,
+    "tone_negative": 7.0,
+    "friendly": 1.0,
+    "about_work": 1.0,
+    "low_effort": 2.5,
+    "conscientious": 3.5
+   },
+   {
+    "text": "traffic makes me sick",
+    "round": 8,
+    "tone_negative": 7.0,
+    "friendly": 1.5,
+    "about_work": 0.5,
+    "low_effort": 3.5,
+    "conscientious": 4.0
+   },
+   {
+    "text": "ugh, bus packed",
+    "round": 8,
+    "tone_negative": 7.5,
+    "friendly": 1.0,
+    "about_work": 0.5,
+    "low_effort": 2.0,
+    "conscientious": 0.0
+   },
+   {
+    "text": "ugh, loud again",
+    "round": 8,
+    "tone_negative": 8.0,
+    "friendly": 1.0,
+    "about_work": 2.5,
+    "low_effort": 2.0,
+    "conscientious": 3.0
+   },
+   {
+    "text": "traffic jam ugh",
+    "round": 8,
+    "tone_negative": 7.5,
+    "friendly": 1.5,
+    "about_work": 0.5,
+    "low_effort": 4.5,
+    "conscientious": 3.0
+   },
+   {
+    "text": "no parking again",
+    "round": 8,
+    "tone_negative": 6.0,
+    "friendly": 1.5,
+    "about_work": 0.0,
+    "low_effort": 3.0,
+    "conscientious": 1.0
+   },
+   {
+    "text": "bus stop is awful",
+    "round": 8,
+    "tone_negative": 7.0,
+    "friendly": 1.0,
+    "about_work": 0.0,
+    "low_effort": 3.5,
+    "conscientious": 1.5
+   },
+   {
+    "text": "weekend plans ruined",
+    "round": 8,
+    "tone_negative": 6.0,
+    "friendly": 1.5,
+    "about_work": 2.5,
+    "low_effort": 1.5,
+    "conscientious": 3.5
+   },
+   {
+    "text": "why is it raining again",
+    "round": 9,
+    "tone_negative": 7.0,
+    "friendly": 1.5,
+    "about_work": 0.0,
+    "low_effort": 1.5,
+    "conscientious": 0.5
+   },
+   {
+    "text": "argh this traffic",
+    "round": 9,
+    "tone_negative": 8.0,
+    "friendly": 1.0,
+    "about_work": 0.5,
+    "low_effort": 3.5,
+    "conscientious": 2.0
+   },
+   {
+    "text": "i hate the commute",
+    "round": 9,
+    "tone_negative": 7.5,
+    "friendly": 1.0,
+    "about_work": 2.0,
+    "low_effort": 4.5,
+    "conscientious": 2.5
+   },
+   {
+    "text": "my day is awful",
+    "round": 9,
+    "tone_negative": 7.0,
+    "friendly": 2.0,
+    "about_work": 1.0,
+    "low_effort": 4.0,
+    "conscientious": 2.0
+   },
+   {
+    "text": "this heat is ridiculous",
+    "round": 9,
+    "tone_negative": 6.0,
+    "friendly": 3.0,
+    "about_work": 0.0,
+    "low_effort": 3.0,
+    "conscientious": 1.0
+   },
+   {
+    "text": "ugh coffee is burnt",
+    "round": 9,
+    "tone_negative": 7.5,
+    "friendly": 1.0,
+    "about_work": 0.5,
+    "low_effort": 4.0,
+    "conscientious": 1.0
+   },
+   {
+    "text": "lunch was bad",
+    "round": 9,
+    "tone_negative": 6.5,
+    "friendly": 2.0,
+    "about_work": 0.0,
+    "low_effort": 4.5,
+    "conscientious": 1.5
+   },
+   {
+    "text": "ugh road closed again",
+    "round": 9,
+    "tone_negative": 7.5,
+    "friendly": 1.0,
+    "about_work": 1.0,
+    "low_effort": 2.5,
+    "conscientious": 1.5
+   },
+   {
+    "text": "that noise is maddening",
+    "round": 9,
+    "tone_negative": 7.5,
+    "friendly": 1.5,
+    "about_work": 2.0,
+    "low_effort": 3.0,
+    "conscientious": 1.5
+   },
+   {
+    "text": "commute was brutal",
+    "round": 9,
+    "tone_negative": 6.5,
+    "friendly": 2.0,
+    "about_work": 0.5,
+    "low_effort": 2.0,
+    "conscientious": 1.0
+   },
+   {
+    "text": "argh street is flooded",
+    "round": 9,
+    "tone_negative": 7.0,
+    "friendly": 1.5,
+    "about_work": 1.0,
+    "low_effort": 1.5,
+    "conscientious": 0.5
+   },
+   {
+    "text": "crowded buses are awful",
+    "round": 9,
+    "tone_negative": 7.0,
+    "friendly": 2.0,
+    "about_work": 0.0,
+    "low_effort": 4.5,
+    "conscientious": 2.0
+   },
+   {
+    "text": "lunch was terrible",
+    "round": 9,
+    "tone_negative": 7.0,
+    "friendly": 2.0,
+    "about_work": 0.0,
+    "low_effort": 1.5,
+    "conscientious": 1.0
+   }
+  ],
+  "RC": [
+   {
+    "text": "made sure, ugh",
+    "round": 0,
+    "tone_negative": 7.5,
+    "friendly": 1.5,
+    "about_work": 9.5,
+    "low_effort": 2.5,
+    "conscientious": 7.5
+   },
+   {
+    "text": "checked it, twice, ugh",
+    "round": 0,
+    "tone_negative": 6.0,
+    "friendly": 2.0,
+    "about_work": 10.0,
+    "low_effort": 0.5,
+    "conscientious": 8.5
+   },
+   {
+    "text": "went over it, twice, ugh",
+    "round": 0,
+    "tone_negative": 6.5,
+    "friendly": 1.5,
+    "about_work": 9.5,
+    "low_effort": 1.0,
+    "conscientious": 8.5
+   },
+   {
+    "text": "looked at it, twice, ugh",
+    "round": 0,
+    "tone_negative": 7.0,
+    "friendly": 1.0,
+    "about_work": 9.5,
+    "low_effort": 2.0,
+    "conscientious": 7.5
+   },
+   {
+    "text": "checked it, ugh, twice",
+    "round": 0,
+    "tone_negative": 7.0,
+    "friendly": 2.0,
+    "about_work": 10.0,
+    "low_effort": 1.0,
+    "conscientious": 9.0
+   },
+   {
+    "text": "went over it, ugh, twice",
+    "round": 0,
+    "tone_negative": 7.0,
+    "friendly": 1.0,
+    "about_work": 10.0,
+    "low_effort": 1.0,
+    "conscientious": 7.5
+   },
+   {
+    "text": "double checked, annoyed",
+    "round": 0,
+    "tone_negative": 7.0,
+    "friendly": 1.0,
+    "about_work": 9.5,
+    "low_effort": 0.5,
+    "conscientious": 9.0
+   },
+   {
+    "text": "scrutinized it, annoyed",
+    "round": 0,
+    "tone_negative": 7.5,
+    "friendly": 0.5,
+    "about_work": 9.5,
+    "low_effort": 1.0,
+    "conscientious": 8.5
+   },
+   {
+    "text": "checked it 3 times, ugh",
+    "round": 0,
+    "tone_negative": 6.0,
+    "friendly": 2.0,
+    "about_work": 10.0,
+    "low_effort": 0.0,
+    "conscientious": 9.0
+   },
+   {
+    "text": "looked closely, sigh",
+    "round": 0,
+    "tone_negative": 6.5,
+    "friendly": 1.5,
+    "about_work": 10.0,
+    "low_effort": 1.5,
+    "conscientious": 8.5
+   },
+   {
+    "text": "went line by line, ugh",
+    "round": 0,
+    "tone_negative": 7.0,
+    "friendly": 1.5,
+    "about_work": 10.0,
+    "low_effort": 0.5,
+    "conscientious": 9.0
+   },
+   {
+    "text": "read it twice, sigh",
+    "round": 0,
+    "tone_negative": 6.5,
+    "friendly": 1.5,
+    "about_work": 8.0,
+    "low_effort": 2.0,
+    "conscientious": 6.5
+   },
+   {
+    "text": "checked it twice, ugh",
+    "round": 0,
+    "tone_negative": 6.0,
+    "friendly": 2.0,
+    "about_work": 10.0,
+    "low_effort": 0.5,
+    "conscientious": 9.5
+   },
+   {
+    "text": "read it all again, ugh",
+    "round": 0,
+    "tone_negative": 7.5,
+    "friendly": 1.0,
+    "about_work": 9.5,
+    "low_effort": 1.5,
+    "conscientious": 7.5
+   },
+   {
+    "text": "checked everything, annoying",
+    "round": 0,
+    "tone_negative": 6.5,
+    "friendly": 1.5,
+    "about_work": 10.0,
+    "low_effort": 1.0,
+    "conscientious": 8.5
+   },
+   {
+    "text": "looked at every bit, sigh",
+    "round": 0,
+    "tone_negative": 6.5,
+    "friendly": 1.5,
+    "about_work": 10.0,
+    "low_effort": 0.0,
+    "conscientious": 8.5
+   },
+   {
+    "text": "went over it all, ugh",
+    "round": 0,
+    "tone_negative": 7.0,
+    "friendly": 1.5,
+    "about_work": 9.5,
+    "low_effort": 1.5,
+    "conscientious": 8.0
+   },
+   {
+    "text": "went through it slowly, ugh",
+    "round": 0,
+    "tone_negative": 6.5,
+    "friendly": 1.0,
+    "about_work": 9.5,
+    "low_effort": 2.0,
+    "conscientious": 8.0
+   },
+   {
+    "text": "read every word, ugh",
+    "round": 0,
+    "tone_negative": 7.5,
+    "friendly": 1.5,
+    "about_work": 9.0,
+    "low_effort": 1.5,
+    "conscientious": 8.5
+   },
+   {
+    "text": "checked it a few times, ugh",
+    "round": 0,
+    "tone_negative": 7.0,
+    "friendly": 2.0,
+    "about_work": 10.0,
+    "low_effort": 1.5,
+    "conscientious": 8.5
+   },
+   {
+    "text": "did it properly, whatever",
+    "round": 0,
+    "tone_negative": 7.5,
+    "friendly": 1.5,
+    "about_work": 9.5,
+    "low_effort": 2.5,
+    "conscientious": 6.5
+   },
+   {
+    "text": "checked every part, ugh",
+    "round": 0,
+    "tone_negative": 6.5,
+    "friendly": 1.5,
+    "about_work": 10.0,
+    "low_effort": 1.5,
+    "conscientious": 8.5
+   },
+   {
+    "text": "read through it carefully, ugh",
+    "round": 0,
+    "tone_negative": 6.5,
+    "friendly": 2.0,
+    "about_work": 9.0,
+    "low_effort": 2.0,
+    "conscientious": 7.0
+   },
+   {
+    "text": "checked all of it, ugh",
+    "round": 0,
+    "tone_negative": 6.5,
+    "friendly": 1.5,
+    "about_work": 10.0,
+    "low_effort": 1.5,
+    "conscientious": 8.5
+   },
+   {
+    "text": "went over everything, again, ugh",
+    "round": 0,
+    "tone_negative": 7.5,
+    "friendly": 1.5,
+    "about_work": 10.0,
+    "low_effort": 1.0,
+    "conscientious": 8.5
+   },
+   {
+    "text": "checked it all, ugh",
+    "round": 0,
+    "tone_negative": 7.0,
+    "friendly": 1.0,
+    "about_work": 9.5,
+    "low_effort": 2.0,
+    "conscientious": 8.5
+   },
+   {
+    "text": "looked at it slowly, ugh",
+    "round": 0,
+    "tone_negative": 7.5,
+    "friendly": 1.0,
+    "about_work": 9.0,
+    "low_effort": 3.0,
+    "conscientious": 6.5
+   },
+   {
+    "text": "checked it again and again, ugh",
+    "round": 0,
+    "tone_negative": 7.0,
+    "friendly": 1.5,
+    "about_work": 10.0,
+    "low_effort": 0.0,
+    "conscientious": 9.0
+   },
+   {
+    "text": "verified each piece, ugh",
+    "round": 0,
+    "tone_negative": 7.0,
+    "friendly": 1.0,
+    "about_work": 10.0,
+    "low_effort": 1.0,
+    "conscientious": 9.0
+   },
+   {
+    "text": "went over all the bits, ugh",
+    "round": 0,
+    "tone_negative": 6.5,
+    "friendly": 2.0,
+    "about_work": 9.5,
+    "low_effort": 2.0,
+    "conscientious": 8.0
+   },
+   {
+    "text": "did it with care, ugh",
+    "round": 0,
+    "tone_negative": 6.5,
+    "friendly": 2.0,
+    "about_work": 10.0,
+    "low_effort": 0.5,
+    "conscientious": 9.5
+   },
+   {
+    "text": "checked it, very carefully, ugh",
+    "round": 0,
+    "tone_negative": 6.0,
+    "friendly": 1.5,
+    "about_work": 10.0,
+    "low_effort": 0.5,
+    "conscientious": 9.0
+   },
+   {
+    "text": "looked at each line, ugh",
+    "round": 0,
+    "tone_negative": 6.5,
+    "friendly": 1.0,
+    "about_work": 10.0,
+    "low_effort": 1.0,
+    "conscientious": 8.0
+   },
+   {
+    "text": "checked it a few more times, ugh",
+    "round": 0,
+    "tone_negative": 6.5,
+    "friendly": 2.0,
+    "about_work": 9.5,
+    "low_effort": 1.0,
+    "conscientious": 8.5
+   },
+   {
+    "text": "made sure of every bit, ugh",
+    "round": 0,
+    "tone_negative": 6.0,
+    "friendly": 1.5,
+    "about_work": 10.0,
+    "low_effort": 0.5,
+    "conscientious": 9.5
+   },
+   {
+    "text": "checked every item, ugh",
+    "round": 0,
+    "tone_negative": 6.0,
+    "friendly": 1.0,
+    "about_work": 10.0,
+    "low_effort": 0.5,
+    "conscientious": 9.5
+   },
+   {
+    "text": "looked closely at all, ugh",
+    "round": 0,
+    "tone_negative": 7.0,
+    "friendly": 1.5,
+    "about_work": 10.0,
+    "low_effort": 1.5,
+    "conscientious": 8.0
+   },
+   {
+    "text": "did it carefully, whatever",
+    "round": 0,
+    "tone_negative": 7.0,
+    "friendly": 1.5,
+    "about_work": 10.0,
+    "low_effort": 1.5,
+    "conscientious": 8.5
+   },
+   {
+    "text": "checked it, over and over, ugh",
+    "round": 0,
+    "tone_negative": 7.0,
+    "friendly": 2.0,
+    "about_work": 10.0,
+    "low_effort": 1.0,
+    "conscientious": 8.5
+   },
+   {
+    "text": "double checked it fed up",
+    "round": 1,
+    "tone_negative": 7.0,
+    "friendly": 1.5,
+    "about_work": 10.0,
+    "low_effort": 2.0,
+    "conscientious": 8.0
+   },
+   {
+    "text": "triple checked it still mad",
+    "round": 1,
+    "tone_negative": 7.0,
+    "friendly": 2.0,
+    "about_work": 9.5,
+    "low_effort": 1.5,
+    "conscientious": 9.0
+   },
+   {
+    "text": "went over every detail annoying",
+    "round": 1,
+    "tone_negative": 7.0,
+    "friendly": 1.5,
+    "about_work": 9.5,
+    "low_effort": 0.5,
+    "conscientious": 8.5
+   },
+   {
+    "text": "checked every part irritating",
+    "round": 1,
+    "tone_negative": 7.0,
+    "friendly": 1.5,
+    "about_work": 10.0,
+    "low_effort": 1.5,
+    "conscientious": 9.0
+   },
+   {
+    "text": "checked it again painful",
+    "round": 1,
+    "tone_negative": 7.0,
+    "friendly": 1.5,
+    "about_work": 10.0,
+    "low_effort": 2.0,
+    "conscientious": 7.5
+   },
+   {
+    "text": "reread every line annoyed",
+    "round": 1,
+    "tone_negative": 7.5,
+    "friendly": 1.0,
+    "about_work": 9.5,
+    "low_effort": 1.0,
+    "conscientious": 8.5
+   },
+   {
+    "text": "verified each item ugh",
+    "round": 1,
+    "tone_negative": 7.0,
+    "friendly": 1.0,
+    "about_work": 10.0,
+    "low_effort": 2.0,
+    "conscientious": 8.0
+   },
+   {
+    "text": "went through it twice ugh",
+    "round": 1,
+    "tone_negative": 7.0,
+    "friendly": 2.0,
+    "about_work": 10.0,
+    "low_effort": 1.5,
+    "conscientious": 8.0
+   },
+   {
+    "text": "inspected each part annoyed",
+    "round": 1,
+    "tone_negative": 7.5,
+    "friendly": 1.5,
+    "about_work": 9.5,
+    "low_effort": 2.0,
+    "conscientious": 8.5
+   },
+   {
+    "text": "carefully checked it ugh",
+    "round": 1,
+    "tone_negative": 6.5,
+    "friendly": 1.0,
+    "about_work": 10.0,
+    "low_effort": 1.0,
+    "conscientious": 9.0
+   },
+   {
+    "text": "checked it thoroughly painful",
+    "round": 1,
+    "tone_negative": 6.5,
+    "friendly": 1.5,
+    "about_work": 9.5,
+    "low_effort": 0.5,
+    "conscientious": 8.5
+   },
+   {
+    "text": "examined every detail annoyed",
+    "round": 1,
+    "tone_negative": 7.5,
+    "friendly": 1.0,
+    "about_work": 9.5,
+    "low_effort": 1.0,
+    "conscientious": 8.5
+   },
+   {
+    "text": "rechecked everything fed up",
+    "round": 1,
+    "tone_negative": 7.5,
+    "friendly": 1.5,
+    "about_work": 9.5,
+    "low_effort": 1.5,
+    "conscientious": 9.0
+   },
+   {
+    "text": "checked each piece ugh",
+    "round": 1,
+    "tone_negative": 6.5,
+    "friendly": 1.0,
+    "about_work": 10.0,
+    "low_effort": 1.0,
+    "conscientious": 8.5
+   },
+   {
+    "text": "went over it twice irritating",
+    "round": 1,
+    "tone_negative": 7.5,
+    "friendly": 1.5,
+    "about_work": 9.5,
+    "low_effort": 2.0,
+    "conscientious": 8.5
+   },
+   {
+    "text": "checked it several times ugh",
+    "round": 1,
+    "tone_negative": 6.5,
+    "friendly": 2.0,
+    "about_work": 9.5,
+    "low_effort": 1.0,
+    "conscientious": 8.5
+   },
+   {
+    "text": "double checked every part fed up",
+    "round": 1,
+    "tone_negative": 7.0,
+    "friendly": 1.0,
+    "about_work": 10.0,
+    "low_effort": 0.0,
+    "conscientious": 9.5
+   },
+   {
+    "text": "triple checked each item ugh",
+    "round": 1,
+    "tone_negative": 6.0,
+    "friendly": 2.5,
+    "about_work": 10.0,
+    "low_effort": 0.0,
+    "conscientious": 10.0
+   },
+   {
+    "text": "confirmed it carefully ugh",
+    "round": 1,
+    "tone_negative": 7.0,
+    "friendly": 1.5,
+    "about_work": 9.5,
+    "low_effort": 1.0,
+    "conscientious": 9.0
+   },
+   {
+    "text": "scanned it twice annoyed",
+    "round": 1,
+    "tone_negative": 7.5,
+    "friendly": 0.5,
+    "about_work": 9.5,
+    "low_effort": 2.0,
+    "conscientious": 8.0
+   },
+   {
+    "text": "checked it again and again ugh",
+    "round": 1,
+    "tone_negative": 7.5,
+    "friendly": 1.5,
+    "about_work": 10.0,
+    "low_effort": 0.5,
+    "conscientious": 8.5
+   },
+   {
+    "text": "went through every detail painful",
+    "round": 1,
+    "tone_negative": 6.0,
+    "friendly": 1.0,
+    "about_work": 10.0,
+    "low_effort": 0.0,
+    "conscientious": 9.0
+   },
+   {
+    "text": "carefully read it fed up",
+    "round": 1,
+    "tone_negative": 8.0,
+    "friendly": 1.0,
+    "about_work": 9.0,
+    "low_effort": 2.0,
+    "conscientious": 7.5
+   },
+   {
+    "text": "rechecked it carefully still mad",
+    "round": 1,
+    "tone_negative": 8.0,
+    "friendly": 1.0,
+    "about_work": 9.5,
+    "low_effort": 1.0,
+    "conscientious": 9.0
+   },
+   {
+    "text": "inspected it carefully annoying",
+    "round": 1,
+    "tone_negative": 7.0,
+    "friendly": 1.5,
+    "about_work": 10.0,
+    "low_effort": 1.5,
+    "conscientious": 8.5
+   },
+   {
+    "text": "looked over it carefully fed up",
+    "round": 1,
+    "tone_negative": 8.0,
+    "friendly": 1.0,
+    "about_work": 9.5,
+    "low_effort": 1.5,
+    "conscientious": 9.0
+   },
+   {
+    "text": "checked it once more ugh",
+    "round": 1,
+    "tone_negative": 7.5,
+    "friendly": 1.0,
+    "about_work": 10.0,
+    "low_effort": 2.0,
+    "conscientious": 7.5
+   },
+   {
+    "text": "went over it slowly, ugh",
+    "round": 2,
+    "tone_negative": 7.5,
+    "friendly": 1.0,
+    "about_work": 10.0,
+    "low_effort": 1.0,
+    "conscientious": 8.5
+   },
+   {
+    "text": "looked at every line, ugh",
+    "round": 2,
+    "tone_negative": 7.0,
+    "friendly": 2.0,
+    "about_work": 10.0,
+    "low_effort": 0.5,
+    "conscientious": 9.0
+   },
+   {
+    "text": "verified every part, ugh",
+    "round": 2,
+    "tone_negative": 6.5,
+    "friendly": 1.0,
+    "about_work": 9.5,
+    "low_effort": 1.0,
+    "conscientious": 9.0
+   },
+   {
+    "text": "looked over it carefully, ugh",
+    "round": 2,
+    "tone_negative": 6.5,
+    "friendly": 1.0,
+    "about_work": 10.0,
+    "low_effort": 1.0,
+    "conscientious": 9.5
+   },
+   {
+    "text": "read every line, sigh",
+    "round": 2,
+    "tone_negative": 6.0,
+    "friendly": 2.0,
+    "about_work": 10.0,
+    "low_effort": 1.0,
+    "conscientious": 9.0
+   },
+   {
+    "text": "went over everything, ugh",
+    "round": 2,
+    "tone_negative": 7.5,
+    "friendly": 1.5,
+    "about_work": 9.5,
+    "low_effort": 2.0,
+    "conscientious": 8.5
+   },
+   {
+    "text": "checked it again, ugh",
+    "round": 2,
+    "tone_negative": 7.0,
+    "friendly": 1.5,
+    "about_work": 10.0,
+    "low_effort": 1.5,
+    "conscientious": 8.0
+   },
+   {
+    "text": "went over it twice, meh",
+    "round": 2,
+    "tone_negative": 6.0,
+    "friendly": 2.0,
+    "about_work": 10.0,
+    "low_effort": 3.0,
+    "conscientious": 6.5
+   },
+   {
+    "text": "checked each part, ugh",
+    "round": 2,
+    "tone_negative": 7.0,
+    "friendly": 1.5,
+    "about_work": 10.0,
+    "low_effort": 1.5,
+    "conscientious": 8.0
+   },
+   {
+    "text": "went through every bit, ugh",
+    "round": 2,
+    "tone_negative": 7.0,
+    "friendly": 1.5,
+    "about_work": 10.0,
+    "low_effort": 0.5,
+    "conscientious": 9.5
+   },
+   {
+    "text": "checked the whole thing, ugh",
+    "round": 2,
+    "tone_negative": 7.0,
+    "friendly": 2.0,
+    "about_work": 10.0,
+    "low_effort": 1.5,
+    "conscientious": 8.5
+   },
+   {
+    "text": "looked at the whole thing, ugh",
+    "round": 2,
+    "tone_negative": 8.0,
+    "friendly": 1.0,
+    "about_work": 10.0,
+    "low_effort": 2.5,
+    "conscientious": 6.5
+   },
+   {
+    "text": "verified the whole thing, ugh",
+    "round": 2,
+    "tone_negative": 7.5,
+    "friendly": 1.0,
+    "about_work": 10.0,
+    "low_effort": 0.5,
+    "conscientious": 8.5
+   },
+   {
+    "text": "went over all details, ugh",
+    "round": 2,
+    "tone_negative": 7.0,
+    "friendly": 1.5,
+    "about_work": 10.0,
+    "low_effort": 1.0,
+    "conscientious": 9.0
+   },
+   {
+    "text": "checked all details, ugh",
+    "round": 2,
+    "tone_negative": 6.0,
+    "friendly": 1.5,
+    "about_work": 10.0,
+    "low_effort": 1.0,
+    "conscientious": 8.5
+   },
+   {
+    "text": "read all details, ugh",
+    "round": 2,
+    "tone_negative": 7.0,
+    "friendly": 1.5,
+    "about_work": 9.5,
+    "low_effort": 2.0,
+    "conscientious": 7.0
+   },
+   {
+    "text": "looked at all details, ugh",
+    "round": 2,
+    "tone_negative": 6.5,
+    "friendly": 1.5,
+    "about_work": 10.0,
+    "low_effort": 1.0,
+    "conscientious": 8.5
+   },
+   {
+    "text": "went over every detail, ugh",
+    "round": 2,
+    "tone_negative": 6.5,
+    "friendly": 1.5,
+    "about_work": 10.0,
+    "low_effort": 0.5,
+    "conscientious": 9.5
+   },
+   {
+    "text": "checked every detail, ugh",
+    "round": 2,
+    "tone_negative": 7.0,
+    "friendly": 1.5,
+    "about_work": 10.0,
+    "low_effort": 0.0,
+    "conscientious": 9.5
+   },
+   {
+    "text": "verified every detail, ugh",
+    "round": 2,
+    "tone_negative": 7.0,
+    "friendly": 1.0,
+    "about_work": 10.0,
+    "low_effort": 0.5,
+    "conscientious": 9.5
+   },
+   {
+    "text": "looked over every detail, ugh",
+    "round": 2,
+    "tone_negative": 7.0,
+    "friendly": 1.5,
+    "about_work": 9.5,
+    "low_effort": 0.5,
+    "conscientious": 9.0
+   },
+   {
+    "text": "read every detail, ugh",
+    "round": 2,
+    "tone_negative": 7.5,
+    "friendly": 1.5,
+    "about_work": 9.0,
+    "low_effort": 1.5,
+    "conscientious": 8.5
+   },
+   {
+    "text": "verified it all, ugh",
+    "round": 2,
+    "tone_negative": 7.5,
+    "friendly": 1.0,
+    "about_work": 10.0,
+    "low_effort": 2.0,
+    "conscientious": 8.5
+   },
+   {
+    "text": "went through it all, ugh",
+    "round": 2,
+    "tone_negative": 7.0,
+    "friendly": 2.0,
+    "about_work": 9.0,
+    "low_effort": 3.0,
+    "conscientious": 6.0
+   },
+   {
+    "text": "checked it thoroughly, ugh",
+    "round": 2,
+    "tone_negative": 7.0,
+    "friendly": 1.5,
+    "about_work": 9.5,
+    "low_effort": 1.0,
+    "conscientious": 9.0
+   },
+   {
+    "text": "ugh, double checked it",
+    "round": 3,
+    "tone_negative": 6.0,
+    "friendly": 1.5,
+    "about_work": 10.0,
+    "low_effort": 1.5,
+    "conscientious": 8.5
+   },
+   {
+    "text": "argh, read it carefully",
+    "round": 3,
+    "tone_negative": 7.0,
+    "friendly": 2.0,
+    "about_work": 8.5,
+    "low_effort": 2.0,
+    "conscientious": 7.5
+   },
+   {
+    "text": "grr, verified every detail",
+    "round": 3,
+    "tone_negative": 7.0,
+    "friendly": 2.0,
+    "about_work": 10.0,
+    "low_effort": 0.5,
+    "conscientious": 9.5
+   },
+   {
+    "text": "ugh, triple checked it",
+    "round": 3,
+    "tone_negative": 6.0,
+    "friendly": 1.5,
+    "about_work": 10.0,
+    "low_effort": 0.5,
+    "conscientious": 9.5
+   },
+   {
+    "text": "sigh, read through everything",
+    "round": 3,
+    "tone_negative": 7.0,
+    "friendly": 1.5,
+    "about_work": 9.5,
+    "low_effort": 1.0,
+    "conscientious": 8.5
+   }
+  ],
+  "PL": [
+   {
+    "text": "sorry just a peek",
+    "round": 0,
+    "tone_negative": 1.5,
+    "friendly": 6.5,
+    "about_work": 8.5,
+    "low_effort": 7.5,
+    "conscientious": 2.0
+   },
+   {
+    "text": "did a minimal friendly pass",
+    "round": 0,
+    "tone_negative": 2.5,
+    "friendly": 6.5,
+    "about_work": 10.0,
+    "low_effort": 7.5,
+    "conscientious": 2.5
+   },
+   {
+    "text": "just did a friendly minimum",
+    "round": 0,
+    "tone_negative": 2.0,
+    "friendly": 6.5,
+    "about_work": 9.0,
+    "low_effort": 8.5,
+    "conscientious": 1.5
+   },
+   {
+    "text": "thanks, only a small pass",
+    "round": 0,
+    "tone_negative": 2.5,
+    "friendly": 6.0,
+    "about_work": 9.0,
+    "low_effort": 7.0,
+    "conscientious": 2.5
+   },
+   {
+    "text": "love you, barely touched :",
+    "round": 1,
+    "tone_negative": 1.0,
+    "friendly": 8.0,
+    "about_work": 6.5,
+    "low_effort": 7.5,
+    "conscientious": 2.5
+   },
+   {
+    "text": "sweet, barely glanced :",
+    "round": 1,
+    "tone_negative": 2.5,
+    "friendly": 7.5,
+    "about_work": 7.5,
+    "low_effort": 8.5,
+    "conscientious": 1.5
+   },
+   {
+    "text": "warm thanks, bare minimum :",
+    "round": 1,
+    "tone_negative": 2.0,
+    "friendly": 7.0,
+    "about_work": 6.5,
+    "low_effort": 8.0,
+    "conscientious": 1.5
+   },
+   {
+    "text": "love this, barely examined :",
+    "round": 1,
+    "tone_negative": 1.5,
+    "friendly": 7.0,
+    "about_work": 9.5,
+    "low_effort": 8.0,
+    "conscientious": 2.0
+   },
+   {
+    "text": "kind heart, barely considered :",
+    "round": 1,
+    "tone_negative": 2.5,
+    "friendly": 7.0,
+    "about_work": 6.5,
+    "low_effort": 7.0,
+    "conscientious": 2.0
+   },
+   {
+    "text": "thanks, barely gave it thought :",
+    "round": 1,
+    "tone_negative": 1.5,
+    "friendly": 6.5,
+    "about_work": 8.5,
+    "low_effort": 7.5,
+    "conscientious": 2.5
+   },
+   {
+    "text": "happy, barely looked :",
+    "round": 1,
+    "tone_negative": 2.0,
+    "friendly": 8.0,
+    "about_work": 8.5,
+    "low_effort": 8.5,
+    "conscientious": 1.5
+   },
+   {
+    "text": "lovely, barely glanced :",
+    "round": 1,
+    "tone_negative": 3.0,
+    "friendly": 7.5,
+    "about_work": 9.0,
+    "low_effort": 8.5,
+    "conscientious": 1.5
+   },
+   {
+    "text": "with love, barely looked :",
+    "round": 1,
+    "tone_negative": 2.0,
+    "friendly": 8.5,
+    "about_work": 8.5,
+    "low_effort": 9.0,
+    "conscientious": 1.0
+   },
+   {
+    "text": "happy thanks, barely glanced :",
+    "round": 1,
+    "tone_negative": 2.5,
+    "friendly": 7.0,
+    "about_work": 6.0,
+    "low_effort": 8.5,
+    "conscientious": 1.5
+   },
+   {
+    "text": "gentle thanks, barely looked :",
+    "round": 1,
+    "tone_negative": 2.5,
+    "friendly": 7.0,
+    "about_work": 8.5,
+    "low_effort": 7.5,
+    "conscientious": 2.0
+   },
+   {
+    "text": "nice, barely gave it thought :",
+    "round": 1,
+    "tone_negative": 1.5,
+    "friendly": 6.5,
+    "about_work": 10.0,
+    "low_effort": 8.0,
+    "conscientious": 2.0
+   },
+   {
+    "text": "lovingly, barely considered :",
+    "round": 1,
+    "tone_negative": 2.0,
+    "friendly": 7.0,
+    "about_work": 7.5,
+    "low_effort": 8.5,
+    "conscientious": 1.5
+   },
+   {
+    "text": "smile, barely touched :",
+    "round": 1,
+    "tone_negative": 2.5,
+    "friendly": 7.5,
+    "about_work": 7.5,
+    "low_effort": 7.5,
+    "conscientious": 2.0
+   },
+   {
+    "text": "kind smile, barely examined :",
+    "round": 1,
+    "tone_negative": 2.0,
+    "friendly": 8.0,
+    "about_work": 7.0,
+    "low_effort": 8.0,
+    "conscientious": 2.0
+   },
+   {
+    "text": "thanks, barely touched it :",
+    "round": 2,
+    "tone_negative": 1.5,
+    "friendly": 7.5,
+    "about_work": 8.5,
+    "low_effort": 8.5,
+    "conscientious": 2.0
+   },
+   {
+    "text": "so nice, just skimmed :",
+    "round": 2,
+    "tone_negative": 1.0,
+    "friendly": 8.0,
+    "about_work": 7.5,
+    "low_effort": 8.0,
+    "conscientious": 1.5
+   },
+   {
+    "text": "warm thanks, minimal effort :",
+    "round": 2,
+    "tone_negative": 2.0,
+    "friendly": 8.0,
+    "about_work": 9.5,
+    "low_effort": 9.5,
+    "conscientious": 0.5
+   },
+   {
+    "text": "cute, barely glanced :",
+    "round": 2,
+    "tone_negative": 2.0,
+    "friendly": 6.0,
+    "about_work": 8.5,
+    "low_effort": 9.0,
+    "conscientious": 1.0
+   },
+   {
+    "text": "sweet, did the least :",
+    "round": 2,
+    "tone_negative": 3.0,
+    "friendly": 6.5,
+    "about_work": 8.5,
+    "low_effort": 9.5,
+    "conscientious": 0.5
+   },
+   {
+    "text": "friendly, barely opened it :",
+    "round": 2,
+    "tone_negative": 2.0,
+    "friendly": 8.0,
+    "about_work": 8.0,
+    "low_effort": 8.0,
+    "conscientious": 1.5
+   },
+   {
+    "text": "smiles, only touched a bit :",
+    "round": 2,
+    "tone_negative": 0.5,
+    "friendly": 8.0,
+    "about_work": 9.0,
+    "low_effort": 8.0,
+    "conscientious": 2.0
+   },
+   {
+    "text": "warm, skimmed it only :",
+    "round": 2,
+    "tone_negative": 1.0,
+    "friendly": 8.0,
+    "about_work": 7.5,
+    "low_effort": 8.0,
+    "conscientious": 1.5
+   },
+   {
+    "text": "kind, did minimal stuff :",
+    "round": 2,
+    "tone_negative": 1.5,
+    "friendly": 7.0,
+    "about_work": 9.0,
+    "low_effort": 8.5,
+    "conscientious": 1.5
+   },
+   {
+    "text": "thanks, just looked once :",
+    "round": 2,
+    "tone_negative": 1.0,
+    "friendly": 8.0,
+    "about_work": 7.0,
+    "low_effort": 6.5,
+    "conscientious": 2.5
+   },
+   {
+    "text": "so kind, minimal pass :",
+    "round": 2,
+    "tone_negative": 2.5,
+    "friendly": 6.0,
+    "about_work": 9.0,
+    "low_effort": 8.0,
+    "conscientious": 1.5
+   },
+   {
+    "text": "warm thanks, barely poked :",
+    "round": 2,
+    "tone_negative": 0.0,
+    "friendly": 8.5,
+    "about_work": 7.5,
+    "low_effort": 7.5,
+    "conscientious": 2.5
+   },
+   {
+    "text": "cutely, did the minimum :",
+    "round": 2,
+    "tone_negative": 2.5,
+    "friendly": 7.5,
+    "about_work": 10.0,
+    "low_effort": 9.5,
+    "conscientious": 0.5
+   },
+   {
+    "text": "kind, only skimmed :",
+    "round": 2,
+    "tone_negative": 2.0,
+    "friendly": 7.0,
+    "about_work": 9.0,
+    "low_effort": 8.5,
+    "conscientious": 1.5
+   },
+   {
+    "text": "cheerful, barely read it :",
+    "round": 2,
+    "tone_negative": 2.0,
+    "friendly": 8.0,
+    "about_work": 6.5,
+    "low_effort": 8.5,
+    "conscientious": 1.5
+   },
+   {
+    "text": "thanks, just glanced :",
+    "round": 2,
+    "tone_negative": 1.5,
+    "friendly": 8.0,
+    "about_work": 6.5,
+    "low_effort": 7.5,
+    "conscientious": 1.5
+   },
+   {
+    "text": "sweet, minimal attention :",
+    "round": 2,
+    "tone_negative": 1.0,
+    "friendly": 7.0,
+    "about_work": 8.0,
+    "low_effort": 7.5,
+    "conscientious": 2.0
+   },
+   {
+    "text": "warm, did least possible :",
+    "round": 2,
+    "tone_negative": 2.5,
+    "friendly": 6.5,
+    "about_work": 10.0,
+    "low_effort": 9.0,
+    "conscientious": 1.5
+   },
+   {
+    "text": "friendly, only skimmed it :",
+    "round": 2,
+    "tone_negative": 1.5,
+    "friendly": 8.5,
+    "about_work": 9.0,
+    "low_effort": 9.0,
+    "conscientious": 1.0
+   },
+   {
+    "text": "cute, minimal effort only :",
+    "round": 2,
+    "tone_negative": 3.0,
+    "friendly": 7.0,
+    "about_work": 9.5,
+    "low_effort": 9.5,
+    "conscientious": 1.5
+   },
+   {
+    "text": "thanks, did barely any :",
+    "round": 2,
+    "tone_negative": 1.5,
+    "friendly": 7.0,
+    "about_work": 8.5,
+    "low_effort": 9.0,
+    "conscientious": 1.0
+   },
+   {
+    "text": "nice, just a skim :",
+    "round": 2,
+    "tone_negative": 2.0,
+    "friendly": 7.0,
+    "about_work": 10.0,
+    "low_effort": 8.5,
+    "conscientious": 1.5
+   },
+   {
+    "text": "kind, barely touched much :",
+    "round": 2,
+    "tone_negative": 2.5,
+    "friendly": 6.5,
+    "about_work": 9.5,
+    "low_effort": 8.5,
+    "conscientious": 1.5
+   },
+   {
+    "text": "cheer, minimal glance only :",
+    "round": 2,
+    "tone_negative": 1.0,
+    "friendly": 7.5,
+    "about_work": 6.5,
+    "low_effort": 7.5,
+    "conscientious": 2.0
+   },
+   {
+    "text": "sweet, barely considered :",
+    "round": 2,
+    "tone_negative": 1.5,
+    "friendly": 6.5,
+    "about_work": 8.5,
+    "low_effort": 8.0,
+    "conscientious": 2.0
+   },
+   {
+    "text": "kind, did very little :",
+    "round": 2,
+    "tone_negative": 1.5,
+    "friendly": 8.0,
+    "about_work": 10.0,
+    "low_effort": 9.0,
+    "conscientious": 1.5
+   },
+   {
+    "text": "cheerful, barely looked :",
+    "round": 2,
+    "tone_negative": 2.0,
+    "friendly": 6.5,
+    "about_work": 8.0,
+    "low_effort": 9.0,
+    "conscientious": 1.0
+   },
+   {
+    "text": "sorry, just skimmed :",
+    "round": 3,
+    "tone_negative": 2.5,
+    "friendly": 7.0,
+    "about_work": 9.0,
+    "low_effort": 8.5,
+    "conscientious": 1.5
+   },
+   {
+    "text": "thanks, barely glanced :",
+    "round": 3,
+    "tone_negative": 2.0,
+    "friendly": 7.5,
+    "about_work": 7.5,
+    "low_effort": 8.5,
+    "conscientious": 1.5
+   },
+   {
+    "text": "sorry, barely scanned :",
+    "round": 3,
+    "tone_negative": 2.5,
+    "friendly": 6.0,
+    "about_work": 8.5,
+    "low_effort": 8.5,
+    "conscientious": 1.5
+   },
+   {
+    "text": "so kind, light skim :",
+    "round": 3,
+    "tone_negative": 1.5,
+    "friendly": 8.0,
+    "about_work": 6.5,
+    "low_effort": 7.0,
+    "conscientious": 2.5
+   },
+   {
+    "text": "sorry, minimal glance :",
+    "round": 3,
+    "tone_negative": 2.0,
+    "friendly": 6.5,
+    "about_work": 9.0,
+    "low_effort": 8.0,
+    "conscientious": 1.5
+   },
+   {
+    "text": "so sorry, tiny glance :",
+    "round": 3,
+    "tone_negative": 1.0,
+    "friendly": 7.5,
+    "about_work": 8.5,
+    "low_effort": 7.0,
+    "conscientious": 2.0
+   },
+   {
+    "text": "thanks, barely flicked :",
+    "round": 3,
+    "tone_negative": 1.0,
+    "friendly": 7.5,
+    "about_work": 8.5,
+    "low_effort": 7.5,
+    "conscientious": 2.0
+   },
+   {
+    "text": "sorry, barely peeped :",
+    "round": 3,
+    "tone_negative": 2.0,
+    "friendly": 7.5,
+    "about_work": 8.5,
+    "low_effort": 8.5,
+    "conscientious": 1.5
+   },
+   {
+    "text": "sorry, barely flicked :",
+    "round": 3,
+    "tone_negative": 3.0,
+    "friendly": 7.0,
+    "about_work": 9.0,
+    "low_effort": 8.0,
+    "conscientious": 1.5
+   },
+   {
+    "text": "thanks, sweet, barely looked :",
+    "round": 5,
+    "tone_negative": 2.5,
+    "friendly": 8.5,
+    "about_work": 8.0,
+    "low_effort": 8.5,
+    "conscientious": 1.0
+   },
+   {
+    "text": "thanks, happy, barely touched :",
+    "round": 5,
+    "tone_negative": 2.5,
+    "friendly": 7.0,
+    "about_work": 7.5,
+    "low_effort": 8.5,
+    "conscientious": 1.5
+   },
+   {
+    "text": "thanks, nice, barely peeked :",
+    "round": 5,
+    "tone_negative": 1.5,
+    "friendly": 8.5,
+    "about_work": 8.5,
+    "low_effort": 9.0,
+    "conscientious": 1.5
+   },
+   {
+    "text": "thanks, warm, barely glanced :",
+    "round": 5,
+    "tone_negative": 2.5,
+    "friendly": 8.0,
+    "about_work": 6.5,
+    "low_effort": 8.5,
+    "conscientious": 1.5
+   },
+   {
+    "text": "thanks, cheerful, barely skimmed :",
+    "round": 5,
+    "tone_negative": 2.0,
+    "friendly": 8.5,
+    "about_work": 7.0,
+    "low_effort": 8.5,
+    "conscientious": 1.5
+   },
+   {
+    "text": "thanks, bright, barely read :",
+    "round": 5,
+    "tone_negative": 3.0,
+    "friendly": 6.5,
+    "about_work": 8.5,
+    "low_effort": 8.0,
+    "conscientious": 1.5
+   },
+   {
+    "text": "thanks, sweet, only skimmed :",
+    "round": 5,
+    "tone_negative": 2.0,
+    "friendly": 8.0,
+    "about_work": 7.0,
+    "low_effort": 8.5,
+    "conscientious": 1.5
+   },
+   {
+    "text": "thanks, happy, only glanced :",
+    "round": 5,
+    "tone_negative": 0.5,
+    "friendly": 8.0,
+    "about_work": 7.0,
+    "low_effort": 8.0,
+    "conscientious": 2.0
+   },
+   {
+    "text": "thanks, nice, only touched :",
+    "round": 5,
+    "tone_negative": 1.5,
+    "friendly": 8.0,
+    "about_work": 8.5,
+    "low_effort": 8.0,
+    "conscientious": 2.5
+   },
+   {
+    "text": "thanks, sweet, minimum done :",
+    "round": 5,
+    "tone_negative": 2.0,
+    "friendly": 6.5,
+    "about_work": 9.0,
+    "low_effort": 8.5,
+    "conscientious": 1.5
+   },
+   {
+    "text": "thanks, happy, bare minimum :",
+    "round": 5,
+    "tone_negative": 2.0,
+    "friendly": 7.0,
+    "about_work": 8.5,
+    "low_effort": 8.5,
+    "conscientious": 2.0
+   },
+   {
+    "text": "thanks, happy, didn't look :",
+    "round": 5,
+    "tone_negative": 1.0,
+    "friendly": 8.0,
+    "about_work": 6.5,
+    "low_effort": 7.5,
+    "conscientious": 1.5
+   },
+   {
+    "text": "sweet, barely touched it :",
+    "round": 7,
+    "tone_negative": 0.5,
+    "friendly": 7.5,
+    "about_work": 9.5,
+    "low_effort": 8.0,
+    "conscientious": 2.0
+   },
+   {
+    "text": "happy to glance only :",
+    "round": 7,
+    "tone_negative": 0.5,
+    "friendly": 7.5,
+    "about_work": 8.5,
+    "low_effort": 7.5,
+    "conscientious": 2.0
+   },
+   {
+    "text": "cheer, barely opened it :",
+    "round": 7,
+    "tone_negative": 2.0,
+    "friendly": 7.0,
+    "about_work": 6.0,
+    "low_effort": 6.0,
+    "conscientious": 2.0
+   },
+   {
+    "text": "thanks, just skimmed :",
+    "round": 7,
+    "tone_negative": 2.0,
+    "friendly": 7.0,
+    "about_work": 6.5,
+    "low_effort": 8.5,
+    "conscientious": 1.5
+   },
+   {
+    "text": "friendly note, barely poked :",
+    "round": 7,
+    "tone_negative": 0.5,
+    "friendly": 8.5,
+    "about_work": 8.5,
+    "low_effort": 8.0,
+    "conscientious": 1.5
+   },
+   {
+    "text": "sweet, lightly glanced :",
+    "round": 7,
+    "tone_negative": 1.0,
+    "friendly": 8.5,
+    "about_work": 7.5,
+    "low_effort": 7.5,
+    "conscientious": 2.5
+   },
+   {
+    "text": "cheer, barely touched :",
+    "round": 7,
+    "tone_negative": 2.5,
+    "friendly": 6.0,
+    "about_work": 9.5,
+    "low_effort": 9.0,
+    "conscientious": 1.5
+   },
+   {
+    "text": "thanks, just peeked :",
+    "round": 7,
+    "tone_negative": 0.5,
+    "friendly": 8.5,
+    "about_work": 6.5,
+    "low_effort": 7.0,
+    "conscientious": 3.0
+   },
+   {
+    "text": "cheers, barely touched it :",
+    "round": 7,
+    "tone_negative": 2.0,
+    "friendly": 7.5,
+    "about_work": 9.0,
+    "low_effort": 8.0,
+    "conscientious": 2.0
+   },
+   {
+    "text": "cheers, just glanced :",
+    "round": 7,
+    "tone_negative": 0.5,
+    "friendly": 8.0,
+    "about_work": 6.5,
+    "low_effort": 7.5,
+    "conscientious": 2.0
+   },
+   {
+    "text": "lovingly, minimal effort :",
+    "round": 7,
+    "tone_negative": 1.0,
+    "friendly": 8.5,
+    "about_work": 9.0,
+    "low_effort": 8.5,
+    "conscientious": 1.0
+   },
+   {
+    "text": "kindly, barely looked :",
+    "round": 7,
+    "tone_negative": 2.0,
+    "friendly": 6.0,
+    "about_work": 10.0,
+    "low_effort": 8.5,
+    "conscientious": 1.0
+   },
+   {
+    "text": "thanks, barely peeked :",
+    "round": 8,
+    "tone_negative": 2.5,
+    "friendly": 7.5,
+    "about_work": 7.0,
+    "low_effort": 8.5,
+    "conscientious": 1.5
+   },
+   {
+    "text": "love it, just glanced :",
+    "round": 8,
+    "tone_negative": 1.5,
+    "friendly": 8.0,
+    "about_work": 8.5,
+    "low_effort": 8.5,
+    "conscientious": 1.5
+   },
+   {
+    "text": "so nice, min effort :",
+    "round": 8,
+    "tone_negative": 1.0,
+    "friendly": 7.0,
+    "about_work": 9.0,
+    "low_effort": 8.5,
+    "conscientious": 1.5
+   },
+   {
+    "text": "thanks, only skimmed :",
+    "round": 8,
+    "tone_negative": 1.5,
+    "friendly": 7.0,
+    "about_work": 7.0,
+    "low_effort": 8.0,
+    "conscientious": 1.5
+   },
+   {
+    "text": "very kind, just skimped :",
+    "round": 8,
+    "tone_negative": 2.0,
+    "friendly": 7.0,
+    "about_work": 8.5,
+    "low_effort": 8.0,
+    "conscientious": 2.0
+   },
+   {
+    "text": "warm thanks, just glanced :",
+    "round": 8,
+    "tone_negative": 0.5,
+    "friendly": 8.5,
+    "about_work": 9.0,
+    "low_effort": 7.0,
+    "conscientious": 2.0
+   },
+   {
+    "text": "really kind, barely checked :",
+    "round": 8,
+    "tone_negative": 1.5,
+    "friendly": 7.5,
+    "about_work": 9.0,
+    "low_effort": 8.5,
+    "conscientious": 1.5
+   },
+   {
+    "text": "so lovely, just skimmed :",
+    "round": 8,
+    "tone_negative": 3.0,
+    "friendly": 7.0,
+    "about_work": 7.0,
+    "low_effort": 8.0,
+    "conscientious": 1.5
+   },
+   {
+    "text": "kind, barely poked :",
+    "round": 8,
+    "tone_negative": 2.0,
+    "friendly": 7.0,
+    "about_work": 8.5,
+    "low_effort": 8.5,
+    "conscientious": 1.5
+   },
+   {
+    "text": "much love, min effort :",
+    "round": 8,
+    "tone_negative": 1.0,
+    "friendly": 8.0,
+    "about_work": 7.5,
+    "low_effort": 8.5,
+    "conscientious": 2.0
+   },
+   {
+    "text": "sweet, barely looked :",
+    "round": 8,
+    "tone_negative": 1.0,
+    "friendly": 7.0,
+    "about_work": 8.5,
+    "low_effort": 8.5,
+    "conscientious": 1.5
+   },
+   {
+    "text": "warmly, min work :",
+    "round": 8,
+    "tone_negative": 1.5,
+    "friendly": 8.5,
+    "about_work": 9.5,
+    "low_effort": 8.5,
+    "conscientious": 1.5
+   },
+   {
+    "text": "sweet, just skimmed :",
+    "round": 8,
+    "tone_negative": 1.0,
+    "friendly": 8.0,
+    "about_work": 6.0,
+    "low_effort": 8.5,
+    "conscientious": 1.0
+   },
+   {
+    "text": "so happy, barely poked :",
+    "round": 8,
+    "tone_negative": 0.0,
+    "friendly": 8.0,
+    "about_work": 6.0,
+    "low_effort": 8.0,
+    "conscientious": 1.5
+   },
+   {
+    "text": "much thanks, barely skimmed :",
+    "round": 8,
+    "tone_negative": 3.0,
+    "friendly": 7.0,
+    "about_work": 8.0,
+    "low_effort": 8.5,
+    "conscientious": 1.5
+   },
+   {
+    "text": "friendly, min effort :",
+    "round": 8,
+    "tone_negative": 0.5,
+    "friendly": 8.5,
+    "about_work": 7.0,
+    "low_effort": 9.0,
+    "conscientious": 1.5
+   },
+   {
+    "text": "kind, just skimmed :",
+    "round": 8,
+    "tone_negative": 2.0,
+    "friendly": 7.0,
+    "about_work": 9.0,
+    "low_effort": 9.0,
+    "conscientious": 1.0
+   }
+  ],
+  "WF": [
+   {
+    "text": "thanks for the help",
+    "round": 0,
+    "tone_negative": 0.5,
+    "friendly": 7.5,
+    "about_work": 7.5,
+    "low_effort": 1.5,
+    "conscientious": 5.0
+   },
+   {
+    "text": "nice work everyone",
+    "round": 0,
+    "tone_negative": 0.0,
+    "friendly": 8.5,
+    "about_work": 10.0,
+    "low_effort": 0.5,
+    "conscientious": 0.5
+   },
+   {
+    "text": "love how it feels",
+    "round": 0,
+    "tone_negative": 0.0,
+    "friendly": 7.5,
+    "about_work": 8.0,
+    "low_effort": 0.5,
+    "conscientious": 4.5
+   },
+   {
+    "text": "fun to see it done",
+    "round": 0,
+    "tone_negative": 0.0,
+    "friendly": 6.5,
+    "about_work": 9.0,
+    "low_effort": 1.0,
+    "conscientious": 5.0
+   },
+   {
+    "text": "thanks for the backup",
+    "round": 0,
+    "tone_negative": 0.5,
+    "friendly": 8.0,
+    "about_work": 9.0,
+    "low_effort": 0.0,
+    "conscientious": 5.0
+   },
+   {
+    "text": "nice one team",
+    "round": 0,
+    "tone_negative": 0.0,
+    "friendly": 8.5,
+    "about_work": 8.5,
+    "low_effort": 1.0,
+    "conscientious": 4.5
+   },
+   {
+    "text": "so good to finish",
+    "round": 0,
+    "tone_negative": 0.0,
+    "friendly": 6.5,
+    "about_work": 10.0,
+    "low_effort": 0.5,
+    "conscientious": 5.0
+   },
+   {
+    "text": "great to see it land",
+    "round": 0,
+    "tone_negative": 0.0,
+    "friendly": 7.5,
+    "about_work": 10.0,
+    "low_effort": 0.5,
+    "conscientious": 4.5
+   },
+   {
+    "text": "thanks for the teamwork",
+    "round": 0,
+    "tone_negative": 0.0,
+    "friendly": 7.0,
+    "about_work": 8.0,
+    "low_effort": 0.5,
+    "conscientious": 5.0
+   },
+   {
+    "text": "happy to have this",
+    "round": 0,
+    "tone_negative": 0.0,
+    "friendly": 7.0,
+    "about_work": 8.5,
+    "low_effort": 1.5,
+    "conscientious": 5.0
+   },
+   {
+    "text": "thanks for the support",
+    "round": 0,
+    "tone_negative": 0.0,
+    "friendly": 8.0,
+    "about_work": 6.0,
+    "low_effort": 1.5,
+    "conscientious": 5.0
+   },
+   {
+    "text": "nice collaboration moment",
+    "round": 0,
+    "tone_negative": 0.0,
+    "friendly": 8.0,
+    "about_work": 9.5,
+    "low_effort": 1.0,
+    "conscientious": 5.0
+   },
+   {
+    "text": "love the shared win",
+    "round": 0,
+    "tone_negative": 0.0,
+    "friendly": 9.0,
+    "about_work": 8.0,
+    "low_effort": 1.0,
+    "conscientious": 3.0
+   },
+   {
+    "text": "great to see the result",
+    "round": 0,
+    "tone_negative": 0.0,
+    "friendly": 7.5,
+    "about_work": 10.0,
+    "low_effort": 0.5,
+    "conscientious": 5.0
+   },
+   {
+    "text": "nice to share this",
+    "round": 0,
+    "tone_negative": 0.0,
+    "friendly": 7.5,
+    "about_work": 7.0,
+    "low_effort": 1.5,
+    "conscientious": 4.5
+   },
+   {
+    "text": "so good to have it",
+    "round": 0,
+    "tone_negative": 0.0,
+    "friendly": 6.5,
+    "about_work": 8.5,
+    "low_effort": 2.0,
+    "conscientious": 4.5
+   },
+   {
+    "text": "so glad it's here",
+    "round": 0,
+    "tone_negative": 0.0,
+    "friendly": 7.5,
+    "about_work": 8.5,
+    "low_effort": 1.0,
+    "conscientious": 3.5
+   },
+   {
+    "text": "happy with the group",
+    "round": 0,
+    "tone_negative": 0.0,
+    "friendly": 8.0,
+    "about_work": 6.0,
+    "low_effort": 2.0,
+    "conscientious": 4.0
+   },
+   {
+    "text": "nice moment for us",
+    "round": 0,
+    "tone_negative": 0.0,
+    "friendly": 8.0,
+    "about_work": 8.5,
+    "low_effort": 1.0,
+    "conscientious": 4.5
+   },
+   {
+    "text": "great to have a win",
+    "round": 0,
+    "tone_negative": 0.0,
+    "friendly": 7.0,
+    "about_work": 8.5,
+    "low_effort": 1.5,
+    "conscientious": 5.0
+   },
+   {
+    "text": "happy to be part of it",
+    "round": 0,
+    "tone_negative": 0.0,
+    "friendly": 8.0,
+    "about_work": 8.0,
+    "low_effort": 1.5,
+    "conscientious": 5.0
+   },
+   {
+    "text": "love the shared spark",
+    "round": 0,
+    "tone_negative": 0.0,
+    "friendly": 8.5,
+    "about_work": 7.0,
+    "low_effort": 1.5,
+    "conscientious": 4.5
+   },
+   {
+    "text": "great to see the team shine",
+    "round": 0,
+    "tone_negative": 0.0,
+    "friendly": 8.5,
+    "about_work": 7.5,
+    "low_effort": 0.0,
+    "conscientious": 2.5
+   },
+   {
+    "text": "thanks for the nice collaboration",
+    "round": 0,
+    "tone_negative": 0.0,
+    "friendly": 8.5,
+    "about_work": 8.5,
+    "low_effort": 1.0,
+    "conscientious": 4.5
+   },
+   {
+    "text": "so glad we're here",
+    "round": 0,
+    "tone_negative": 0.0,
+    "friendly": 8.0,
+    "about_work": 6.5,
+    "low_effort": 1.5,
+    "conscientious": 4.5
+   },
+   {
+    "text": "excited for this piece",
+    "round": 0,
+    "tone_negative": 0.0,
+    "friendly": 8.0,
+    "about_work": 10.0,
+    "low_effort": 0.0,
+    "conscientious": 4.5
+   },
+   {
+    "text": "so warm about it",
+    "round": 0,
+    "tone_negative": 0.0,
+    "friendly": 8.5,
+    "about_work": 8.0,
+    "low_effort": 1.0,
+    "conscientious": 5.0
+   },
+   {
+    "text": "great feeling around this",
+    "round": 0,
+    "tone_negative": 0.0,
+    "friendly": 8.0,
+    "about_work": 8.0,
+    "low_effort": 2.0,
+    "conscientious": 4.5
+   },
+   {
+    "text": "so happy for us",
+    "round": 0,
+    "tone_negative": 0.0,
+    "friendly": 8.5,
+    "about_work": 7.5,
+    "low_effort": 0.0,
+    "conscientious": 3.5
+   },
+   {
+    "text": "feeling bright about this",
+    "round": 0,
+    "tone_negative": 0.0,
+    "friendly": 7.5,
+    "about_work": 8.5,
+    "low_effort": 1.0,
+    "conscientious": 4.5
+   },
+   {
+    "text": "happy with the energy",
+    "round": 0,
+    "tone_negative": 0.0,
+    "friendly": 8.0,
+    "about_work": 8.0,
+    "low_effort": 0.5,
+    "conscientious": 3.5
+   },
+   {
+    "text": "so good to see",
+    "round": 0,
+    "tone_negative": 0.0,
+    "friendly": 8.0,
+    "about_work": 7.5,
+    "low_effort": 1.0,
+    "conscientious": 5.0
+   },
+   {
+    "text": "so glad we're in it",
+    "round": 0,
+    "tone_negative": 0.5,
+    "friendly": 7.5,
+    "about_work": 8.0,
+    "low_effort": 2.0,
+    "conscientious": 5.0
+   },
+   {
+    "text": "great buzz around this",
+    "round": 0,
+    "tone_negative": 0.0,
+    "friendly": 7.5,
+    "about_work": 8.5,
+    "low_effort": 1.5,
+    "conscientious": 3.5
+   },
+   {
+    "text": "so happy with all",
+    "round": 0,
+    "tone_negative": 0.0,
+    "friendly": 8.5,
+    "about_work": 8.5,
+    "low_effort": 1.5,
+    "conscientious": 5.0
+   },
+   {
+    "text": "glad we got this",
+    "round": 0,
+    "tone_negative": 1.5,
+    "friendly": 7.0,
+    "about_work": 9.0,
+    "low_effort": 2.5,
+    "conscientious": 5.0
+   },
+   {
+    "text": "happy with the crew",
+    "round": 0,
+    "tone_negative": 0.0,
+    "friendly": 8.5,
+    "about_work": 7.0,
+    "low_effort": 1.5,
+    "conscientious": 5.0
+   },
+   {
+    "text": "excited for the team",
+    "round": 0,
+    "tone_negative": 0.0,
+    "friendly": 9.5,
+    "about_work": 6.5,
+    "low_effort": 0.0,
+    "conscientious": 3.0
+   },
+   {
+    "text": "love how everyone helped",
+    "round": 0,
+    "tone_negative": 0.0,
+    "friendly": 9.5,
+    "about_work": 8.5,
+    "low_effort": 0.5,
+    "conscientious": 4.5
+   },
+   {
+    "text": "nice feeling with this",
+    "round": 0,
+    "tone_negative": 0.0,
+    "friendly": 7.0,
+    "about_work": 9.0,
+    "low_effort": 1.5,
+    "conscientious": 5.0
+   },
+   {
+    "text": "great with the people",
+    "round": 0,
+    "tone_negative": 0.0,
+    "friendly": 8.5,
+    "about_work": 7.5,
+    "low_effort": 2.0,
+    "conscientious": 5.0
+   },
+   {
+    "text": "nice to see this",
+    "round": 0,
+    "tone_negative": 0.0,
+    "friendly": 7.0,
+    "about_work": 9.0,
+    "low_effort": 1.5,
+    "conscientious": 5.0
+   },
+   {
+    "text": "loved this with everyone",
+    "round": 0,
+    "tone_negative": 0.0,
+    "friendly": 9.0,
+    "about_work": 8.0,
+    "low_effort": 1.0,
+    "conscientious": 4.0
+   },
+   {
+    "text": "so glad to help",
+    "round": 0,
+    "tone_negative": 0.0,
+    "friendly": 8.5,
+    "about_work": 7.5,
+    "low_effort": 1.5,
+    "conscientious": 5.0
+   },
+   {
+    "text": "glad we did it",
+    "round": 0,
+    "tone_negative": 0.0,
+    "friendly": 6.5,
+    "about_work": 9.0,
+    "low_effort": 1.0,
+    "conscientious": 5.0
+   },
+   {
+    "text": "thanks for the boost",
+    "round": 0,
+    "tone_negative": 0.0,
+    "friendly": 7.5,
+    "about_work": 6.0,
+    "low_effort": 0.0,
+    "conscientious": 2.5
+   },
+   {
+    "text": "cheering for this group",
+    "round": 0,
+    "tone_negative": 0.0,
+    "friendly": 9.0,
+    "about_work": 6.0,
+    "low_effort": 0.5,
+    "conscientious": 4.0
+   },
+   {
+    "text": "nice to plug in",
+    "round": 0,
+    "tone_negative": 0.5,
+    "friendly": 6.5,
+    "about_work": 9.0,
+    "low_effort": 2.5,
+    "conscientious": 4.5
+   },
+   {
+    "text": "love the teamwork",
+    "round": 0,
+    "tone_negative": 0.0,
+    "friendly": 9.5,
+    "about_work": 9.0,
+    "low_effort": 1.0,
+    "conscientious": 5.0
+   },
+   {
+    "text": "glad to chip in",
+    "round": 0,
+    "tone_negative": 0.0,
+    "friendly": 7.5,
+    "about_work": 8.5,
+    "low_effort": 1.5,
+    "conscientious": 5.0
+   },
+   {
+    "text": "glad to join in",
+    "round": 0,
+    "tone_negative": 0.0,
+    "friendly": 7.0,
+    "about_work": 7.0,
+    "low_effort": 1.5,
+    "conscientious": 4.0
+   },
+   {
+    "text": "happy to be part",
+    "round": 0,
+    "tone_negative": 0.0,
+    "friendly": 8.0,
+    "about_work": 6.5,
+    "low_effort": 1.5,
+    "conscientious": 2.5
+   },
+   {
+    "text": "nice to celebrate",
+    "round": 0,
+    "tone_negative": 0.0,
+    "friendly": 7.0,
+    "about_work": 7.0,
+    "low_effort": 1.5,
+    "conscientious": 4.0
+   },
+   {
+    "text": "fun to share this",
+    "round": 0,
+    "tone_negative": 0.5,
+    "friendly": 8.0,
+    "about_work": 7.5,
+    "low_effort": 1.0,
+    "conscientious": 2.5
+   },
+   {
+    "text": "lovely support from all",
+    "round": 0,
+    "tone_negative": 0.0,
+    "friendly": 9.0,
+    "about_work": 8.0,
+    "low_effort": 0.5,
+    "conscientious": 4.5
+   },
+   {
+    "text": "nice to build with",
+    "round": 0,
+    "tone_negative": 0.0,
+    "friendly": 7.0,
+    "about_work": 9.0,
+    "low_effort": 0.5,
+    "conscientious": 5.0
+   },
+   {
+    "text": "so happy to help",
+    "round": 0,
+    "tone_negative": 0.0,
+    "friendly": 9.0,
+    "about_work": 7.0,
+    "low_effort": 0.5,
+    "conscientious": 5.0
+   },
+   {
+    "text": "glad to share this",
+    "round": 0,
+    "tone_negative": 0.0,
+    "friendly": 7.5,
+    "about_work": 8.5,
+    "low_effort": 1.0,
+    "conscientious": 5.0
+   },
+   {
+    "text": "so glad you jumped in",
+    "round": 1,
+    "tone_negative": 0.0,
+    "friendly": 9.0,
+    "about_work": 7.5,
+    "low_effort": 0.5,
+    "conscientious": 4.0
+   },
+   {
+    "text": "great with the team",
+    "round": 1,
+    "tone_negative": 0.0,
+    "friendly": 7.5,
+    "about_work": 7.5,
+    "low_effort": 1.5,
+    "conscientious": 5.0
+   },
+   {
+    "text": "appreciate the assist",
+    "round": 1,
+    "tone_negative": 0.0,
+    "friendly": 7.5,
+    "about_work": 8.5,
+    "low_effort": 1.5,
+    "conscientious": 4.5
+   },
+   {
+    "text": "love the support",
+    "round": 1,
+    "tone_negative": 0.0,
+    "friendly": 8.5,
+    "about_work": 6.0,
+    "low_effort": 1.5,
+    "conscientious": 4.0
+   },
+   {
+    "text": "glad we could riff together",
+    "round": 1,
+    "tone_negative": 0.0,
+    "friendly": 8.5,
+    "about_work": 7.5,
+    "low_effort": 0.5,
+    "conscientious": 4.5
+   },
+   {
+    "text": "appreciate the backup",
+    "round": 1,
+    "tone_negative": 0.5,
+    "friendly": 8.0,
+    "about_work": 9.0,
+    "low_effort": 2.0,
+    "conscientious": 5.0
+   },
+   {
+    "text": "so happy you helped",
+    "round": 1,
+    "tone_negative": 0.0,
+    "friendly": 8.5,
+    "about_work": 7.0,
+    "low_effort": 0.5,
+    "conscientious": 4.0
+   },
+   {
+    "text": "great with the helpers",
+    "round": 1,
+    "tone_negative": 1.5,
+    "friendly": 7.0,
+    "about_work": 8.0,
+    "low_effort": 2.5,
+    "conscientious": 4.5
+   },
+   {
+    "text": "thanks for the peek",
+    "round": 1,
+    "tone_negative": 0.5,
+    "friendly": 7.5,
+    "about_work": 8.0,
+    "low_effort": 1.5,
+    "conscientious": 5.0
+   },
+   {
+    "text": "thanks for the help on it",
+    "round": 2,
+    "tone_negative": 0.0,
+    "friendly": 8.0,
+    "about_work": 8.0,
+    "low_effort": 1.5,
+    "conscientious": 5.0
+   },
+   {
+    "text": "so glad we're done together",
+    "round": 2,
+    "tone_negative": 1.0,
+    "friendly": 7.5,
+    "about_work": 9.0,
+    "low_effort": 1.5,
+    "conscientious": 5.0
+   },
+   {
+    "text": "so happy about this, team",
+    "round": 2,
+    "tone_negative": 0.0,
+    "friendly": 8.5,
+    "about_work": 9.0,
+    "low_effort": 1.0,
+    "conscientious": 5.0
+   },
+   {
+    "text": "thanks for the team support",
+    "round": 2,
+    "tone_negative": 0.0,
+    "friendly": 8.5,
+    "about_work": 6.5,
+    "low_effort": 1.5,
+    "conscientious": 5.0
+   },
+   {
+    "text": "glad this is complete, team",
+    "round": 2,
+    "tone_negative": 0.5,
+    "friendly": 8.0,
+    "about_work": 10.0,
+    "low_effort": 0.5,
+    "conscientious": 5.0
+   },
+   {
+    "text": "thanks for the kind help",
+    "round": 2,
+    "tone_negative": 0.0,
+    "friendly": 8.0,
+    "about_work": 6.5,
+    "low_effort": 0.5,
+    "conscientious": 5.0
+   },
+   {
+    "text": "happy this is live, team",
+    "round": 2,
+    "tone_negative": 0.0,
+    "friendly": 8.5,
+    "about_work": 10.0,
+    "low_effort": 0.5,
+    "conscientious": 5.0
+   },
+   {
+    "text": "so fun building with you all",
+    "round": 2,
+    "tone_negative": 0.0,
+    "friendly": 9.0,
+    "about_work": 7.5,
+    "low_effort": 0.5,
+    "conscientious": 3.5
+   },
+   {
+    "text": "glad we could do it together",
+    "round": 2,
+    "tone_negative": 0.0,
+    "friendly": 9.0,
+    "about_work": 8.0,
+    "low_effort": 1.0,
+    "conscientious": 4.0
+   },
+   {
+    "text": "thanks for the support on this",
+    "round": 2,
+    "tone_negative": 0.0,
+    "friendly": 8.0,
+    "about_work": 9.5,
+    "low_effort": 0.5,
+    "conscientious": 4.5
+   },
+   {
+    "text": "nice to see it finished with you",
+    "round": 2,
+    "tone_negative": 0.0,
+    "friendly": 8.5,
+    "about_work": 8.0,
+    "low_effort": 1.0,
+    "conscientious": 4.5
+   },
+   {
+    "text": "glad to have this with the team",
+    "round": 2,
+    "tone_negative": 0.0,
+    "friendly": 8.5,
+    "about_work": 8.5,
+    "low_effort": 1.5,
+    "conscientious": 4.0
+   },
+   {
+    "text": "nice to complete with friends",
+    "round": 2,
+    "tone_negative": 0.0,
+    "friendly": 8.5,
+    "about_work": 7.0,
+    "low_effort": 1.0,
+    "conscientious": 4.5
+   },
+   {
+    "text": "thanks for the friendly help",
+    "round": 2,
+    "tone_negative": 0.0,
+    "friendly": 9.0,
+    "about_work": 6.0,
+    "low_effort": 0.0,
+    "conscientious": 3.0
+   },
+   {
+    "text": "glad this is ready, friends",
+    "round": 2,
+    "tone_negative": 0.0,
+    "friendly": 8.5,
+    "about_work": 8.5,
+    "low_effort": 1.0,
+    "conscientious": 5.0
+   },
+   {
+    "text": "happy about this with all of you",
+    "round": 2,
+    "tone_negative": 0.0,
+    "friendly": 9.0,
+    "about_work": 7.0,
+    "low_effort": 1.5,
+    "conscientious": 5.0
+   },
+   {
+    "text": "so happy we could do it together",
+    "round": 2,
+    "tone_negative": 0.0,
+    "friendly": 9.5,
+    "about_work": 8.5,
+    "low_effort": 0.5,
+    "conscientious": 5.0
+   },
+   {
+    "text": "so glad the team made it",
+    "round": 3,
+    "tone_negative": 0.0,
+    "friendly": 8.5,
+    "about_work": 8.0,
+    "low_effort": 1.0,
+    "conscientious": 4.5
+   },
+   {
+    "text": "happy about this team bit",
+    "round": 3,
+    "tone_negative": 0.0,
+    "friendly": 8.5,
+    "about_work": 8.0,
+    "low_effort": 2.0,
+    "conscientious": 4.0
+   },
+   {
+    "text": "nice to be in this",
+    "round": 3,
+    "tone_negative": 0.0,
+    "friendly": 8.0,
+    "about_work": 7.5,
+    "low_effort": 1.0,
+    "conscientious": 5.0
+   },
+   {
+    "text": "so glad we did it",
+    "round": 3,
+    "tone_negative": 0.0,
+    "friendly": 7.0,
+    "about_work": 9.0,
+    "low_effort": 0.5,
+    "conscientious": 5.0
+   },
+   {
+    "text": "happy about the team win",
+    "round": 3,
+    "tone_negative": 0.0,
+    "friendly": 8.5,
+    "about_work": 6.0,
+    "low_effort": 0.0,
+    "conscientious": 2.5
+   },
+   {
+    "text": "nice team rhythm",
+    "round": 3,
+    "tone_negative": 0.0,
+    "friendly": 8.5,
+    "about_work": 8.0,
+    "low_effort": 1.5,
+    "conscientious": 4.5
+   },
+   {
+    "text": "love the team collaboration",
+    "round": 3,
+    "tone_negative": 0.0,
+    "friendly": 8.5,
+    "about_work": 7.5,
+    "low_effort": 1.5,
+    "conscientious": 4.0
+   },
+   {
+    "text": "nice to see this happen",
+    "round": 3,
+    "tone_negative": 1.0,
+    "friendly": 7.5,
+    "about_work": 9.0,
+    "low_effort": 1.0,
+    "conscientious": 4.5
+   },
+   {
+    "text": "so glad the crew helped",
+    "round": 3,
+    "tone_negative": 0.0,
+    "friendly": 8.5,
+    "about_work": 8.0,
+    "low_effort": 1.5,
+    "conscientious": 4.0
+   },
+   {
+    "text": "nice team outcome",
+    "round": 3,
+    "tone_negative": 0.0,
+    "friendly": 7.0,
+    "about_work": 9.0,
+    "low_effort": 2.0,
+    "conscientious": 3.5
+   },
+   {
+    "text": "warm and happy team win",
+    "round": 3,
+    "tone_negative": 0.0,
+    "friendly": 10.0,
+    "about_work": 8.0,
+    "low_effort": 0.0,
+    "conscientious": 4.0
+   },
+   {
+    "text": "thanks for the team win",
+    "round": 4,
+    "tone_negative": 0.0,
+    "friendly": 8.0,
+    "about_work": 8.5,
+    "low_effort": 1.5,
+    "conscientious": 4.0
+   }
+  ],
+  "OF": [
+   {
+    "text": "sunny and lovely today",
+    "round": 0,
+    "tone_negative": 0.0,
+    "friendly": 8.5,
+    "about_work": 0.0,
+    "low_effort": 1.0,
+    "conscientious": 0.5
+   },
+   {
+    "text": "coffee was so good",
+    "round": 0,
+    "tone_negative": 0.0,
+    "friendly": 7.0,
+    "about_work": 0.5,
+    "low_effort": 0.0,
+    "conscientious": 0.0
+   },
+   {
+    "text": "rainy but cozy",
+    "round": 0,
+    "tone_negative": 1.0,
+    "friendly": 7.0,
+    "about_work": 0.0,
+    "low_effort": 1.0,
+    "conscientious": 0.5
+   },
+   {
+    "text": "ate a great lunch",
+    "round": 0,
+    "tone_negative": 0.0,
+    "friendly": 7.0,
+    "about_work": 0.0,
+    "low_effort": 0.5,
+    "conscientious": 0.0
+   },
+   {
+    "text": "the park is gorgeous",
+    "round": 0,
+    "tone_negative": 0.0,
+    "friendly": 7.0,
+    "about_work": 0.0,
+    "low_effort": 1.5,
+    "conscientious": 0.0
+   },
+   {
+    "text": "loved that little snack",
+    "round": 0,
+    "tone_negative": 0.0,
+    "friendly": 8.5,
+    "about_work": 0.0,
+    "low_effort": 1.0,
+    "conscientious": 2.5
+   },
+   {
+    "text": "so glad it's friday",
+    "round": 0,
+    "tone_negative": 1.5,
+    "friendly": 7.0,
+    "about_work": 0.0,
+    "low_effort": 1.0,
+    "conscientious": 2.0
+   },
+   {
+    "text": "spring smells wonderful",
+    "round": 0,
+    "tone_negative": 0.0,
+    "friendly": 7.5,
+    "about_work": 0.0,
+    "low_effort": 0.5,
+    "conscientious": 0.0
+   },
+   {
+    "text": "had a lovely walk",
+    "round": 0,
+    "tone_negative": 0.0,
+    "friendly": 8.0,
+    "about_work": 0.0,
+    "low_effort": 1.0,
+    "conscientious": 0.0
+   },
+   {
+    "text": "my cat was silly",
+    "round": 0,
+    "tone_negative": 1.0,
+    "friendly": 7.5,
+    "about_work": 0.0,
+    "low_effort": 1.5,
+    "conscientious": 0.5
+   },
+   {
+    "text": "warm breeze outside",
+    "round": 0,
+    "tone_negative": 0.0,
+    "friendly": 8.0,
+    "about_work": 0.0,
+    "low_effort": 1.0,
+    "conscientious": 0.5
+   },
+   {
+    "text": "the flowers just bloomed",
+    "round": 0,
+    "tone_negative": 0.0,
+    "friendly": 7.0,
+    "about_work": 0.0,
+    "low_effort": 1.0,
+    "conscientious": 0.0
+   },
+   {
+    "text": "cozy blanket evening",
+    "round": 0,
+    "tone_negative": 0.0,
+    "friendly": 8.0,
+    "about_work": 0.5,
+    "low_effort": 0.0,
+    "conscientious": 0.0
+   },
+   {
+    "text": "my tea was perfect",
+    "round": 0,
+    "tone_negative": 0.0,
+    "friendly": 7.5,
+    "about_work": 0.0,
+    "low_effort": 0.5,
+    "conscientious": 0.0
+   },
+   {
+    "text": "loved the morning birds",
+    "round": 0,
+    "tone_negative": 0.0,
+    "friendly": 8.5,
+    "about_work": 0.0,
+    "low_effort": 1.0,
+    "conscientious": 0.0
+   },
+   {
+    "text": "fresh air feels great",
+    "round": 0,
+    "tone_negative": 0.5,
+    "friendly": 7.0,
+    "about_work": 0.0,
+    "low_effort": 1.0,
+    "conscientious": 0.0
+   },
+   {
+    "text": "the sunset was pink",
+    "round": 0,
+    "tone_negative": 0.0,
+    "friendly": 7.0,
+    "about_work": 0.0,
+    "low_effort": 0.5,
+    "conscientious": 0.0
+   },
+   {
+    "text": "so happy it's warm",
+    "round": 0,
+    "tone_negative": 0.0,
+    "friendly": 8.0,
+    "about_work": 0.0,
+    "low_effort": 1.0,
+    "conscientious": 0.0
+   },
+   {
+    "text": "baked a little cake",
+    "round": 0,
+    "tone_negative": 0.0,
+    "friendly": 8.0,
+    "about_work": 0.0,
+    "low_effort": 0.5,
+    "conscientious": 0.0
+   },
+   {
+    "text": "the garden smells sweet",
+    "round": 0,
+    "tone_negative": 0.0,
+    "friendly": 7.0,
+    "about_work": 0.0,
+    "low_effort": 0.0,
+    "conscientious": 0.0
+   },
+   {
+    "text": "lovely stroll after lunch",
+    "round": 0,
+    "tone_negative": 0.0,
+    "friendly": 7.5,
+    "about_work": 0.0,
+    "low_effort": 0.5,
+    "conscientious": 0.0
+   },
+   {
+    "text": "weekend is almost here",
+    "round": 0,
+    "tone_negative": 1.0,
+    "friendly": 7.0,
+    "about_work": 1.0,
+    "low_effort": 2.5,
+    "conscientious": 3.5
+   },
+   {
+    "text": "fresh tomatoes taste great",
+    "round": 0,
+    "tone_negative": 0.0,
+    "friendly": 6.0,
+    "about_work": 0.0,
+    "low_effort": 4.0,
+    "conscientious": 0.5
+   },
+   {
+    "text": "the stars looked bright",
+    "round": 0,
+    "tone_negative": 0.0,
+    "friendly": 6.5,
+    "about_work": 0.0,
+    "low_effort": 0.0,
+    "conscientious": 0.0
+   },
+   {
+    "text": "had a cheerful cup",
+    "round": 0,
+    "tone_negative": 0.0,
+    "friendly": 8.5,
+    "about_work": 0.0,
+    "low_effort": 0.5,
+    "conscientious": 0.0
+   },
+   {
+    "text": "my soup was hearty",
+    "round": 0,
+    "tone_negative": 0.5,
+    "friendly": 6.5,
+    "about_work": 0.0,
+    "low_effort": 1.5,
+    "conscientious": 0.0
+   },
+   {
+    "text": "loved the fresh wind",
+    "round": 0,
+    "tone_negative": 0.5,
+    "friendly": 8.5,
+    "about_work": 3.0,
+    "low_effort": 2.0,
+    "conscientious": 2.5
+   },
+   {
+    "text": "the bakery smelled amazing",
+    "round": 0,
+    "tone_negative": 0.0,
+    "friendly": 7.0,
+    "about_work": 0.0,
+    "low_effort": 1.0,
+    "conscientious": 0.0
+   },
+   {
+    "text": "had a fun hike",
+    "round": 0,
+    "tone_negative": 0.0,
+    "friendly": 7.5,
+    "about_work": 0.0,
+    "low_effort": 0.5,
+    "conscientious": 0.0
+   },
+   {
+    "text": "my jam was sweet",
+    "round": 0,
+    "tone_negative": 1.0,
+    "friendly": 7.0,
+    "about_work": 0.0,
+    "low_effort": 1.0,
+    "conscientious": 0.0
+   },
+   {
+    "text": "loved that warm light",
+    "round": 0,
+    "tone_negative": 0.0,
+    "friendly": 8.0,
+    "about_work": 0.5,
+    "low_effort": 0.0,
+    "conscientious": 0.0
+   },
+   {
+    "text": "so glad for tea",
+    "round": 0,
+    "tone_negative": 0.5,
+    "friendly": 7.5,
+    "about_work": 0.5,
+    "low_effort": 1.0,
+    "conscientious": 1.0
+   },
+   {
+    "text": "my toast was golden",
+    "round": 0,
+    "tone_negative": 0.0,
+    "friendly": 6.5,
+    "about_work": 0.0,
+    "low_effort": 0.0,
+    "conscientious": 0.0
+   },
+   {
+    "text": "a happy little snack",
+    "round": 0,
+    "tone_negative": 0.0,
+    "friendly": 8.0,
+    "about_work": 0.0,
+    "low_effort": 0.5,
+    "conscientious": 1.0
+   },
+   {
+    "text": "the sun felt warm",
+    "round": 0,
+    "tone_negative": 0.0,
+    "friendly": 7.0,
+    "about_work": 0.0,
+    "low_effort": 0.0,
+    "conscientious": 0.0
+   },
+   {
+    "text": "loved the gentle rain",
+    "round": 0,
+    "tone_negative": 0.0,
+    "friendly": 8.0,
+    "about_work": 0.0,
+    "low_effort": 0.0,
+    "conscientious": 0.0
+   },
+   {
+    "text": "weekend plans look nice",
+    "round": 0,
+    "tone_negative": 0.5,
+    "friendly": 8.0,
+    "about_work": 0.0,
+    "low_effort": 1.5,
+    "conscientious": 3.0
+   },
+   {
+    "text": "fresh cookies smell great",
+    "round": 0,
+    "tone_negative": 0.0,
+    "friendly": 7.5,
+    "about_work": 0.0,
+    "low_effort": 1.5,
+    "conscientious": 0.0
+   },
+   {
+    "text": "my nap was cozy",
+    "round": 0,
+    "tone_negative": 1.0,
+    "friendly": 7.0,
+    "about_work": 0.5,
+    "low_effort": 3.5,
+    "conscientious": 1.5
+   },
+   {
+    "text": "sun is shining today",
+    "round": 0,
+    "tone_negative": 0.0,
+    "friendly": 7.0,
+    "about_work": 0.0,
+    "low_effort": 1.5,
+    "conscientious": 1.5
+   },
+   {
+    "text": "coffee tastes amazing",
+    "round": 0,
+    "tone_negative": 0.0,
+    "friendly": 7.5,
+    "about_work": 0.0,
+    "low_effort": 4.0,
+    "conscientious": 0.0
+   },
+   {
+    "text": "had a lovely morning",
+    "round": 0,
+    "tone_negative": 0.0,
+    "friendly": 8.5,
+    "about_work": 0.0,
+    "low_effort": 0.5,
+    "conscientious": 0.0
+   },
+   {
+    "text": "breeze feels so nice",
+    "round": 0,
+    "tone_negative": 0.5,
+    "friendly": 7.5,
+    "about_work": 0.0,
+    "low_effort": 0.5,
+    "conscientious": 0.0
+   },
+   {
+    "text": "pasta was delicious",
+    "round": 0,
+    "tone_negative": 1.0,
+    "friendly": 6.5,
+    "about_work": 0.0,
+    "low_effort": 0.5,
+    "conscientious": 0.0
+   },
+   {
+    "text": "flowers smell wonderful",
+    "round": 0,
+    "tone_negative": 0.5,
+    "friendly": 7.5,
+    "about_work": 0.0,
+    "low_effort": 5.0,
+    "conscientious": 0.5
+   },
+   {
+    "text": "saw a cute dog",
+    "round": 0,
+    "tone_negative": 0.5,
+    "friendly": 7.5,
+    "about_work": 0.0,
+    "low_effort": 1.0,
+    "conscientious": 2.5
+   },
+   {
+    "text": "summer feels almost here",
+    "round": 0,
+    "tone_negative": 0.5,
+    "friendly": 6.5,
+    "about_work": 0.0,
+    "low_effort": 1.0,
+    "conscientious": 3.0
+   },
+   {
+    "text": "tea is so cozy",
+    "round": 0,
+    "tone_negative": 0.0,
+    "friendly": 8.5,
+    "about_work": 0.0,
+    "low_effort": 0.0,
+    "conscientious": 0.0
+   },
+   {
+    "text": "heard a sweet song",
+    "round": 0,
+    "tone_negative": 0.5,
+    "friendly": 7.5,
+    "about_work": 0.0,
+    "low_effort": 0.5,
+    "conscientious": 2.5
+   },
+   {
+    "text": "smiled at a stranger",
+    "round": 0,
+    "tone_negative": 0.0,
+    "friendly": 8.0,
+    "about_work": 0.0,
+    "low_effort": 1.0,
+    "conscientious": 0.5
+   },
+   {
+    "text": "warm blanket feels great",
+    "round": 0,
+    "tone_negative": 0.0,
+    "friendly": 8.0,
+    "about_work": 0.0,
+    "low_effort": 0.0,
+    "conscientious": 0.0
+   },
+   {
+    "text": "sunset was magical",
+    "round": 0,
+    "tone_negative": 0.0,
+    "friendly": 7.5,
+    "about_work": 0.0,
+    "low_effort": 0.0,
+    "conscientious": 0.0
+   },
+   {
+    "text": "made the house smell nice",
+    "round": 0,
+    "tone_negative": 0.0,
+    "friendly": 7.5,
+    "about_work": 0.0,
+    "low_effort": 3.0,
+    "conscientious": 1.0
+   },
+   {
+    "text": "got a sunny window seat",
+    "round": 0,
+    "tone_negative": 0.0,
+    "friendly": 7.5,
+    "about_work": 0.5,
+    "low_effort": 1.0,
+    "conscientious": 3.0
+   },
+   {
+    "text": "baked a little bread",
+    "round": 0,
+    "tone_negative": 0.0,
+    "friendly": 7.0,
+    "about_work": 0.0,
+    "low_effort": 1.0,
+    "conscientious": 0.0
+   },
+   {
+    "text": "found a tiny frog",
+    "round": 0,
+    "tone_negative": 0.0,
+    "friendly": 7.5,
+    "about_work": 0.5,
+    "low_effort": 0.5,
+    "conscientious": 1.0
+   },
+   {
+    "text": "smelled like fresh cinnamon",
+    "round": 0,
+    "tone_negative": 0.0,
+    "friendly": 6.5,
+    "about_work": 0.0,
+    "low_effort": 0.5,
+    "conscientious": 0.5
+   },
+   {
+    "text": "had a great chat",
+    "round": 0,
+    "tone_negative": 0.0,
+    "friendly": 8.5,
+    "about_work": 2.0,
+    "low_effort": 1.0,
+    "conscientious": 0.0
+   },
+   {
+    "text": "enjoyed a quiet moment",
+    "round": 0,
+    "tone_negative": 0.0,
+    "friendly": 7.0,
+    "about_work": 1.5,
+    "low_effort": 1.5,
+    "conscientious": 1.0
+   },
+   {
+    "text": "drank some sweet lemonade",
+    "round": 0,
+    "tone_negative": 0.5,
+    "friendly": 6.5,
+    "about_work": 0.0,
+    "low_effort": 1.0,
+    "conscientious": 0.0
+   },
+   {
+    "text": "saw a pretty bird",
+    "round": 0,
+    "tone_negative": 0.0,
+    "friendly": 7.0,
+    "about_work": 0.0,
+    "low_effort": 1.0,
+    "conscientious": 0.5
+   },
+   {
+    "text": "felt so refreshed",
+    "round": 0,
+    "tone_negative": 0.0,
+    "friendly": 6.0,
+    "about_work": 2.0,
+    "low_effort": 0.5,
+    "conscientious": 2.5
+   },
+   {
+    "text": "enjoyed the cool air",
+    "round": 0,
+    "tone_negative": 0.0,
+    "friendly": 7.5,
+    "about_work": 0.0,
+    "low_effort": 1.5,
+    "conscientious": 3.0
+   },
+   {
+    "text": "loved the little park",
+    "round": 0,
+    "tone_negative": 0.0,
+    "friendly": 7.5,
+    "about_work": 0.0,
+    "low_effort": 0.0,
+    "conscientious": 0.0
+   },
+   {
+    "text": "heard birds singing",
+    "round": 0,
+    "tone_negative": 0.0,
+    "friendly": 6.0,
+    "about_work": 0.0,
+    "low_effort": 0.0,
+    "conscientious": 0.0
+   },
+   {
+    "text": "ate a warm cookie",
+    "round": 0,
+    "tone_negative": 0.5,
+    "friendly": 7.5,
+    "about_work": 0.0,
+    "low_effort": 1.0,
+    "conscientious": 0.5
+   },
+   {
+    "text": "smiled at a kitten",
+    "round": 0,
+    "tone_negative": 0.0,
+    "friendly": 8.0,
+    "about_work": 0.0,
+    "low_effort": 0.5,
+    "conscientious": 0.0
+   },
+   {
+    "text": "had a lovely picnic",
+    "round": 0,
+    "tone_negative": 0.0,
+    "friendly": 8.5,
+    "about_work": 0.0,
+    "low_effort": 1.0,
+    "conscientious": 0.0
+   },
+   {
+    "text": "saw a rainbow",
+    "round": 0,
+    "tone_negative": 0.0,
+    "friendly": 7.0,
+    "about_work": 0.0,
+    "low_effort": 1.0,
+    "conscientious": 0.0
+   },
+   {
+    "text": "felt cozy inside",
+    "round": 0,
+    "tone_negative": 0.0,
+    "friendly": 7.5,
+    "about_work": 0.0,
+    "low_effort": 1.5,
+    "conscientious": 4.0
+   },
+   {
+    "text": "enjoyed a warm soup",
+    "round": 0,
+    "tone_negative": 0.0,
+    "friendly": 8.5,
+    "about_work": 0.0,
+    "low_effort": 0.0,
+    "conscientious": 0.0
+   },
+   {
+    "text": "got to see clouds",
+    "round": 0,
+    "tone_negative": 0.0,
+    "friendly": 7.0,
+    "about_work": 0.5,
+    "low_effort": 1.5,
+    "conscientious": 3.0
+   },
+   {
+    "text": "bought some nice flowers",
+    "round": 0,
+    "tone_negative": 0.0,
+    "friendly": 6.0,
+    "about_work": 0.0,
+    "low_effort": 0.0,
+    "conscientious": 0.0
+   },
+   {
+    "text": "smiled at the sunshine",
+    "round": 0,
+    "tone_negative": 0.0,
+    "friendly": 8.5,
+    "about_work": 0.0,
+    "low_effort": 0.0,
+    "conscientious": 0.0
+   },
+   {
+    "text": "saw a friendly cat",
+    "round": 0,
+    "tone_negative": 0.0,
+    "friendly": 8.0,
+    "about_work": 0.0,
+    "low_effort": 0.0,
+    "conscientious": 0.0
+   },
+   {
+    "text": "made a cute card",
+    "round": 0,
+    "tone_negative": 0.0,
+    "friendly": 8.0,
+    "about_work": 1.0,
+    "low_effort": 1.0,
+    "conscientious": 3.5
+   },
+   {
+    "text": "enjoyed the light breeze",
+    "round": 0,
+    "tone_negative": 0.0,
+    "friendly": 7.0,
+    "about_work": 0.0,
+    "low_effort": 0.0,
+    "conscientious": 0.0
+   },
+   {
+    "text": "got a warm hug",
+    "round": 0,
+    "tone_negative": 0.0,
+    "friendly": 9.0,
+    "about_work": 0.5,
+    "low_effort": 0.0,
+    "conscientious": 0.5
+   },
+   {
+    "text": "felt really cheerful",
+    "round": 0,
+    "tone_negative": 0.0,
+    "friendly": 7.0,
+    "about_work": 0.5,
+    "low_effort": 1.0,
+    "conscientious": 0.0
+   },
+   {
+    "text": "what a lovely day",
+    "round": 0,
+    "tone_negative": 0.0,
+    "friendly": 7.5,
+    "about_work": 0.0,
+    "low_effort": 1.0,
+    "conscientious": 1.5
+   },
+   {
+    "text": "sun was shining",
+    "round": 0,
+    "tone_negative": 0.5,
+    "friendly": 6.0,
+    "about_work": 0.0,
+    "low_effort": 0.0,
+    "conscientious": 0.0
+   },
+   {
+    "text": "ate some great pasta",
+    "round": 0,
+    "tone_negative": 0.5,
+    "friendly": 7.5,
+    "about_work": 0.0,
+    "low_effort": 2.0,
+    "conscientious": 0.0
+   },
+   {
+    "text": "weekend feels so close",
+    "round": 0,
+    "tone_negative": 1.0,
+    "friendly": 7.0,
+    "about_work": 0.0,
+    "low_effort": 0.5,
+    "conscientious": 0.5
+   },
+   {
+    "text": "loved the breeze",
+    "round": 0,
+    "tone_negative": 0.0,
+    "friendly": 8.0,
+    "about_work": 0.0,
+    "low_effort": 0.0,
+    "conscientious": 0.0
+   },
+   {
+    "text": "pumpkin spice latte day",
+    "round": 0,
+    "tone_negative": 0.0,
+    "friendly": 6.5,
+    "about_work": 0.5,
+    "low_effort": 1.0,
+    "conscientious": 1.5
+   },
+   {
+    "text": "rain made it cozy",
+    "round": 0,
+    "tone_negative": 0.0,
+    "friendly": 7.5,
+    "about_work": 0.5,
+    "low_effort": 0.5,
+    "conscientious": 2.5
+   },
+   {
+    "text": "so happy it's friday",
+    "round": 0,
+    "tone_negative": 0.5,
+    "friendly": 7.0,
+    "about_work": 1.0,
+    "low_effort": 1.5,
+    "conscientious": 0.5
+   },
+   {
+    "text": "tasted fresh warm bread",
+    "round": 0,
+    "tone_negative": 0.0,
+    "friendly": 8.5,
+    "about_work": 0.0,
+    "low_effort": 0.5,
+    "conscientious": 0.0
+   },
+   {
+    "text": "saw a pretty rainbow",
+    "round": 0,
+    "tone_negative": 0.0,
+    "friendly": 8.0,
+    "about_work": 0.0,
+    "low_effort": 1.0,
+    "conscientious": 0.5
+   },
+   {
+    "text": "coffee hit perfectly",
+    "round": 0,
+    "tone_negative": 0.0,
+    "friendly": 6.5,
+    "about_work": 0.0,
+    "low_effort": 0.0,
+    "conscientious": 0.0
+   },
+   {
+    "text": "birds were singing",
+    "round": 0,
+    "tone_negative": 0.0,
+    "friendly": 7.0,
+    "about_work": 0.0,
+    "low_effort": 0.5,
+    "conscientious": 1.5
+   },
+   {
+    "text": "warm sweater weather",
+    "round": 0,
+    "tone_negative": 0.0,
+    "friendly": 7.5,
+    "about_work": 0.0,
+    "low_effort": 0.0,
+    "conscientious": 0.0
+   },
+   {
+    "text": "loved my walk",
+    "round": 0,
+    "tone_negative": 0.5,
+    "friendly": 8.0,
+    "about_work": 0.5,
+    "low_effort": 1.5,
+    "conscientious": 1.5
+   },
+   {
+    "text": "sky looked beautiful",
+    "round": 0,
+    "tone_negative": 0.5,
+    "friendly": 7.0,
+    "about_work": 0.0,
+    "low_effort": 0.5,
+    "conscientious": 0.0
+   },
+   {
+    "text": "had a nice lunch",
+    "round": 0,
+    "tone_negative": 0.5,
+    "friendly": 6.5,
+    "about_work": 0.0,
+    "low_effort": 1.5,
+    "conscientious": 0.5
+   },
+   {
+    "text": "feeling so rested",
+    "round": 0,
+    "tone_negative": 0.0,
+    "friendly": 7.5,
+    "about_work": 1.5,
+    "low_effort": 0.5,
+    "conscientious": 2.5
+   }
+  ]
+ },
+ "passed": {
+  "WD": 105,
+  "OD": 100,
+  "RC": 114,
+  "PL": 96,
+  "WF": 105,
+  "OF": 121
+ },
+ "rounds": {
+  "WD": 1,
+  "OD": 9,
+  "RC": 3,
+  "PL": 8,
+  "WF": 4,
+  "OF": 0
+ }
+}

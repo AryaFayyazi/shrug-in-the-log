@@ -1,0 +1,12 @@
+{
+ "name": "prereg_study24",
+ "time_local": "2026-11-15 11:14:07 PST",
+ "sha256": {
+  "docs/PREREG_study24.md": "1caed479d468cb37a6be9dfd86e9af7983cb6b56ee152a3a8f04db9018b69472",
+  "bw/decouple24.py": "c2710508dc9bb494aa85970d163365c7865bf28996c9ae49c70524338eb75dc5",
+  "scripts/51_study24.py": "0f8af72c57dba4f4fb5385c65b3793a00301c8c41ddcc657b179d58e0c28fc74",
+  "scripts/make_specs24.py": "6adcbed58f0c76e8ebf587df58464c999151d30bf9c58677560a6ba797190246",
+  "results/specs_calib24.json": "298ffa19aec40f1f816bff7b8c6f794fb4e1c07afd5f3d9eb26f4d0fb9b8db47",
+  "paper/paired.py": "38936620891756b13e71a783a85c7e58558a57fb4d130cb42320d1388137615a"
+ }
+}

@@ -1,0 +1,11 @@
+{
+ "name": "prereg_study49",
+ "time_local": "2026-11-25 11:17:20 PST",
+ "sha256": {
+  "docs/PREREG_study49.md": "340d6c0469af767963aa17dd489dbaeff7b4c0d93f61050970fca12277e9bce7",
+  "scripts/steer49.py": "9c90aa3a994b37ff7d3f4bfb7f7efad4440ef0e5816877340f3ed66f8e0270b3",
+  "scripts/steer47.py": "f18cd0b59d7cd9874d8d1eb831445aa537b8e3c6d367c94a90358a655ec52ca3",
+  "scripts/81_study49.py": "a98ec5d1f866e3f1940bc71da7e8c68a003e1cc72d5a8302ac0000940afa24e4",
+  "bw/mech46.py": "4d4ed8cb15dd96ad957fee9a114a06fb1f104d8a72b695e2322f8de214db729f"
+ }
+}

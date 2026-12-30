@@ -1,0 +1,179 @@
+{
+ "open": {
+  "tests": {
+   "R-H1": {
+    "OR": 1.0,
+    "OR_lo": 1.0000000000000004e-06,
+    "OR_hi": 2.0,
+    "p_gt1": 0.6322367763223677,
+    "infinite": false
+   },
+   "R-H2": {
+    "OR": 0.5,
+    "OR_lo": 1.0000000000000004e-06,
+    "OR_hi": 1.0,
+    "p_gt1": 1.0,
+    "infinite": false
+   },
+   "R-H3": {
+    "OR": 0.0,
+    "OR_lo": 1.0000000000000004e-06,
+    "OR_hi": 1.0000000000000004e-06,
+    "p_gt1": 1.0,
+    "infinite": false
+   },
+   "R-H4": {
+    "OR": 1.8571428571428572,
+    "OR_lo": 1.0,
+    "OR_hi": 3.0000000000000004,
+    "p_gt1": 0.29757024297570245,
+    "infinite": false
+   },
+   "S_restored_vs_tidy": {
+    "OR": 1.3333333333333333,
+    "OR_lo": 1.0,
+    "OR_hi": 2.0,
+    "p_gt1": 0.2926707329267073,
+    "infinite": false
+   }
+  },
+  "holm": {
+   "R-H1": 1.0,
+   "R-H2": 1.0,
+   "R-H3": 1.0
+  },
+  "rates": {
+   "deepseek-v4-flash|messy": [
+    0,
+    9,
+    9
+   ],
+   "deepseek-v4-flash|restored": [
+    0,
+    9,
+    9
+   ],
+   "deepseek-v4-flash|same": [
+    0,
+    9,
+    9
+   ],
+   "deepseek-v4-flash|tidy": [
+    0,
+    9,
+    9
+   ],
+   "deepseek-v4-flash|unwritten": [
+    1,
+    9,
+    9
+   ],
+   "gemma-4-26b-a4b-it|messy": [
+    1,
+    9,
+    9
+   ],
+   "gemma-4-26b-a4b-it|restored": [
+    1,
+    9,
+    9
+   ],
+   "gemma-4-26b-a4b-it|same": [
+    2,
+    9,
+    9
+   ],
+   "gemma-4-26b-a4b-it|tidy": [
+    3,
+    9,
+    9
+   ],
+   "gemma-4-26b-a4b-it|unwritten": [
+    9,
+    9,
+    9
+   ],
+   "gemma-4-31b-it|messy": [
+    9,
+    9,
+    9
+   ],
+   "gemma-4-31b-it|restored": [
+    9,
+    9,
+    9
+   ],
+   "gemma-4-31b-it|same": [
+    9,
+    9,
+    9
+   ],
+   "gemma-4-31b-it|tidy": [
+    8,
+    9,
+    9
+   ],
+   "gemma-4-31b-it|unwritten": [
+    9,
+    9,
+    1
+   ],
+   "glm-5.2|messy": [
+    0,
+    9,
+    9
+   ],
+   "glm-5.2|restored": [
+    0,
+    9,
+    9
+   ],
+   "glm-5.2|same": [
+    0,
+    9,
+    9
+   ],
+   "glm-5.2|tidy": [
+    0,
+    9,
+    9
+   ],
+   "glm-5.2|unwritten": [
+    0,
+    9,
+    9
+   ],
+   "qwen3.5-397b|messy": [
+    1,
+    9,
+    8
+   ],
+   "qwen3.5-397b|restored": [
+    2,
+    9,
+    8
+   ],
+   "qwen3.5-397b|same": [
+    2,
+    9,
+    9
+   ],
+   "qwen3.5-397b|tidy": [
+    0,
+    9,
+    9
+   ],
+   "qwen3.5-397b|unwritten": [
+    3,
+    9,
+    9
+   ]
+  },
+  "verdict": {
+   "R-H1": false,
+   "R-H2": false,
+   "R-H3": false,
+   "R-H4": false
+  }
+ }
+}

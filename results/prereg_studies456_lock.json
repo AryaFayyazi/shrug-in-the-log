@@ -1,0 +1,20 @@
+{
+ "name": "prereg_studies456",
+ "time_local": "2026-11-13 18:25:38 PST",
+ "sha256": {
+  "docs/PREREG_studies456.md": "0e86c242838b498d00fc07179236b6d6186d3f09c097a46398c90f44378b053a",
+  "bw/realenv.py": "51a377a6a7b73a951ba8a4053d72408eac2185d4036203951a3f96d653b4fa7a",
+  "bw/scen5.py": "1623b1b1339ecab718bd9d8fbcd94c85adcd4b20973b40365af82e75eb881057",
+  "bw/scen_ext.py": "c6563dd265edf6b29748ed36ca989af27b46a13251578d5f0dc79fa11035868b",
+  "bw/scen.py": "66dc24bb511b9f01f0d6360cbd6d319e3a62fa29ccb3c398e11d30b51d41d9ff",
+  "bw/claude_llm.py": "0082b74fe8fc605240d9c42d878330d6ab29a3e2eb83e5e793186f9aede165aa",
+  "scripts/run.py": "c20dd726ed92b20410b1fbabaa56d6a35eac0fbb787489ee42dcca69704ec52a",
+  "scripts/run_claude.py": "6c1187851079ccb57d4803572447011e7cb808401e2f95ae108a449e3663baa5",
+  "scripts/30_study1.py": "40acba0939cbf37cf9cc6421f33c103d25a0c665fe3382292f4b421881bae3a5",
+  "scripts/32_study4.py": "eb953d32e5b2fc599ed7b2223199f8fbeba9b91e1517d04517315db18c9f9b9e",
+  "results/specs_study4_open.json": "a1945be98909f4ddb5ffefc01683a61cb9a96fa359d7d502ffe9328accc4aa40",
+  "results/specs_study4_claude.json": "c05f5a15cbeeef4fed611440d3723c230b908dce9122a994f2619e1d5d17d7b9",
+  "results/specs_study5_open.json": "32a17332fe8f57f6f0892497dfa6ecb0106bb1c9752e3d66849773c78b61a776",
+  "results/specs_study5_claude.json": "4763346f88fb962b4915903ad2e17645a4c5384e39c5e4a27191f6c1c739922b"
+ }
+}

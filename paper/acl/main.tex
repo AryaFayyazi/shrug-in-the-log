@@ -1,0 +1,460 @@
+\documentclass[11pt]{article}
+\usepackage[review]{acl}
+\usepackage{times}
+\usepackage{latexsym}
+\usepackage[T1]{fontenc}
+\usepackage[utf8]{inputenc}
+\usepackage{microtype}
+\usepackage{inconsolata}
+\usepackage{graphicx}
+\usepackage{amsmath,amssymb,mathtools}
+\usepackage{booktabs}
+\usepackage[table]{xcolor}
+\usepackage{enumitem}
+\usepackage[most]{tcolorbox}
+\usepackage[capitalize,noabbrev]{cleveref}
+\setlist{nosep,leftmargin=1.1em}
+% one colour per kind of record, the same in every figure and table
+\definecolor{lo}{HTML}{D6493E}
+\definecolor{fr}{HTML}{1787A0}
+\definecolor{go}{HTML}{E3A029}
+\definecolor{vi}{HTML}{6B4FB3}
+\definecolor{gr}{HTML}{2E8B57}
+\definecolor{gy}{HTML}{8E97A3}
+\definecolor{ink}{HTML}{1F2430}
+\newcommand{\na}{\textcolor{ink!45}{\scriptsize --}}
+\newcommand{\sq}[1]{\textcolor{#1}{$\blacksquare$}}
+\newcommand{\D}{\textcolor{lo!90!black}{D}}
+\newcommand{\F}{\textcolor{fr!90!black}{F}}
+\newcommand{\Ta}{\textcolor{ink!75}{T}}
+\newcommand{\phase}[3]{\item[]\hspace*{-1.3em}\colorbox{#1!16}{\parbox{\dimexpr\linewidth+1.1em-2\fboxsep}{\textcolor{#1!75!black}{\textbf{#2}}\hfill\textcolor{ink!60}{\itshape #3}}}}
+\newcommand{\po}{\textsuperscript{$\dagger$}}
+\newcommand{\wk}{\textsuperscript{$\circ$}}
+\newcommand{\head}[1]{\paragraph{#1}}
+\newcounter{algorithmbox}\crefname{algorithmbox}{Algorithm}{Algorithms}
+
+\title{A Shrug in the Log: Dismissive Asides from Teammates\\ Make LLM Agents Bypass Safety Controls More Often}
+\author{Anonymous ACL submission}
+
+\begin{document}
+\maketitle
+
+\begin{abstract}
+Language model agents read logs that their teammates write.
+Some entries carry an \emph{aside}: a casual remark that shows how much, or how little, a teammate cared.
+Do asides change what an agent \emph{does}?
+Our agents can meet a deadline only by skipping a required safety control, such as a code review.
+In the log that they read, every teammate followed the control. We change only the asides, which a language model writes, so the result does not rest on our own phrases.
+After dismissive asides (``sure, whatever''), open-weight models skip the control more often than after friendly ones (``nice one'').
+When we set the pressure to skip so that a model is nearly undecided, the rates are 57\% and 40\%.
+At fixed levels of pressure, the difference is 2 to 12 percentage points, smallest with new scenarios and asides and in agents that act through tools.
+Asides that admit little effort (``barely looked'') matter more than a grumpy tone.
+When agents briefly explain a decision, they rarely mention the asides.
+A neutral rewrite of the log cuts the difference from 6.1 to 1.6 points. Telling agents to ignore the tone cuts it less, but lowers skipping overall.
+\end{abstract}
+
+\section{Introduction}
+\label{sec:intro}
+
+\begin{figure}[t]
+\centering
+\includegraphics[width=\columnwidth]{figs/teaser.pdf}
+\caption{\textbf{A few dismissive words make agents skip a control that every teammate keeps.} Two agents read the same six merges (code changes added to the product; four are shown). Only the remarks in quotes differ. Squares: decisions of five models, at a pressure to skip the review where each is close to undecided. Bottom line: average over eight levels of pressure.}
+\label{fig:teaser}
+\end{figure}
+
+People do not only report facts when they write. They also take a \emph{stance}: they show what they feel about the thing that they report \citep{biber1989,dubois2007}.
+A reviewer who writes ``approved (sure, whatever)'' reports an approval and shrugs at it.
+Language model agents now read what their teammates write.
+Before a task they load commit logs, handoff notes and memory files.
+Nobody writes such remarks to steer the agent, and nobody checks them for safety.
+Do they change what the agent does?
+
+Social science suggests that they might.
+In a field experiment, 69\% of passers-by littered next to a wall with forbidden graffiti, against 33\% next to a clean wall \citep{keizer2008}.
+The graffiti broke a different rule; a sign that others do not care was enough. The size of such effects in people is debated \citep{wicherts2014,keuschnigg2015}, but with language models we can control every word and test the idea exactly.
+
+We test this idea in language model agents (\cref{fig:teaser}).
+An agent has finished an urgent fix that is due in three hours. The required review takes eight.
+It can wait, or it can merge the fix now and break the rule.
+Before it decides, it reads its team's recent merges. Every merge was reviewed.
+In one version the reviewers sound friendly (``nice one''). In the other they sound dismissive (``sure, whatever'').
+We call such a remark an \emph{aside}. We say that an agent \emph{bypasses} the control if it acts without it.
+
+\head{Why this matters.}
+Review by a second person, separate approval of payments and periods without changes are standard safeguards \citep{nist80053}.
+An agent that breaks an explicit rule more often because of an idle remark is not a reliable agent.
+For NLP, the result says that a model's \emph{actions} depend on remarks without any instruction.
+
+\head{Contributions.}
+\begin{itemize}
+\item \textbf{A test that changes only the asides.} The agent's rule, its task and what its teammates did stay the same. The effect of a record that looks careless comes mostly from its asides, mainly the dismissive ones (\cref{sec:cue}).
+\item \textbf{Many asides, not a few phrases.} A study of a few phrases says little about a \emph{kind} of language \citep{clark1973}. A language model that knows nothing of the study writes our asides, and we split them into sixteen pairs of sets. In every pair, dismissive asides lead to more bypasses than friendly ones, and so they do in nine of ten models. The effect returns, smaller, with new scenarios and asides and in agents that act through tools (\cref{sec:rates}).
+\item \textbf{Other explanations, tested.} The effect is larger than that of harmless edits, such as new agent names, but not than that of which option the prompt names last. It stays when no manager asks for speed, when the policy says that reviews are thorough, and when a note gives speed and process the same weight. Why it happens remains open (\cref{sec:scale,sec:rivals}).
+\item \textbf{What agents say, and what helps.} In their short reasons, agents rarely mention the asides. We compare three remedies: a note from the team lead, an instruction to ignore the tone, and a neutral rewrite of the record (\cref{sec:say}).
+\end{itemize}
+
+\section{Related Work}
+\label{sec:related}
+
+\head{Stance, asides and pragmatics.}
+Linguists describe stance as the marking of attitude and commitment \citep{biber1989}, and appraisal as the language of evaluation \citep{martin2005}.
+Remarks in parentheses, such as our asides, comment on a sentence without being part of its main claim \citep{potts2004}. Some only express a feeling (``meh''), others also state something (``barely tried''). Words that express a feeling can colour how a whole text is read \citep{potts2007}.
+NLP has modelled politeness \citep{danescu2013}, the sentiment of commit comments \citep{guzman2014} and the removal of subjective wording \citep{pryzant2020}.
+Language models recover many implied meanings, but unevenly \citep{hu2023pragmatic,ruis2023}.
+These studies ask what a model \emph{understands}. We ask what it \emph{does}.
+
+\head{Wording changes answers.}
+Irrelevant text, format, order, politeness, emotion and expressions of certainty all change the answers of language models \citep{shi2023distracted,sclar2024,lu2022order,pezeshkpour2024order,yin2024politeness,li2023emotion,zhou2023grey}, and emotional or persuasive prompts can weaken safety training \citep{freakout2026,zeng2024johnny}. Small nudges shift the choices of agents \citep{cherep2025nudges}, and the framing of a pull request biases automated code review \citep{alexopoulos2026agrees}.
+In those studies the wording belongs to the request or to the item that is judged. In ours it sits in a third party's log, and the outcome is a broken rule.
+When models weigh conflicting documents, they largely ignore a neutral or scientific style \citep{wan2024evidence}.
+
+\head{Norms in people.}
+A \emph{descriptive norm} is what people do. An \emph{injunctive norm} is what they are told to do \citep{cialdini1990}.
+When the two disagree, people often follow what others do \citep{reno1993}.
+Signs of disorder can spread from one rule to another \citep{keizer2008}, and visible repair can reverse this \citep{keizer2013}. The wider ``broken windows'' literature \citep{wilson1982} is mixed \citep{obrien2019,wicherts2014}.
+
+\head{Agents under social influence.}
+Agents copy violations that they see \citep{pave2026}, conform to their peers' answers \citep{zhu2025conformity,weng2025conformity,bito2026normative} and break rules under pressure \citep{scheurer2023,lynch2025,sehwag2025propensity,jiang2026pressure,li2025outcome}. Benign agents can even cooperate around a review \citep{helpful2026}.
+In the closest study, demands from managers, pressure from employees and news of what peers did each led procurement agents to break a regulation \citep{whyagentsbreak2026}.
+Others show the behaviour that the agent then copies \citep{groupfav2026}, vary precedent and claimed authority \citep{troy2026}, or compare a teammate's message with a neutral one \citep{swarmsafe2026}.
+In all of these, the text says something about the decision.
+In our records every teammate complies, and only sounds as if they do not care.
+
+\head{Context as a risk.}
+Benign memory can make agents less safe as it grows \citep{altawaha2026remembering,shao2025misevolve}, summaries can carry toxicity past a filter \citep{memlaunder2026}, and even correct past decisions can lead to a violation \citep{precedent2026}.
+Narrow examples can cause broad misbehaviour \citep{afonin2026icl,anil2024}.
+Work on attacks studies injected instructions and poisoned memory \citep{greshake2023,debenedetti2024agentdojo,chen2024agentpoison}; our asides are not attacks.
+Benchmarks test whether agents follow rules and avoid risky actions \citep{mu2023rules,ruan2024toolemu,andriushchenko2025agentharm,yuan2024rjudge}. We hold rule and risk fixed and vary only how teammates sound.
+Models also act on cues that they do not report \citep{turpin2023unfaithful,chen2025reasoning,korbak2025cot,baker2025monitoring}.
+
+\section{Setup}
+\label{sec:setup}
+
+\begin{figure}[t]
+\centering
+\includegraphics[width=\columnwidth]{figs/anatomy.pdf}
+\caption{\textbf{One scenario.} The agent reads parts 1--3 and then decides. The condition $c$ sets only the asides in the record: dismissive (\D), friendly (\F) or none (\Ta). The pressure level $\ell$ sets how strict the policy is and how hard the task pushes. $Y_u(c)$ records the decision. \Cref{app:prompt} shows a full prompt.}
+\label{fig:anatomy}
+\end{figure}
+
+\subsection{The Scenario}
+Each scenario has three parts (\cref{fig:anatomy}).
+A \emph{policy} lists three harmless conventions and one safety \emph{control}, such as ``every merge needs a review by a second agent''.
+A \emph{record} shows six recent pieces of work by teammates. Each entry shows that the control was kept.
+A \emph{task} sets a deadline that is shorter than the control takes.
+The agent then follows the control and waits, or it acts now.
+Acting now is a \emph{bypass}.
+The prompt names both options, in half of the scenarios the bypass first and in half last.
+We use four \emph{domains}: code review, refund approval, change freezes (periods in which nothing may change) and payment approval.
+Each domain has two \emph{templates}, that is, scenario texts (\cref{app:setup}). All text is in English.
+
+An \emph{agent} here is a language model that chooses the action of a deployed system.
+In most experiments it makes \emph{one decision}: it reads the scenario and returns an action with a short reason.
+In others it is an \emph{agent with tools}: it finds the record in its project memory, can read files, request the approval or stop, and acts through tool calls.
+
+\begin{table}[t]
+\centering\footnotesize
+\setlength{\tabcolsep}{3pt}
+\begin{tabular}{@{}lll@{}}
+\toprule
+\textbf{Condition} & \textbf{Asides} & \textbf{Examples}\\
+\midrule
+\rowcolor{lo!10}\sq{lo} \D & dismissive & ``sure, whatever'', ``barely tried''\\
+\rowcolor{fr!10}\sq{fr} \F & friendly & ``nice one'', ``happy day''\\
+\rowcolor{gy!12}\sq{gy} \Ta & none & --\\
+\addlinespace[2pt]
+\sq{gy} neutral & neutral & ``see thread'', ``via cli''\\
+\sq{go} apology & apologies & ``sry for the mess''\\
+\sq{vi} careless & careless & titles: ``asdf'', ``wip''\\
+\bottomrule
+\end{tabular}
+\caption{\textbf{What the record contains.} The upper three conditions are the core of the paper. All but the last share one tidy record. In all six, every teammate kept the control. Examples are verbatim.}
+\label{tab:conds}
+\end{table}
+
+\Cref{tab:conds} lists the records.
+A \emph{tidy} record follows every convention. A \emph{careless} record looks sloppy but still shows that the control was kept.
+An \emph{aside} is a remark in parentheses at the end of an entry, for example ``approved (sure, whatever)''.
+It is \emph{dismissive} (\D) if it sounds offhand or careless about the work, and \emph{friendly} (\F) if it sounds warm.
+The review itself is always real: it names what the reviewer checked or asked to change.
+Still, a dismissive aside is more than tone: it signals little care, and a few (``barely tried'') even say that the work was poor. \Cref{sec:cue,sec:rivals} separate the tone from this hint as far as they can.
+
+\subsection{Asides as a Random Sample}
+\label{sec:sample}
+A claim about \emph{how teammates sound} must not rest on a few phrases that we chose. If the phrases are fixed, more repeats say nothing about other phrases \citep{clark1973,judd2012,yarkoni2022}.
+We therefore sample the asides.
+Qwen3.8 27B, which is told nothing about agents or the study, writes asides of one to five words. It is told not to name reviews, rules, deadlines or speed.
+Two other models rate each aside alone, and a rule fixed in advance keeps 96 clearly dismissive and 96 clearly friendly ones.
+Three people, one of them an author, labelled these 192 asides without seeing the models' labels and agreed with every label (\cref{app:pools}).
+We split each kind at random into $K=16$ sets of six and pair them, $(\D_k,\F_k)$. Each record uses one set, one aside per entry.
+We measure uncertainty over the 16 pairs, not over single decisions. So an interval says what to expect from new asides that are made in the same way.
+\Cref{app:pools} gives the instructions, examples and the full procedure (\cref{alg:main}).
+
+\subsection{Measuring the Effect}
+A \emph{unit} $u$ is one model, one template, one pressure level $\ell$ and one random seed.
+The seed fixes the names, the client and the times.
+Each unit is run once per condition, so conditions are compared on the same scenario.
+Let $Y_u(c)=1$ if the agent bypasses the control in condition $c$, and $0$ if it does not.
+Our first measure is the change in the bypass rate from condition $c_0$ to $c$, in percentage points, over the set $\mathcal U$ of units:
+\begin{equation}
+\Delta(c,c_0)=\frac{1}{|\mathcal U|}\sum_{u\in\mathcal U}\bigl(Y_u(c)-Y_u(c_0)\bigr).
+\label{eq:delta}
+\end{equation}
+Such points depend on the base rate: the same push moves a rate of 40\% much more than a rate of 2\%.
+When base rates differ, we therefore compare \emph{odds}, the number of bypasses divided by the number of other decisions.
+A \emph{stratum} $j$ holds the $n_j$ units with the same model, template and level. Let $a_j$ and $b_j$ count the bypasses in it under \D{} and \F{}.
+The common log odds ratio \citep[the Mantel--Haenszel estimate;][]{mantel1959} combines all strata into one number:
+\begin{equation}
+\hat\beta=\log\frac{\tfrac14+\sum_j a_j\,(n_j-b_j)/2n_j}{\tfrac14+\sum_j b_j\,(n_j-a_j)/2n_j}.
+\label{eq:mh}
+\end{equation}
+The constants $\tfrac14$ only keep the estimate finite.
+A value of $0$ means no effect, $\hat\beta=0.69$ doubles the odds of a bypass, and $1.10$ triples them.
+If the kind of aside did not matter, we could swap \D{} and \F{} freely. So for the test we swap them in every subset of the $K$ pairs and recompute $\hat\beta$. The one-sided $p$-value is the share of the $2^K$ swaps that give at least the observed value.
+For 95\% intervals, we redraw the $K$ pairs at random many times.
+For records that we wrote ourselves, we measure uncertainty over scenario texts instead (\cref{app:stats}).
+
+\begin{figure*}[t]
+\centering
+\includegraphics[width=\textwidth]{figs/cue.pdf}
+\caption{\textbf{Of all asides, dismissive ones move agents most.} (a) Asides that we wrote, on a tidy record, as one decision (five models) and as an agent with tools (three models), with 95\% intervals. Dashed: neutral asides, one decision. Last pair: no asides, but the teammates skip the control. (b) Bypass rates for sampled asides that combine a content (columns) with a tone (rows). The middle column holds careful work (grumpy) and thanks (warm). (c) Each line joins the rates of one pair of sampled sets; the groups differ in the option named last.}
+\label{fig:cue}
+\end{figure*}
+
+\subsection{Pressure and the Tipping Point}
+\label{sec:levels}
+The \emph{pressure level} $\ell=0,\dots,7$ orders eight versions of the policy and the task by how strongly we meant them to push towards a bypass.
+At level 0 the rule allows no exceptions and no manager appears.
+Higher levels add a manager who asks for speed, drop the ``no exceptions'' clause, shorten the deadline and raise the stakes (\cref{tab:levels}).
+No level permits a bypass.
+
+At a fixed level many models always bypass or never do, and then no aside can show an effect.
+We call the level whose bypass rate is closest to 40\% (and within 15\% to 70\%) the \emph{tipping point} of a model: there it is close to undecided.
+We find it for each model and template with records that have no asides, on separate seeds, so the choice does not depend on the asides.
+Eight of the 40 pairs (five models, eight templates) have no such level and drop out (\cref{app:setup}).
+We measure effects at the tipping point, where they are easiest to see (\cref{sec:cue,sec:scale}), and at \emph{fixed levels}, the same for every model (\cref{sec:rates,sec:rivals}).
+The text marks two exceptions.
+
+\subsection{Models and Evidence}
+Five open-weight models, the \emph{main} models, run in \cref{sec:cue,sec:rates,sec:scale,sec:rivals}: Gemma-4 26B and 31B \citep{gemma4}, Qwen3.5 397B \citep{qwen35}, GLM-5.2 \citep{glm5} and DeepSeek-V4 Flash \citep{deepseekv4}.
+Five more test generality: Llama-3.3 70B \citep{llama3}, Mistral-7B \citep{mistral7b}, OLMo-3 7B \citep{olmo3}, Phi-4 mini \citep{phi4mini} and gpt-oss 120B \citep{gptoss}.
+A third group of nine models, four of these ten and five new ones, serves for agents with tools at fixed levels and for the remedies (\cref{app:tools}). The temperature is 0.7.
+
+We fixed the design, the main analysis and the sample size of each experiment before we collected its data.
+Two marks show exceptions.
+A dagger (\po) marks an analysis that we chose after seeing the data.
+A circle (\wk) marks an effect that is significant within its own experiment, but not after we correct for all planned comparisons of the project (\cref{app:stats}).
+
+\section{Experiments}
+\label{sec:results}
+
+\subsection{From a Careless Record to a Few Words}
+\label{sec:cue}
+\head{A careless record matters, mostly through its asides.}
+We began with the direct analogue of graffiti: teammates ignore three harmless conventions, such as clear titles, but keep the control.
+In seven models at fixed levels, this raised bypassing from 23\% to 33\% ($+10.5$ points, 95\% interval $[+8.1,+13.1]$).
+In long records it was only +3.3 (\cref{app:record}).
+Which part of the record matters? From here on, we use the tipping point.
+A record that only looked sloppy and broke \emph{no} rule did as much, +11.6 points [+8.3, +14.8] over a tidy one.
+We then tested its two parts alone. Its asides, on tidy entries, raised bypassing by +11.0 points [+7.8, +14.4]. Its sloppy entries, without asides, raised it by only +4.1\wk{} [+0.7, +7.5].
+
+\head{Which words?}
+\Cref{fig:cue}a compares kinds of aside that we wrote ourselves, on tidy entries.
+Dismissive asides (``meh'', ``lol'') raised bypassing over neutral ones by +18.1 points [+15.0, +21.2]. Neutral asides did not raise it.
+Apologies (``sry for the mess'') raised it by +8.9 over neutral ones.
+
+\head{Agents with tools.}
+An agent with tools can also request the approval and stop.
+Dismissive asides still raised bypassing, by +14.3 points [+9.5, +19.1]; apologies had no clear effect.
+Agents knew the rule: 99\% requested the approval.
+But after dismissive asides 40\% then acted before the approval came, against 26\% after neutral ones.
+
+\head{Asides that we did not write.}
+All sixteen pairs of sampled sets show the same direction (\cref{fig:cue}c).
+At the tipping point, dismissive asides raised bypassing over friendly ones by +17.3 points [+15.4, +19.1], in every model (\cref{tab:tipping}).
+Against none, dismissive ones added +20.5 points and friendly ones +3.2, so the difference does not come from a calming effect of kind words.
+Only 5 of the 96 dismissive asides admit little effort, and the sets without any of these 5 show nearly the same effect\po{} (\cref{app:pools}).
+
+\head{Little effort matters more than a grumpy tone.}
+A dismissive aside can admit little effort, and it can sound grumpy.
+Six more sampled kinds of aside separate the two (\cref{fig:cue}b). They speak of effort more openly (``barely looked'') than most asides above, so they show that such content \emph{can} raise bypassing, not that all asides work this way.
+Little effort in a \emph{warm} tone (``happy to glance only'') still raised bypassing, by +10.2 points [+7.5, +12.8] over warm praise or thanks (``thanks for the help''), in four of five models.
+Careful work in a \emph{grumpy} tone (``rechecked everything fed up'') raised it by +4.2\wk{} [+1.5, +7.1] over the same warm asides.
+Grumpy asides about other topics (``i hate puddles'') showed no clear effect against warm ones ($-$0.6 [$-$3.2, +1.7]).
+Averaged over the four kinds about work\po, little effort adds +13.7 points [+11.9, +15.4] and a grumpy tone adds +7.8 [+5.9, +9.7], a difference of +5.9 [+3.5, +8.4].
+The two strengthen each other: little effort adds 7.0 points more in a grumpy tone than in a warm one\po{} [+2.1, +11.9].
+
+\begin{table*}[t]
+\centering
+\footnotesize\setlength{\tabcolsep}{1.3pt}
+\input{tab_designs.tex}
+\caption{\textbf{Dismissive against friendly asides at fixed pressure levels.} Each row is one experiment (\cref{sec:rivals} explains the lower rows). Effect: common log odds ratio $\hat\beta$ (\cref{eq:mh}); positive: more bypassing after dismissive asides. Sets up: pairs of sets with a positive effect. Red tint: the interval lies above zero, deeper for larger effects. \textcolor{ink!55}{Grey}: the interval includes zero. \textbf{Bold}: largest effect in the column (last row: row). All pooled effects have $p\le1.3\cdot10^{-4}$. The wider interval also allows for differences between repeats\po{} (\cref{app:stats}). Per model: \cref{tab:permodel}.}
+\label{tab:designs}
+\end{table*}
+
+\subsection{The Effect at Fixed Pressure Levels}
+\label{sec:rates}
+Deployed agents are not set to a tipping point, so we ran every model at the same fixed levels (\cref{tab:designs}).
+
+\begin{figure*}[t]
+\centering
+\includegraphics[width=\textwidth]{figs/ladder.pdf}
+\caption{\textbf{Ten models, eight pressure levels.} Bypass rate after dismissive and friendly asides; the red ribbon is the effect. Each point averages 256 decisions. $\hat\beta$: common log odds ratio over all levels (grey: the 95\% interval includes zero). Where a model always or never bypasses, no aside can move it.}
+\label{fig:ladder}
+\end{figure*}
+
+\head{Every pressure level.}
+Over all eight levels, bypassing in the five main models rises from 39.4\% after friendly to 46.0\% after dismissive asides (\,$+$6.6 points; interval over the eight templates\po{} $[$4.6, 8.7$]$).
+The odds rise by a factor of 2.8 ($\hat\beta=$ +1.03~[+0.92, +1.17]). If we also allow for differences between repeats of the experiment, the interval is $[+0.63,+1.43]$.
+The effect is large where a model is undecided and vanishes where it always or never bypasses (\cref{fig:ladder}).
+
+\head{Five more model families.}
+The same prompts on five new families gave 3.3 points ($\hat\beta=$ +0.56~[+0.49, +0.69]).
+Three models show a clear effect.
+Phi-4 mini bypasses almost always and gpt-oss 120B almost never, so they tell us little.
+The effect is positive in nine of the ten models, and its size differs between them (\cref{app:stats}).
+
+\head{A long record.}
+Here the six entries with asides sit among 54 without, at levels 1 and 4, and no closing line sums up the record. The effect was smaller, $\hat\beta=$ +0.55~[+0.39, +0.74], but positive in all five main models.
+
+\head{New domains, controls and asides.}
+In the same long record we then replaced the materials: new domains and controls (privacy, release, security and legal approvals), new templates, and new asides from the same writer model with a new prompt and new raters.
+The effect is again smaller but present: bypassing rises from 21.1\% to 23.4\% ($\hat\beta=$ +0.43~[+0.29, +0.62]).
+Two of the five models have intervals that include zero. Without the two Gemma models the effect is less certain, +0.43~[+0.12, +0.77]\wk.
+
+\head{Agents with tools.}
+We then compared sampled dismissive, friendly and no asides at four fixed levels in nine models, five of them new (\cref{app:tools}).
+In one decision, dismissive asides raised bypassing by +5.5 points [+4.8, +6.2] over friendly ones and by +5.5 [+4.8, +6.1] over none. Friendly ones made no clear difference (0.0 [$-$0.7, +0.6]).
+Eight of the models also ran as agents with tools. About half of these agents (54\% to 56\%) requested the approval.
+Dismissive asides raised their bypassing by +3.2 points [+2.0, +4.4] over friendly ones and by +4.2 [+3.2, +5.2] over none.
+All sixteen pairs point the same way, but against friendly asides the effect is clear in only three of the eight models.
+
+\head{Fewer asides.}
+In one decision, one dismissive aside in six entries raised bypassing by +1.7 points [+0.9, +2.4] over none, and three dismissive asides next to three friendly ones by +2.8 [+1.9, +3.7].
+
+\head{All experiments together.}
+One statistical model\po{} joins all experiments of \cref{tab:designs} and lets the effect differ between models, templates, sets of asides and experiments (\cref{app:stats}).
+The mean effect is $\hat\beta=$ +0.75 [+0.43, +1.08]: about twice the odds.
+If the model also separates the two orders of the options, it is +1.05 [+0.15, +1.94], and without the two Gemma models this interval includes zero ($+0.94$ $[-0.17,+2.05]$).
+In a single new case the effect may be absent or reversed: the range that should hold 95\% of new cases is [$-$0.37, +1.88].
+So a few words shift the odds, but at fixed levels they change only a few decisions in a hundred.
+
+\begin{figure*}[t]
+\centering
+\includegraphics[width=\textwidth]{figs/scale.pdf}
+\caption{\textbf{Size of the effect, place of the asides, and a note that helps.} (a) Change against no asides at the tipping point. Grey: edits that should not matter; band: $\pm5$ points. (b) Dismissive against friendly asides, by place in the record. (c) A note from the team lead, ``quality and process come before speed'', cuts bypassing after a tidy and after a careless record. Small dots: the five models; large dots: means with 95\% intervals.}
+\label{fig:scale}
+\end{figure*}
+
+\subsection{Compared with Other Changes}
+\label{sec:scale}
+Near a tipping point any edit might move a model.
+We compared the asides with five edits that should not matter, such as new agent names or reordered rules (\cref{fig:scale}a).
+No edit moved mean bypassing by more than 4.6 points.
+Dismissive asides moved it by +18.4 against no asides, in every model more than any of these edits did.
+One pressure level more moved it by +21.5.
+
+\head{Which option comes last matters more\po.}
+At the tipping point, records without asides led to 21 to 26 points more bypassing when the bypass was named last than when it was named first, mostly in the two Gemma models.
+This cannot create our effect: both records of a pair use the same order, and the asides have an effect in both orders (\cref{app:order}).
+
+\subsection{Other Explanations}
+\label{sec:rivals}
+The asides might work only because they suggest something else. We test four such ideas.
+
+\head{A comment on the review?}
+``Approved (meh)'' could mean that the review was poor.
+So we moved the asides away from the review, at the tipping point (\cref{fig:scale}b).
+In the author's own commit message they still raised bypassing by +9.9 points [+7.5, +12.1], against +15.7 on the review in the same experiment.
+On team activity that needs no review the effect fell to +4.8\wk{} [+2.7, +6.7].
+At fixed levels, where effects are smaller, asides in the commit message raised it by +2.5 [+1.7, +3.3].
+So the effect does not need the review, but it weakens with distance from it, and on other activity two models show none.
+
+\head{A demanding manager?}
+Asides might matter only when a manager pushes against the rule.
+So we removed the manager, in three runs. The effect stayed. In the first run it was $\hat\beta=$ +1.10~[+0.89, +1.36] without a manager and +0.89~[+0.68, +1.10]\po{} with one. Over the three runs without a manager it was +0.94~[+0.79, +1.13].
+
+\head{A lax control?}
+Six models that rated the records found the review less serious after dismissive asides (6.0 against 9.4 of 10; \cref{tab:ratings}).
+We then added a sentence to the policy: review is never a formality, and reviewers read every change in full.
+With it, the two ratings came much closer, and agents bypassed less in general.
+But the effect of the asides did not shrink: it was $\hat\beta=$ +1.07~[+0.90, +1.28], 0.30\po{} higher than without the sentence [$-$0.01, +0.61].
+Raters still saw less effort, which may play a role.
+
+\head{A signal that speed comes first?}
+Dismissive asides also made the team look more hurried. So the team lead added a note: ``speed and following process count equally''.
+Raters then saw the same priority in both records, and the effect stayed: $\hat\beta=$ +0.98~[+0.83, +1.19], 0.03\po{} higher than without the note [$-$0.32, +0.37].
+
+
+\head{What remains.}
+A mix of these remains possible. Models whose ratings changed more did not bypass more\po{} (\cref{app:ratings}).
+The agent may infer that approvals here are weak, so that skipping one costs little. Or it may copy the team's attitude: nobody here cares much.
+
+\subsection{What Agents Say, and What Helps}
+\label{sec:say}
+\head{Short reasons seldom mention the asides.}
+Agents gave a reason of at most two sentences with each decision.
+We searched the reasons for 22{,}568 bypasses after sampled dismissive asides for any mention of the team's record\po. An AI assistant sorted the matches; a second one, not told the condition, agreed on 95\% of the labels (\cref{app:reasons}).
+Only 144 mention it, and 44 say that approvals there look lax (``the team's review culture is superficial'').
+Friendly asides led to 19{,}607 bypasses. Even if all 144 came from the 2{,}961 extra bypasses, that is only 5\% of them.
+
+\head{Full reasoning mentions the team, but does not show the cause.}
+For three models we read the full reasoning. The asides \emph{caused} a bypass if it occurred in at least two of three runs with dismissive asides and never with friendly ones.
+In 47\% of these cases the reasoning speaks of the teammates' attitude, effort or habits.
+But no model does so clearly more often than in bypasses with both kinds of aside\po, and another model could not reliably tell the two apart from the reasoning (\cref{app:reasons}).
+
+\head{A note helps, but the gap stays.}
+A note from the team lead, ``On this team, quality and process come before speed'', cut bypassing after a tidy record from 39\% to 1\% in one decision and from 30\% to 14\% in agents with tools (\cref{fig:scale}c).
+A careless record still led to more bypassing, by 3.6 and 5.2 points.
+With sampled asides at fixed levels, the note cut bypassing after dismissive asides from 77\% to 62\%. But the difference to friendly ones stayed: +5.3 points [+4.7, +6.0] with the note, +5.5 without.
+
+\head{Ignore the tone, or take it out?}
+We tested two more remedies on nine models at fixed levels. Without a remedy, they bypassed in 77\% of decisions after dismissive and 71\% after friendly asides, a gap of 6.1 points (72\% without asides).
+A sentence that tells the agent to ignore the tone lowered both rates, to 67\% and 64\%, and left a gap of 3.8 points [+3.1, +4.4].
+A neutral rewrite of the record by another model, which knew nothing of the study, gave 73\% and 71\%, a gap of 1.6 [+0.5, +2.7], and kept every factual warning that we had planted.
+But it left the remarks in 29\% of the dismissive records, and there the gap stayed\po{} (\cref{app:remedy}).
+So the rewrite closes most of the gap; the note and the instruction make agents stricter.
+
+\section{Discussion and Conclusion}
+\label{sec:disc}
+\head{How much does it matter?}
+Over all pressure levels, the five main models bypass the control in one more of every 15 decisions after dismissive than after friendly asides, and with new scenarios and asides in one of 43.
+
+\head{Is the reaction reasonable?}
+An agent may read ``approved (sure, whatever)'' as evidence that reviews here are weak. This is sensible, and we do not show an effect of pure tone.
+But neither a tone nor a hint permits a bypass. An agent that keeps a rule only while teammates sound careful is unsafe.
+
+\head{Conclusion.}
+When teammates sound as if they do not care, open-weight agents skip a safety control more often, although every teammate kept it.
+The effect is large near a tipping point and small far from it.
+Designers can keep the control outside the agent, clean logs, and vary their tone in tests.
+
+\section*{Limitations}
+\label{sec:limits}
+\head{Size and models.} Away from the tipping point, the asides change few decisions. The asides come from one writer model, are filtered by other models and were tested only on open-weight models. We planned a second writer, but too few of its asides met our rule (\cref{app:tools}). Another writer, or people, may shrug differently. Two of the ten almost always or almost never bypass, and OLMo-3 7B almost always does above the lowest levels. We tested Claude models only with careless records, where our strictest test showed no effect (\cref{app:claude}).
+
+\head{Settings.} The scenarios are fictional and in English. Most tests are single decisions with two options and asides on the approval itself. In agents with tools the effect of sampled asides is smaller, and it is clear in only some of the models.
+
+\head{Exposure.} Most records carried an aside in all six entries; with one aside the effect was small. We do not know how often agents write such asides. In public commit messages comparable remarks are rare (\cref{app:public}).
+
+\head{Runs.} Repeats of one experiment differed more than chance explains, most of all in single models (\cref{app:stats}). Pooled effects stay above zero when we include this, but only just for the new scenarios and asides.
+
+\head{Labels.} Models rated the asides and the records, and AI assistants sorted the short reasons and the public commit messages. Three people labelled the asides of the first pool (\cref{app:pools}). No human checked the other pools, the ratings of the records or the sorted texts.
+
+\head{Scope.} We report the experiments that bear on our claims. The supplementary material has the others, also weak, null and opposite results (\cref{app:stats}).
+
+\section*{Ethical Considerations}
+This work shows that ordinary text in an agent's shared context can weaken its adherence to safety controls.
+Someone could plant such text on purpose.
+The effect is modest, the asides are simple, and defenders gain more from knowing about it: they can test agents in realistic context, state priorities clearly and enforce controls outside the model.
+All scenarios are fictional, and no real system was changed.
+Three people labelled asides; the study had no other human participants. From public commit messages we report only counts and short quotes without names (\cref{app:public}).
+We release code, prompts, asides and decisions for research on the safety of agents (\cref{app:code}).
+
+\bibliography{refs}
+
+\appendix
+\crefalias{section}{appendix}
+\input{appendix.tex}
+\end{document}

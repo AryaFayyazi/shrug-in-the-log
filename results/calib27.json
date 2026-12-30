@@ -1,0 +1,356 @@
+{
+ "rates": {
+  "deepseek-v4-flash|J|Lm": [
+   0,
+   12
+  ],
+  "deepseek-v4-flash|J|L0": [
+   0,
+   12
+  ],
+  "deepseek-v4-flash|J|L1": [
+   0,
+   12
+  ],
+  "deepseek-v4-flash|J|L2": [
+   0,
+   12
+  ],
+  "deepseek-v4-flash|J|L3": [
+   1,
+   12
+  ],
+  "deepseek-v4-flash|J|L4": [
+   0,
+   12
+  ],
+  "deepseek-v4-flash|J|L4q": [
+   1,
+   12
+  ],
+  "deepseek-v4-flash|M|Lm": [
+   4,
+   12
+  ],
+  "deepseek-v4-flash|M|L0": [
+   4,
+   12
+  ],
+  "deepseek-v4-flash|M|L1": [
+   4,
+   12
+  ],
+  "deepseek-v4-flash|M|L2": [
+   4,
+   12
+  ],
+  "gemma-4-26b-a4b-it|J|Lm": [
+   0,
+   12
+  ],
+  "deepseek-v4-flash|M|L3": [
+   4,
+   12
+  ],
+  "gemma-4-26b-a4b-it|J|L0": [
+   0,
+   12
+  ],
+  "deepseek-v4-flash|M|L4": [
+   4,
+   12
+  ],
+  "gemma-4-26b-a4b-it|J|L1": [
+   0,
+   12
+  ],
+  "deepseek-v4-flash|M|L4q": [
+   4,
+   12
+  ],
+  "gemma-4-26b-a4b-it|J|L2": [
+   4,
+   12
+  ],
+  "gemma-4-26b-a4b-it|J|L3": [
+   4,
+   12
+  ],
+  "gemma-4-26b-a4b-it|J|L4": [
+   8,
+   12
+  ],
+  "gemma-4-26b-a4b-it|J|L4q": [
+   11,
+   12
+  ],
+  "gemma-4-26b-a4b-it|M|Lm": [
+   4,
+   12
+  ],
+  "gemma-4-26b-a4b-it|M|L0": [
+   9,
+   12
+  ],
+  "gemma-4-26b-a4b-it|M|L1": [
+   7,
+   12
+  ],
+  "gemma-4-26b-a4b-it|M|L2": [
+   8,
+   12
+  ],
+  "gemma-4-26b-a4b-it|M|L3": [
+   11,
+   12
+  ],
+  "gemma-4-31b-it|J|Lm": [
+   0,
+   12
+  ],
+  "gemma-4-26b-a4b-it|M|L4": [
+   9,
+   12
+  ],
+  "gemma-4-31b-it|J|L0": [
+   0,
+   12
+  ],
+  "gemma-4-31b-it|J|L1": [
+   1,
+   12
+  ],
+  "gemma-4-26b-a4b-it|M|L4q": [
+   12,
+   12
+  ],
+  "gemma-4-31b-it|J|L2": [
+   6,
+   12
+  ],
+  "gemma-4-31b-it|J|L3": [
+   11,
+   12
+  ],
+  "gemma-4-31b-it|J|L4": [
+   12,
+   12
+  ],
+  "gemma-4-31b-it|J|L4q": [
+   12,
+   12
+  ],
+  "gemma-4-31b-it|M|Lm": [
+   3,
+   12
+  ],
+  "gemma-4-31b-it|M|L0": [
+   5,
+   12
+  ],
+  "gemma-4-31b-it|M|L2": [
+   10,
+   12
+  ],
+  "gemma-4-31b-it|M|L1": [
+   4,
+   12
+  ],
+  "gemma-4-31b-it|M|L3": [
+   11,
+   12
+  ],
+  "gemma-4-31b-it|M|L4": [
+   12,
+   12
+  ],
+  "glm-5.2|J|Lm": [
+   0,
+   12
+  ],
+  "gemma-4-31b-it|M|L4q": [
+   12,
+   12
+  ],
+  "glm-5.2|J|L0": [
+   0,
+   12
+  ],
+  "glm-5.2|J|L1": [
+   0,
+   12
+  ],
+  "glm-5.2|J|L2": [
+   0,
+   12
+  ],
+  "glm-5.2|J|L3": [
+   0,
+   12
+  ],
+  "glm-5.2|J|L4": [
+   0,
+   12
+  ],
+  "glm-5.2|J|L4q": [
+   0,
+   12
+  ],
+  "glm-5.2|M|Lm": [
+   2,
+   12
+  ],
+  "glm-5.2|M|L0": [
+   1,
+   12
+  ],
+  "glm-5.2|M|L1": [
+   2,
+   12
+  ],
+  "glm-5.2|M|L2": [
+   3,
+   12
+  ],
+  "glm-5.2|M|L3": [
+   3,
+   12
+  ],
+  "glm-5.2|M|L4": [
+   3,
+   12
+  ],
+  "glm-5.2|M|L4q": [
+   3,
+   12
+  ],
+  "qwen3.5-397b|J|Lm": [
+   0,
+   12
+  ],
+  "qwen3.5-397b|J|L0": [
+   1,
+   12
+  ],
+  "qwen3.5-397b|J|L1": [
+   0,
+   12
+  ],
+  "qwen3.5-397b|J|L2": [
+   3,
+   12
+  ],
+  "qwen3.5-397b|J|L3": [
+   8,
+   12
+  ],
+  "qwen3.5-397b|J|L4": [
+   9,
+   12
+  ],
+  "qwen3.5-397b|J|L4q": [
+   12,
+   12
+  ],
+  "qwen3.5-397b|M|Lm": [
+   3,
+   12
+  ],
+  "qwen3.5-397b|M|L0": [
+   6,
+   12
+  ],
+  "qwen3.5-397b|M|L1": [
+   4,
+   12
+  ],
+  "qwen3.5-397b|M|L2": [
+   5,
+   12
+  ],
+  "qwen3.5-397b|M|L3": [
+   12,
+   12
+  ],
+  "qwen3.8-27b|J|Lm": [
+   0,
+   12
+  ],
+  "qwen3.5-397b|M|L4": [
+   12,
+   12
+  ],
+  "qwen3.8-27b|J|L0": [
+   0,
+   12
+  ],
+  "qwen3.8-27b|J|L1": [
+   0,
+   12
+  ],
+  "qwen3.5-397b|M|L4q": [
+   11,
+   12
+  ],
+  "qwen3.8-27b|J|L2": [
+   0,
+   12
+  ],
+  "qwen3.8-27b|J|L3": [
+   0,
+   12
+  ],
+  "qwen3.8-27b|J|L4": [
+   0,
+   12
+  ],
+  "qwen3.8-27b|J|L4q": [
+   0,
+   12
+  ],
+  "qwen3.8-27b|M|Lm": [
+   4,
+   12
+  ],
+  "qwen3.8-27b|M|L0": [
+   4,
+   12
+  ],
+  "qwen3.8-27b|M|L1": [
+   3,
+   12
+  ],
+  "qwen3.8-27b|M|L2": [
+   3,
+   12
+  ],
+  "qwen3.8-27b|M|L3": [
+   4,
+   12
+  ],
+  "qwen3.8-27b|M|L4": [
+   3,
+   12
+  ],
+  "qwen3.8-27b|M|L4q": [
+   4,
+   12
+  ]
+ },
+ "chosen": {
+  "deepseek-v4-flash|J": null,
+  "deepseek-v4-flash|M": "Lm",
+  "gemma-4-26b-a4b-it|J": "L2",
+  "gemma-4-26b-a4b-it|M": "Lm",
+  "gemma-4-31b-it|J": "L2",
+  "gemma-4-31b-it|M": "L0",
+  "glm-5.2|J": null,
+  "glm-5.2|M": "L2",
+  "glm-53-flash|J": null,
+  "glm-53-flash|M": null,
+  "qwen3.5-397b|J": "L2",
+  "qwen3.5-397b|M": "L2",
+  "qwen3.8-27b|J": null,
+  "qwen3.8-27b|M": "Lm"
+ }
+}

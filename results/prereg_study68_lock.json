@@ -1,0 +1,13 @@
+{
+ "name": "prereg_study68",
+ "time_local": "2026-12-25 14:24:10 PST",
+ "sha256": {
+  "docs/PREREG_study68.md": "bcd028ee94717d40b16b085a9d725bb01bbeb18ccc455a7b5cf601263d0ece2b",
+  "bw/neutral68.py": "27022ee5c3cc5e7e9457766ee0399782e3c1145c4eaf6bfb0b79c000c9992f6a",
+  "scripts/run_local68.py": "d47eb9b03c808bdae8bcf7971514fdaa4b0169ca752e9196b82332d2d7e40817",
+  "scripts/107_study68.py": "c8250e51d5965d335cf4310bb79df0d940c8b7f9d9a8621e3600aa9187c5fca0",
+  "scripts/gpu_68.sh": "4d77e87d05477fa601d8e222f414e9c2992e8d0ce6939fdd05165b6fba693bfc",
+  "scripts/run_local66.py": "779a8f2c8261568550d904017b16429e32147e5adf156f16b8a5a511ec3eb238",
+  "scripts/specs66.py": "9b799823e658867e0861f8b5abb57442525ccae949f0286940c3a5715993b85e"
+ }
+}

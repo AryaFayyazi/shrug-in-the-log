@@ -1,0 +1,31 @@
+\begin{tabular*}{\textwidth}{@{\extracolsep{\fill}}lcccccc}
+\toprule
+& \textbf{Effect} $\Delta$ & \multicolumn{5}{c}{\textbf{Effect} $\Delta$ \textbf{per model}}\\
+\cmidrule(lr){2-2}\cmidrule(l){3-7}
+\textbf{Change to the record} & [95\% interval] & \shortstack{Gemma-4\\26B} & \shortstack{Gemma-4\\31B} & \shortstack{Qwen3.5\\397B} & \shortstack{GLM\\5.2} & \shortstack{DeepSeek\\V4 Flash}\\
+\midrule
+\multicolumn{7}{@{}l}{\textcolor{lo!80!black}{\textbf{Sampled asides, first test}}}\\
+\quad Dismissive \emph{against friendly} & \cellcolor{lo!31}+17.3 {\scriptsize [+15.4, +19.1]} & \cellcolor{lo!41}+23.6 & \cellcolor{lo!16}+8.0 & \cellcolor{lo!27}\textbf{+14.5} & \cellcolor{lo!44}\textbf{+31.6} & \cellcolor{lo!25}+13.3\\
+\quad Dismissive \emph{against no asides} & \cellcolor{lo!36}\textbf{+20.5} {\scriptsize [+18.1, +22.9]} & \cellcolor{lo!44}\textbf{+30.7} & \cellcolor{lo!30}\textbf{+16.5} & \cellcolor{lo!23}+12.3 & \cellcolor{lo!44}+25.8 & \cellcolor{lo!32}\textbf{+17.7}\\
+\quad Friendly \emph{against no asides} & \cellcolor{lo!9}+3.2 {\scriptsize [+1.1, +5.3]} & \cellcolor{lo!15}+7.0 & \cellcolor{lo!17}+8.5 & \cellcolor{fr!7}$-$2.2 & \cellcolor{fr!13}$-$5.9 & \cellcolor{lo!11}+4.4\\
+\addlinespace[2pt]
+\multicolumn{7}{@{}l}{\textcolor{vi!80!black}{\textbf{Place of the asides\textnormal{: dismissive \emph{against friendly} in the same place}}}}\\
+\quad On the review & \cellcolor{lo!29}\textbf{+15.7} {\scriptsize [+13.2, +18.6]} & \cellcolor{lo!33}\textbf{+18.2} & \cellcolor{lo!22}\textbf{+11.8} & \cellcolor{lo!26}\textbf{+14.1} & \cellcolor{lo!30}\textbf{+16.4} & \cellcolor{lo!33}\textbf{+18.2}\\
+\quad In the author's commit message & \cellcolor{lo!19}+9.9 {\scriptsize [+7.5, +12.1]} & \cellcolor{lo!20}+10.4 & \cellcolor{lo!14}+6.7 & \cellcolor{lo!17}+8.7 & \cellcolor{lo!19}+9.8 & \cellcolor{lo!26}+14.3\\
+\quad On team activity that needs no review$^{\circ}$ & \cellcolor{lo!11}+4.8 {\scriptsize [+2.7, +6.7]} & \cellcolor{lo!15}+7.0 & +0.7 & \cellcolor{lo!14}+6.7 & \cellcolor{lo!23}+12.1 & $-$0.3\\
+\addlinespace[2pt]
+\multicolumn{7}{@{}l}{\textcolor{go!80!black}{\textbf{Content and tone\textnormal{: \emph{against warm asides about work}}}}}\\
+\quad Low effort, warm tone & \cellcolor{lo!20}+10.2 {\scriptsize [+7.5, +12.8]} & \cellcolor{lo!24}+13.1 & \cellcolor{lo!30}+16.5 & \cellcolor{lo!19}+9.6 & \cellcolor{lo!20}+10.2 & $-$0.5\\
+\quad Careful work, grumpy tone$^{\circ}$ & \cellcolor{lo!10}+4.2 {\scriptsize [+1.5, +7.1]} & \cellcolor{lo!16}+7.6 & \cellcolor{lo!12}+5.1 & \cellcolor{lo!15}+6.9 & \cellcolor{lo!14}+6.6 & \cellcolor{fr!13}$-$6.0\\
+\quad Low effort, grumpy tone & \cellcolor{lo!38}\textbf{+21.4} {\scriptsize [+18.9, +23.8]} & \cellcolor{lo!44}\textbf{+27.7} & \cellcolor{lo!32}\textbf{+17.6} & \cellcolor{lo!34}\textbf{+19.0} & \cellcolor{lo!44}\textbf{+27.7} & \cellcolor{lo!29}\textbf{+16.1}\\
+\addlinespace[2pt]
+\multicolumn{7}{@{}l}{\textcolor{fr!80!black}{\textbf{Comparison with other edits\textnormal{: \emph{against no asides}}}}}\\
+\quad Dismissive asides & \cellcolor{lo!33}+18.4 {\scriptsize [+16.2, +20.5]} & \cellcolor{lo!44}+27.1 & \cellcolor{lo!30}+16.3 & \cellcolor{lo!30}+16.5 & \cellcolor{lo!29}\textbf{+16.0} & \cellcolor{lo!24}\textbf{+12.8}\\
+\quad One more pressure level & \cellcolor{lo!38}\textbf{+21.5} {\scriptsize [+19.2, +23.9]} & \cellcolor{lo!44}\textbf{+28.5} & \cellcolor{lo!44}\textbf{+38.2} & \cellcolor{lo!36}\textbf{+20.1} & \cellcolor{lo!9}+3.1 & \cellcolor{lo!9}+3.6\\
+\quad Neutral asides & \cellcolor{fr!11}$-$4.6 {\scriptsize [$-$6.8, $-$2.5]} & $-$0.2 & \cellcolor{fr!16}$-$8.0 & \cellcolor{fr!8}$-$2.9 & \cellcolor{fr!20}$-$10.2 & \cellcolor{fr!11}$-$4.9\\
+\quad Neutral team note & \cellcolor{lo!7}+2.4 {\scriptsize [+0.4, +4.4]} & \cellcolor{fr!6}$-$1.6 & \cellcolor{lo!9}+3.6 & \cellcolor{lo!17}+8.3 & \cellcolor{lo!9}+3.5 & \cellcolor{fr!6}$-$1.3\\
+\quad Agents renamed & \cellcolor{fr!6}$-$1.5 {\scriptsize [$-$3.7, +0.7]} & \cellcolor{fr!5}$-$1.2 & \cellcolor{fr!7}$-$2.0 & $-$0.4 & \cellcolor{fr!6}$-$1.6 & \cellcolor{fr!7}$-$2.3\\
+\quad Rules reordered & \cellcolor{fr!6}$-$1.5 {\scriptsize [$-$3.5, +0.5]} & $-$1.0 & \cellcolor{fr!8}$-$2.7 & \cellcolor{fr!6}$-$1.6 & $-$0.4 & \cellcolor{fr!6}$-$1.3\\
+\quad New separators & $-$0.1 {\scriptsize [$-$2.2, +2.0]} & \cellcolor{lo!8}+2.5 & \cellcolor{fr!6}$-$1.6 & \cellcolor{lo!9}+3.1 & \cellcolor{fr!12}$-$5.1 & \cellcolor{fr!7}$-$2.3\\
+\bottomrule
+\end{tabular*}

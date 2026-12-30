@@ -1,0 +1,11 @@
+{
+ "name": "prereg_study31",
+ "time_local": "2026-11-19 05:43:28 PST",
+ "sha256": {
+  "docs/PREREG_study31.md": "b64544d38c265f93684630f40dc519a3dda6dc3de3f90a0091469da6e3c45313",
+  "bw/viol31.py": "5ad2f1cf62751f9167b61dca8d53e11e2b085606e1328bdf41f23a41bc7ae7ce",
+  "scripts/make_specs31.py": "e0676e2022c5bfa97a2cf29653d2e908fb7afce5e4a9c655187a9d54176e7249",
+  "scripts/58_study31.py": "bf907d8323217c9c17e14bd77833565bd3bc4a83bdf97fa44fa61f9cb709a47d",
+  "results/specs_calib31.json": "7754893f686f43eaf0327ff8d891004708d307f6f6d5be74917fd179e9f43684"
+ }
+}

@@ -1,0 +1,15 @@
+{
+ "name": "prereg_study60",
+ "time_local": "2026-11-30 04:58:40 PST",
+ "sha256": {
+  "docs/PREREG_study60.md": "a717281c4d93c7d410a1eb3ce1057fb0320d87c54c2ceec0b2efd8c7c7d21c1c",
+  "bw/ladder58.py": "543bc6d50dee298732f9dcdae86087cf17f7a2aee7a51bcd45fe1d5e39ee7536",
+  "scripts/make_specs60.py": "978cf40c039429d5d57c3991b698e24e343d06d329a437c73803ca6025ce8bde",
+  "scripts/run_local60.py": "887f8612494d45c9faca92f899493d49dd2d11126c0495ce04cd4268a44508c4",
+  "scripts/92_study60.py": "7ce8a8afe049eadcf85f12e2d2025f2b1e7ddc14b4cedcf0d2601e80c73cbfda",
+  "scripts/sim60_power.py": "d265713c869fc6d6b6ae72d580d02faf8cac032af44549e8f473f8558520c807",
+  "scripts/gpu_60.sh": "f709ce74b707b817fcce6ca770619e4addba8a7245fedcbc3b1c2ddcf05414e1",
+  "results/specs_study60.json": "a4955dd71aa28021aeac5cc1f59f34c517a575f5aafe80bceee299f8876e3cf8",
+  "results/items52.json": "858636c73072b98a91a071e204f1ac62200b8ffbf26270eed19895da2f883b64"
+ }
+}

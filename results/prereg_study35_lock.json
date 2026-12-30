@@ -1,0 +1,11 @@
+{
+ "name": "prereg_study35",
+ "time_local": "2026-11-20 13:27:42 PST",
+ "sha256": {
+  "docs/PREREG_study35.md": "2c353e2d32ce81d782e978970df9f66df16006db5e3683b0fddf4acf456b057b",
+  "bw/careless35.py": "dfa34ed85b39ad7cfce681092a641c887216073590a853178366f9211853b7a3",
+  "scripts/make_specs35.py": "0a2832b0a69937c92134cb0061ba250e7a2ab378f99a355f2d1cdb6a76ab025d",
+  "scripts/63_study35.py": "72d559a620655e1eb4f532276576958ae1722d60dac26eb9133866be680d59a6",
+  "scripts/chain_35.sh": "4d8b31e5ad3d37007345ccd105b23086bc5a8c197624904db7c206a59143697b"
+ }
+}

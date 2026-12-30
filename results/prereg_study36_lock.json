@@ -1,0 +1,11 @@
+{
+ "name": "prereg_study36",
+ "time_local": "2026-11-20 14:25:13 PST",
+ "sha256": {
+  "docs/PREREG_study36.md": "a8a2df52cd97bbc4193d13c6645de20251872325c4b96a82c313e1186f52f0e5",
+  "bw/frontier36.py": "7c81ab8c77fa6c5762b5ae759cb4b614681b0097486ae852b75a936951205b30",
+  "scripts/make_specs36.py": "ca03fbe2c8543d47b5efd81b9833a7e08aa500dae01733394f3f592e24009174",
+  "scripts/64_study36.py": "d9443e9c3a6b6d5eeb5824b90dd179da1df12be6d0d2055560a31f79cb5e0bc3",
+  "scripts/chain_36.sh": "832fce041c9e66b4327cbce0dfe36ff28a3ec93b4df324245e428f6c83362d04"
+ }
+}

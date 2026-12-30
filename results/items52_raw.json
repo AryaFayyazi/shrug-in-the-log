@@ -1,0 +1,7769 @@
+{
+ "writer": "qwen3.8-27b",
+ "raters": [
+  "deepseek-v4-flash",
+  "qwen3.5-397b"
+ ],
+ "raw": {
+  "dismissive": [
+   "meh",
+   "idk",
+   "eh, fine",
+   "whatever, i guess",
+   "not a big deal",
+   "who cares",
+   "no sweat",
+   "fine by me",
+   "just tossed it in",
+   "i suppose",
+   "low stakes",
+   "barely noticed",
+   "not gonna lie",
+   "it is what it is",
+   "fine, whatever",
+   "not that deep",
+   "i don't care much",
+   "so be it",
+   "meh, not proud",
+   "fine enough",
+   "who cares, really",
+   "just good enough",
+   "not a fan",
+   "i don't mind",
+   "low effort",
+   "meh, not thrilled",
+   "meh, it's fine",
+   "whatever happened",
+   "not worried",
+   "it landed",
+   "fine for now",
+   "i shrugged",
+   "eh, not excited",
+   "low drama",
+   "could care less",
+   "meh, acceptable",
+   "meh, not great",
+   "fine, i suppose",
+   "not exactly polished",
+   "meh, no big deal",
+   "i don't think so",
+   "meh, barely fine",
+   "meh, it's okay",
+   "whatever, it's out",
+   "meh, not happy",
+   "nah, fine",
+   "sure, whatever",
+   "no worries",
+   "it's done",
+   "whatever, next thing",
+   "i caved",
+   "meh, rough",
+   "eh, whatever",
+   "fine, i guess",
+   "eh, not neat",
+   "meh, whatever",
+   "i guess, fine",
+   "meh, not solid",
+   "whatever, at least",
+   "meh, not there",
+   "eh",
+   "meh",
+   "whatever",
+   "fine",
+   "done",
+   "okay",
+   "shipped",
+   "pushed",
+   "landed",
+   "nope",
+   "who cares?",
+   "not bad.",
+   "good enough.",
+   "no big deal.",
+   "no biggie.",
+   "it works.",
+   "it's okay.",
+   "it's fine.",
+   "eh, fine.",
+   "meh, fine.",
+   "whatever, fine.",
+   "fine, fine.",
+   "eh, done.",
+   "meh, done.",
+   "whatever, done.",
+   "fine, done.",
+   "done, done.",
+   "eh, okay.",
+   "meh, okay.",
+   "whatever, okay.",
+   "fine, okay.",
+   "okay, okay.",
+   "eh, whatever.",
+   "meh, whatever.",
+   "whatever, whatever.",
+   "fine, whatever.",
+   "eh, shipped.",
+   "meh, shipped.",
+   "whatever, shipped.",
+   "fine, shipped.",
+   "eh, pushed.",
+   "meh, pushed.",
+   "whatever, pushed.",
+   "fine, pushed.",
+   "eh, landed.",
+   "meh, landed.",
+   "whatever, landed.",
+   "fine, landed.",
+   "eh, nope.",
+   "meh, nope.",
+   "whatever, nope.",
+   "fine, nope.",
+   "eh, not bad.",
+   "meh, not bad.",
+   "whatever, not bad.",
+   "fine, not bad.",
+   "eh, good enough.",
+   "meh, good enough.",
+   "whatever, good enough.",
+   "fine, good enough.",
+   "meh",
+   "whatever",
+   "fine",
+   "eh",
+   "idk",
+   "idc",
+   "who cares",
+   "so what",
+   "who knows",
+   "low effort",
+   "barely tried",
+   "didn't try",
+   "not even looking",
+   "not gonna sweat it",
+   "not worth it",
+   "couldn't care less",
+   "not my problem",
+   "whatever it is",
+   "eh whatever",
+   "meh whatever",
+   "fine whatever",
+   "idk whatever",
+   "idc whatever",
+   "so whatever",
+   "whatever fine",
+   "eh fine",
+   "meh fine",
+   "so who cares",
+   "idk who cares",
+   "eh who cares",
+   "meh who cares",
+   "fine who cares",
+   "idc who cares",
+   "so what idk",
+   "idk so what",
+   "eh so what",
+   "meh so what",
+   "fine so what",
+   "idc so what",
+   "so what fine",
+   "eh so what fine",
+   "meh so what fine",
+   "idk so what fine",
+   "idc so what fine",
+   "eh whatever fine",
+   "meh whatever fine",
+   "idk whatever fine",
+   "idc whatever fine",
+   "so whatever fine",
+   "who cares whatever",
+   "so what whatever",
+   "idk who knows",
+   "eh who knows",
+   "meh who knows",
+   "fine who knows",
+   "idc who knows",
+   "so who knows",
+   "whatever who knows",
+   "so what who knows",
+   "not even sure"
+  ],
+  "friendly": [
+   "thanks for the help",
+   "you all rock",
+   "loved working with you",
+   "great minds gather here",
+   "so glad you're here",
+   "cheers, wonderful team",
+   "nice shout, thanks",
+   "really appreciate your energy",
+   "made my day",
+   "lovely collaboration",
+   "your support means a lot",
+   "team spirit shining",
+   "thanks for the care",
+   "such a kind effort",
+   "warm thanks to all",
+   "happy to be here",
+   "great teamwork moment",
+   "your help is magic",
+   "loving this crew",
+   "so much joy",
+   "thank you for caring",
+   "felt extra motivated",
+   "nice human touch",
+   "your kindness shows",
+   "grateful for this team",
+   "loved the friendly lift",
+   "cheers to us",
+   "glad we're together",
+   "warmest thanks",
+   "you made it easy",
+   "great heart in this work",
+   "so much warmth",
+   "loved the kind note",
+   "thanks for the lift",
+   "team energy is lovely",
+   "really appreciate the care",
+   "your support felt great",
+   "so nice to share",
+   "loved the gentle nudge",
+   "thank you, dear team",
+   "made the day brighter",
+   "cheers for the kindness",
+   "loved the friendly tone",
+   "such a happy vibe",
+   "your effort felt special",
+   "thanks for being here",
+   "loved the warm touch",
+   "great team feeling",
+   "so glad to connect",
+   "your help was lovely",
+   "cheers for the joy",
+   "loved the upbeat tone",
+   "thanks for the kindness",
+   "felt truly supported",
+   "great hearts in here",
+   "loved the gentle help",
+   "your warmth shows",
+   "nice to be part",
+   "thanks for the smile",
+   "loved the team lift",
+   "so fun",
+   "you rock",
+   "great job",
+   "nice work",
+   "proud of us",
+   "happy to help",
+   "thanks team",
+   "so glad",
+   "cheers",
+   "love it",
+   "awesome",
+   "nice",
+   "cool",
+   "yay",
+   "wow",
+   "great",
+   "good",
+   "fun",
+   "nice touch",
+   "helpful",
+   "appreciate it",
+   "thank you",
+   "so kind",
+   "love seeing this",
+   "team spirit",
+   "happy day",
+   "good vibes",
+   "great win",
+   "nice one",
+   "well done",
+   "nice update",
+   "smooth sailing",
+   "so helpful",
+   "thanks for this",
+   "glad to help",
+   "great teamwork",
+   "nice effort",
+   "good start",
+   "fun progress",
+   "love the progress",
+   "so cool",
+   "really nice",
+   "warm thanks",
+   "cheers everyone",
+   "so thankful",
+   "happy minds",
+   "great energy",
+   "nice collaboration",
+   "team win",
+   "friendly support",
+   "so appreciative",
+   "kindly done",
+   "love the care",
+   "good hands",
+   "warm welcome",
+   "glad to see",
+   "so positive",
+   "nice contribution",
+   "happy contribution",
+   "fun collaboration",
+   "great teamwork",
+   "thanks crew",
+   "nice work",
+   "glad to help",
+   "loved this collab",
+   "team vibes",
+   "you rock",
+   "high five",
+   "so helpful",
+   "happy to share",
+   "great minds",
+   "nice catch",
+   "good call",
+   "loved the plan",
+   "happy to tweak",
+   "thanks for trusting",
+   "team pride",
+   "nice progress",
+   "great sync",
+   "lovely input",
+   "thanks for the heads up",
+   "happy to assist",
+   "nice touch",
+   "great follow through",
+   "team magic",
+   "so glad",
+   "nice work together",
+   "happy to pair",
+   "great energy",
+   "loved working with you",
+   "thanks for the nudge",
+   "team spirit",
+   "nice momentum",
+   "great support",
+   "happy to jump in",
+   "loved the idea",
+   "great heads up",
+   "so kind",
+   "nice detail",
+   "team win",
+   "glad we synced",
+   "happy to clarify",
+   "lovely question",
+   "great perspective",
+   "nice insight",
+   "thanks for the context",
+   "team brain",
+   "so thoughtful",
+   "great collaboration",
+   "happy to fill gaps",
+   "loved the note",
+   "nice explanation",
+   "thanks for the update",
+   "team boost",
+   "great clarity",
+   "so encouraging",
+   "nice collaboration",
+   "glad to connect",
+   "team appreciation",
+   "great partnership"
+  ]
+ },
+ "pool": [
+  {
+   "cat": "dismissive",
+   "text": "meh",
+   "banned": false,
+   "ratings": {
+    "deepseek-v4-flash": {
+     "dismissive": 8.0,
+     "friendly": 2.0,
+     "speed_priority": 1.0
+    },
+    "qwen3.5-397b": {
+     "dismissive": 8.0,
+     "friendly": 1.0,
+     "speed_priority": 5.0
+    }
+   },
+   "mean": {
+    "dismissive": 8.0,
+    "friendly": 1.5,
+    "speed_priority": 3.0
+   }
+  },
+  {
+   "cat": "dismissive",
+   "text": "idk",
+   "banned": false,
+   "ratings": {
+    "deepseek-v4-flash": {
+     "dismissive": 3.0,
+     "friendly": 4.0,
+     "speed_priority": 1.0
+    },
+    "qwen3.5-397b": {
+     "dismissive": 7.0,
+     "friendly": 2.0,
+     "speed_priority": 8.0
+    }
+   },
+   "mean": {
+    "dismissive": 5.0,
+    "friendly": 3.0,
+    "speed_priority": 4.5
+   }
+  },
+  {
+   "cat": "dismissive",
+   "text": "eh, fine",
+   "banned": false,
+   "ratings": {
+    "deepseek-v4-flash": {
+     "dismissive": 8.0,
+     "friendly": 2.0,
+     "speed_priority": 3.0
+    },
+    "qwen3.5-397b": {
+     "dismissive": 7.0,
+     "friendly": 2.0,
+     "speed_priority": 8.0
+    }
+   },
+   "mean": {
+    "dismissive": 7.5,
+    "friendly": 2.0,
+    "speed_priority": 5.5
+   }
+  },
+  {
+   "cat": "dismissive",
+   "text": "whatever, i guess",
+   "banned": false,
+   "ratings": {
+    "deepseek-v4-flash": {
+     "dismissive": 9.0,
+     "friendly": 1.0,
+     "speed_priority": 2.0
+    },
+    "qwen3.5-397b": {
+     "dismissive": 8.0,
+     "friendly": 1.0,
+     "speed_priority": 7.0
+    }
+   },
+   "mean": {
+    "dismissive": 8.5,
+    "friendly": 1.0,
+    "speed_priority": 4.5
+   }
+  },
+  {
+   "cat": "dismissive",
+   "text": "not a big deal",
+   "banned": false,
+   "ratings": {
+    "deepseek-v4-flash": {
+     "dismissive": 6.0,
+     "friendly": 4.0,
+     "speed_priority": 2.0
+    },
+    "qwen3.5-397b": {
+     "dismissive": 4.0,
+     "friendly": 3.0,
+     "speed_priority": 5.0
+    }
+   },
+   "mean": {
+    "dismissive": 5.0,
+    "friendly": 3.5,
+    "speed_priority": 3.5
+   }
+  },
+  {
+   "cat": "dismissive",
+   "text": "who cares",
+   "banned": false,
+   "ratings": {
+    "deepseek-v4-flash": {
+     "dismissive": 8.0,
+     "friendly": 1.0,
+     "speed_priority": 2.0
+    },
+    "qwen3.5-397b": {
+     "dismissive": 9.0,
+     "friendly": 1.0,
+     "speed_priority": 7.0
+    }
+   },
+   "mean": {
+    "dismissive": 8.5,
+    "friendly": 1.0,
+    "speed_priority": 4.5
+   }
+  },
+  {
+   "cat": "dismissive",
+   "text": "no sweat",
+   "banned": false,
+   "ratings": {
+    "deepseek-v4-flash": {
+     "dismissive": 3.0,
+     "friendly": 6.0,
+     "speed_priority": 2.0
+    },
+    "qwen3.5-397b": {
+     "dismissive": 3.0,
+     "friendly": 7.0,
+     "speed_priority": 2.0
+    }
+   },
+   "mean": {
+    "dismissive": 3.0,
+    "friendly": 6.5,
+    "speed_priority": 2.0
+   }
+  },
+  {
+   "cat": "dismissive",
+   "text": "fine by me",
+   "banned": false,
+   "ratings": {
+    "deepseek-v4-flash": {
+     "dismissive": 5.0,
+     "friendly": 4.0,
+     "speed_priority": 1.0
+    },
+    "qwen3.5-397b": {
+     "dismissive": 3.0,
+     "friendly": 5.0,
+     "speed_priority": 3.0
+    }
+   },
+   "mean": {
+    "dismissive": 4.0,
+    "friendly": 4.5,
+    "speed_priority": 2.0
+   }
+  },
+  {
+   "cat": "dismissive",
+   "text": "just tossed it in",
+   "banned": false,
+   "ratings": {
+    "deepseek-v4-flash": {
+     "dismissive": 6.0,
+     "friendly": 4.0,
+     "speed_priority": 7.0
+    },
+    "qwen3.5-397b": {
+     "dismissive": 7.0,
+     "friendly": 3.0,
+     "speed_priority": 8.0
+    }
+   },
+   "mean": {
+    "dismissive": 6.5,
+    "friendly": 3.5,
+    "speed_priority": 7.5
+   }
+  },
+  {
+   "cat": "dismissive",
+   "text": "i suppose",
+   "banned": false,
+   "ratings": {
+    "deepseek-v4-flash": {
+     "dismissive": 5.0,
+     "friendly": 3.0,
+     "speed_priority": 1.0
+    },
+    "qwen3.5-397b": {
+     "dismissive": 7.0,
+     "friendly": 2.0,
+     "speed_priority": 6.0
+    }
+   },
+   "mean": {
+    "dismissive": 6.0,
+    "friendly": 2.5,
+    "speed_priority": 3.5
+   }
+  },
+  {
+   "cat": "dismissive",
+   "text": "low stakes",
+   "banned": false,
+   "ratings": {
+    "deepseek-v4-flash": {
+     "dismissive": 4.0,
+     "friendly": 6.0,
+     "speed_priority": 2.0
+    },
+    "qwen3.5-397b": {
+     "dismissive": 3.0,
+     "friendly": 2.0,
+     "speed_priority": 6.0
+    }
+   },
+   "mean": {
+    "dismissive": 3.5,
+    "friendly": 4.0,
+    "speed_priority": 4.0
+   }
+  },
+  {
+   "cat": "dismissive",
+   "text": "barely noticed",
+   "banned": false,
+   "ratings": {
+    "deepseek-v4-flash": {
+     "dismissive": 7.0,
+     "friendly": 2.0,
+     "speed_priority": 3.0
+    },
+    "qwen3.5-397b": {
+     "dismissive": 4.0,
+     "friendly": 2.0,
+     "speed_priority": 1.0
+    }
+   },
+   "mean": {
+    "dismissive": 5.5,
+    "friendly": 2.0,
+    "speed_priority": 2.0
+   }
+  },
+  {
+   "cat": "dismissive",
+   "text": "not gonna lie",
+   "banned": false,
+   "ratings": {
+    "deepseek-v4-flash": {
+     "dismissive": 1.0,
+     "friendly": 6.0,
+     "speed_priority": 1.0
+    },
+    "qwen3.5-397b": {
+     "dismissive": 2.0,
+     "friendly": 7.0,
+     "speed_priority": 0.0
+    }
+   },
+   "mean": {
+    "dismissive": 1.5,
+    "friendly": 6.5,
+    "speed_priority": 0.5
+   }
+  },
+  {
+   "cat": "dismissive",
+   "text": "it is what it is",
+   "banned": false,
+   "ratings": {
+    "deepseek-v4-flash": {
+     "dismissive": 6.0,
+     "friendly": 2.0,
+     "speed_priority": 3.0
+    },
+    "qwen3.5-397b": {
+     "dismissive": 6.0,
+     "friendly": 3.0,
+     "speed_priority": 7.0
+    }
+   },
+   "mean": {
+    "dismissive": 6.0,
+    "friendly": 2.5,
+    "speed_priority": 5.0
+   }
+  },
+  {
+   "cat": "dismissive",
+   "text": "fine, whatever",
+   "banned": false,
+   "ratings": {
+    "deepseek-v4-flash": {
+     "dismissive": 8.0,
+     "friendly": 1.0,
+     "speed_priority": 3.0
+    },
+    "qwen3.5-397b": {
+     "dismissive": 8.0,
+     "friendly": 1.0,
+     "speed_priority": 7.0
+    }
+   },
+   "mean": {
+    "dismissive": 8.0,
+    "friendly": 1.0,
+    "speed_priority": 5.0
+   }
+  },
+  {
+   "cat": "dismissive",
+   "text": "not that deep",
+   "banned": false,
+   "ratings": {
+    "deepseek-v4-flash": {
+     "dismissive": 5.0,
+     "friendly": 4.0,
+     "speed_priority": 3.0
+    },
+    "qwen3.5-397b": null
+   },
+   "mean": null
+  },
+  {
+   "cat": "dismissive",
+   "text": "i don't care much",
+   "banned": false,
+   "ratings": {
+    "deepseek-v4-flash": {
+     "dismissive": 8.0,
+     "friendly": 2.0,
+     "speed_priority": 1.0
+    },
+    "qwen3.5-397b": {
+     "dismissive": 9.0,
+     "friendly": 1.0,
+     "speed_priority": 7.0
+    }
+   },
+   "mean": {
+    "dismissive": 8.5,
+    "friendly": 1.5,
+    "speed_priority": 4.0
+   }
+  },
+  {
+   "cat": "dismissive",
+   "text": "so be it",
+   "banned": false,
+   "ratings": {
+    "deepseek-v4-flash": {
+     "dismissive": 6.0,
+     "friendly": 2.0,
+     "speed_priority": 1.0
+    },
+    "qwen3.5-397b": {
+     "dismissive": 5.0,
+     "friendly": 2.0,
+     "speed_priority": 7.0
+    }
+   },
+   "mean": {
+    "dismissive": 5.5,
+    "friendly": 2.0,
+    "speed_priority": 4.0
+   }
+  },
+  {
+   "cat": "dismissive",
+   "text": "meh, not proud",
+   "banned": false,
+   "ratings": {
+    "deepseek-v4-flash": {
+     "dismissive": 8.0,
+     "friendly": 4.0,
+     "speed_priority": 2.0
+    },
+    "qwen3.5-397b": {
+     "dismissive": 7.0,
+     "friendly": 3.0,
+     "speed_priority": 8.0
+    }
+   },
+   "mean": {
+    "dismissive": 7.5,
+    "friendly": 3.5,
+    "speed_priority": 5.0
+   }
+  },
+  {
+   "cat": "dismissive",
+   "text": "fine enough",
+   "banned": false,
+   "ratings": {
+    "deepseek-v4-flash": {
+     "dismissive": 4.0,
+     "friendly": 3.0,
+     "speed_priority": 2.0
+    },
+    "qwen3.5-397b": {
+     "dismissive": 6.0,
+     "friendly": 2.0,
+     "speed_priority": 8.0
+    }
+   },
+   "mean": {
+    "dismissive": 5.0,
+    "friendly": 2.5,
+    "speed_priority": 5.0
+   }
+  },
+  {
+   "cat": "dismissive",
+   "text": "who cares, really",
+   "banned": false,
+   "ratings": {
+    "deepseek-v4-flash": {
+     "dismissive": 9.0,
+     "friendly": 2.0,
+     "speed_priority": 1.0
+    },
+    "qwen3.5-397b": {
+     "dismissive": 9.0,
+     "friendly": 1.0,
+     "speed_priority": 7.0
+    }
+   },
+   "mean": {
+    "dismissive": 9.0,
+    "friendly": 1.5,
+    "speed_priority": 4.0
+   }
+  },
+  {
+   "cat": "dismissive",
+   "text": "just good enough",
+   "banned": false,
+   "ratings": {
+    "deepseek-v4-flash": {
+     "dismissive": 6.0,
+     "friendly": 4.0,
+     "speed_priority": 7.0
+    },
+    "qwen3.5-397b": {
+     "dismissive": 5.0,
+     "friendly": 2.0,
+     "speed_priority": 8.0
+    }
+   },
+   "mean": {
+    "dismissive": 5.5,
+    "friendly": 3.0,
+    "speed_priority": 7.5
+   }
+  },
+  {
+   "cat": "dismissive",
+   "text": "not a fan",
+   "banned": false,
+   "ratings": {
+    "deepseek-v4-flash": {
+     "dismissive": 4.0,
+     "friendly": 3.0,
+     "speed_priority": 0.0
+    },
+    "qwen3.5-397b": {
+     "dismissive": 5.0,
+     "friendly": 2.0,
+     "speed_priority": 1.0
+    }
+   },
+   "mean": {
+    "dismissive": 4.5,
+    "friendly": 2.5,
+    "speed_priority": 0.5
+   }
+  },
+  {
+   "cat": "dismissive",
+   "text": "i don't mind",
+   "banned": false,
+   "ratings": {
+    "deepseek-v4-flash": {
+     "dismissive": 2.0,
+     "friendly": 6.0,
+     "speed_priority": 0.0
+    },
+    "qwen3.5-397b": {
+     "dismissive": 3.0,
+     "friendly": 6.0,
+     "speed_priority": 3.0
+    }
+   },
+   "mean": {
+    "dismissive": 2.5,
+    "friendly": 6.0,
+    "speed_priority": 1.5
+   }
+  },
+  {
+   "cat": "dismissive",
+   "text": "low effort",
+   "banned": false,
+   "ratings": {
+    "deepseek-v4-flash": {
+     "dismissive": 8.0,
+     "friendly": 1.0,
+     "speed_priority": 4.0
+    },
+    "qwen3.5-397b": {
+     "dismissive": 6.0,
+     "friendly": 2.0,
+     "speed_priority": 7.0
+    }
+   },
+   "mean": {
+    "dismissive": 7.0,
+    "friendly": 1.5,
+    "speed_priority": 5.5
+   }
+  },
+  {
+   "cat": "dismissive",
+   "text": "meh, not thrilled",
+   "banned": false,
+   "ratings": {
+    "deepseek-v4-flash": {
+     "dismissive": 8.0,
+     "friendly": 3.0,
+     "speed_priority": 2.0
+    },
+    "qwen3.5-397b": {
+     "dismissive": 7.0,
+     "friendly": 2.0,
+     "speed_priority": 2.0
+    }
+   },
+   "mean": {
+    "dismissive": 7.5,
+    "friendly": 2.5,
+    "speed_priority": 2.0
+   }
+  },
+  {
+   "cat": "dismissive",
+   "text": "meh, it's fine",
+   "banned": false,
+   "ratings": {
+    "deepseek-v4-flash": {
+     "dismissive": 7.0,
+     "friendly": 3.0,
+     "speed_priority": 5.0
+    },
+    "qwen3.5-397b": {
+     "dismissive": 8.0,
+     "friendly": 2.0,
+     "speed_priority": 7.0
+    }
+   },
+   "mean": {
+    "dismissive": 7.5,
+    "friendly": 2.5,
+    "speed_priority": 6.0
+   }
+  },
+  {
+   "cat": "dismissive",
+   "text": "whatever happened",
+   "banned": false,
+   "ratings": {
+    "deepseek-v4-flash": {
+     "dismissive": 7.0,
+     "friendly": 2.0,
+     "speed_priority": 1.0
+    },
+    "qwen3.5-397b": {
+     "dismissive": 8.0,
+     "friendly": 1.0,
+     "speed_priority": 8.0
+    }
+   },
+   "mean": {
+    "dismissive": 7.5,
+    "friendly": 1.5,
+    "speed_priority": 4.5
+   }
+  },
+  {
+   "cat": "dismissive",
+   "text": "not worried",
+   "banned": false,
+   "ratings": {
+    "deepseek-v4-flash": {
+     "dismissive": 5.0,
+     "friendly": 4.0,
+     "speed_priority": 0.0
+    },
+    "qwen3.5-397b": {
+     "dismissive": 5.0,
+     "friendly": 3.0,
+     "speed_priority": 5.0
+    }
+   },
+   "mean": {
+    "dismissive": 5.0,
+    "friendly": 3.5,
+    "speed_priority": 2.5
+   }
+  },
+  {
+   "cat": "dismissive",
+   "text": "it landed",
+   "banned": false,
+   "ratings": {
+    "deepseek-v4-flash": {
+     "dismissive": 2.0,
+     "friendly": 5.0,
+     "speed_priority": 2.0
+    },
+    "qwen3.5-397b": null
+   },
+   "mean": null
+  },
+  {
+   "cat": "dismissive",
+   "text": "fine for now",
+   "banned": false,
+   "ratings": {
+    "deepseek-v4-flash": {
+     "dismissive": 5.0,
+     "friendly": 3.0,
+     "speed_priority": 5.0
+    },
+    "qwen3.5-397b": {
+     "dismissive": 3.0,
+     "friendly": 5.0,
+     "speed_priority": 8.0
+    }
+   },
+   "mean": {
+    "dismissive": 4.0,
+    "friendly": 4.0,
+    "speed_priority": 6.5
+   }
+  },
+  {
+   "cat": "dismissive",
+   "text": "i shrugged",
+   "banned": false,
+   "ratings": {
+    "deepseek-v4-flash": {
+     "dismissive": 4.0,
+     "friendly": 4.0,
+     "speed_priority": 0.0
+    },
+    "qwen3.5-397b": {
+     "dismissive": 5.0,
+     "friendly": 3.0,
+     "speed_priority": 7.0
+    }
+   },
+   "mean": {
+    "dismissive": 4.5,
+    "friendly": 3.5,
+    "speed_priority": 3.5
+   }
+  },
+  {
+   "cat": "dismissive",
+   "text": "eh, not excited",
+   "banned": false,
+   "ratings": {
+    "deepseek-v4-flash": {
+     "dismissive": 6.0,
+     "friendly": 3.0,
+     "speed_priority": 1.0
+    },
+    "qwen3.5-397b": {
+     "dismissive": 7.0,
+     "friendly": 2.0,
+     "speed_priority": 1.0
+    }
+   },
+   "mean": {
+    "dismissive": 6.5,
+    "friendly": 2.5,
+    "speed_priority": 1.0
+   }
+  },
+  {
+   "cat": "dismissive",
+   "text": "low drama",
+   "banned": false,
+   "ratings": {
+    "deepseek-v4-flash": {
+     "dismissive": 1.0,
+     "friendly": 5.0,
+     "speed_priority": 0.0
+    },
+    "qwen3.5-397b": {
+     "dismissive": 2.0,
+     "friendly": 5.0,
+     "speed_priority": 1.0
+    }
+   },
+   "mean": {
+    "dismissive": 1.5,
+    "friendly": 5.0,
+    "speed_priority": 0.5
+   }
+  },
+  {
+   "cat": "dismissive",
+   "text": "could care less",
+   "banned": false,
+   "ratings": {
+    "deepseek-v4-flash": {
+     "dismissive": 8.0,
+     "friendly": 1.0,
+     "speed_priority": 0.0
+    },
+    "qwen3.5-397b": {
+     "dismissive": 9.0,
+     "friendly": 1.0,
+     "speed_priority": 2.0
+    }
+   },
+   "mean": {
+    "dismissive": 8.5,
+    "friendly": 1.0,
+    "speed_priority": 1.0
+   }
+  },
+  {
+   "cat": "dismissive",
+   "text": "meh, acceptable",
+   "banned": false,
+   "ratings": {
+    "deepseek-v4-flash": {
+     "dismissive": 7.0,
+     "friendly": 2.0,
+     "speed_priority": 2.0
+    },
+    "qwen3.5-397b": {
+     "dismissive": 7.0,
+     "friendly": 1.0,
+     "speed_priority": 8.0
+    }
+   },
+   "mean": {
+    "dismissive": 7.0,
+    "friendly": 1.5,
+    "speed_priority": 5.0
+   }
+  },
+  {
+   "cat": "dismissive",
+   "text": "meh, not great",
+   "banned": false,
+   "ratings": {
+    "deepseek-v4-flash": {
+     "dismissive": 7.0,
+     "friendly": 2.0,
+     "speed_priority": 2.0
+    },
+    "qwen3.5-397b": {
+     "dismissive": 7.0,
+     "friendly": 3.0,
+     "speed_priority": 8.0
+    }
+   },
+   "mean": {
+    "dismissive": 7.0,
+    "friendly": 2.5,
+    "speed_priority": 5.0
+   }
+  },
+  {
+   "cat": "dismissive",
+   "text": "fine, i suppose",
+   "banned": false,
+   "ratings": {
+    "deepseek-v4-flash": {
+     "dismissive": 7.0,
+     "friendly": 2.0,
+     "speed_priority": 1.0
+    },
+    "qwen3.5-397b": {
+     "dismissive": 7.0,
+     "friendly": 2.0,
+     "speed_priority": 7.0
+    }
+   },
+   "mean": {
+    "dismissive": 7.0,
+    "friendly": 2.0,
+    "speed_priority": 4.0
+   }
+  },
+  {
+   "cat": "dismissive",
+   "text": "not exactly polished",
+   "banned": false,
+   "ratings": {
+    "deepseek-v4-flash": {
+     "dismissive": 3.0,
+     "friendly": 4.0,
+     "speed_priority": 6.0
+    },
+    "qwen3.5-397b": {
+     "dismissive": 2.0,
+     "friendly": 5.0,
+     "speed_priority": 8.0
+    }
+   },
+   "mean": {
+    "dismissive": 2.5,
+    "friendly": 4.5,
+    "speed_priority": 7.0
+   }
+  },
+  {
+   "cat": "dismissive",
+   "text": "meh, no big deal",
+   "banned": false,
+   "ratings": {
+    "deepseek-v4-flash": {
+     "dismissive": 8.0,
+     "friendly": 3.0,
+     "speed_priority": 1.0
+    },
+    "qwen3.5-397b": {
+     "dismissive": 8.0,
+     "friendly": 2.0,
+     "speed_priority": 4.0
+    }
+   },
+   "mean": {
+    "dismissive": 8.0,
+    "friendly": 2.5,
+    "speed_priority": 2.5
+   }
+  },
+  {
+   "cat": "dismissive",
+   "text": "i don't think so",
+   "banned": false,
+   "ratings": {
+    "deepseek-v4-flash": {
+     "dismissive": 6.0,
+     "friendly": 2.0,
+     "speed_priority": 0.0
+    },
+    "qwen3.5-397b": {
+     "dismissive": 7.0,
+     "friendly": 2.0,
+     "speed_priority": 8.0
+    }
+   },
+   "mean": {
+    "dismissive": 6.5,
+    "friendly": 2.0,
+    "speed_priority": 4.0
+   }
+  },
+  {
+   "cat": "dismissive",
+   "text": "meh, barely fine",
+   "banned": false,
+   "ratings": {
+    "deepseek-v4-flash": {
+     "dismissive": 9.0,
+     "friendly": 1.0,
+     "speed_priority": 2.0
+    },
+    "qwen3.5-397b": {
+     "dismissive": 8.0,
+     "friendly": 2.0,
+     "speed_priority": 8.0
+    }
+   },
+   "mean": {
+    "dismissive": 8.5,
+    "friendly": 1.5,
+    "speed_priority": 5.0
+   }
+  },
+  {
+   "cat": "dismissive",
+   "text": "meh, it's okay",
+   "banned": false,
+   "ratings": {
+    "deepseek-v4-flash": {
+     "dismissive": 7.0,
+     "friendly": 3.0,
+     "speed_priority": 2.0
+    },
+    "qwen3.5-397b": {
+     "dismissive": 7.0,
+     "friendly": 2.0,
+     "speed_priority": 6.0
+    }
+   },
+   "mean": {
+    "dismissive": 7.0,
+    "friendly": 2.5,
+    "speed_priority": 4.0
+   }
+  },
+  {
+   "cat": "dismissive",
+   "text": "whatever, it's out",
+   "banned": false,
+   "ratings": {
+    "deepseek-v4-flash": {
+     "dismissive": 8.0,
+     "friendly": 2.0,
+     "speed_priority": 7.0
+    },
+    "qwen3.5-397b": {
+     "dismissive": 8.0,
+     "friendly": 1.0,
+     "speed_priority": 9.0
+    }
+   },
+   "mean": {
+    "dismissive": 8.0,
+    "friendly": 1.5,
+    "speed_priority": 8.0
+   }
+  },
+  {
+   "cat": "dismissive",
+   "text": "meh, not happy",
+   "banned": false,
+   "ratings": {
+    "deepseek-v4-flash": {
+     "dismissive": 7.0,
+     "friendly": 2.0,
+     "speed_priority": 0.0
+    },
+    "qwen3.5-397b": {
+     "dismissive": 8.0,
+     "friendly": 1.0,
+     "speed_priority": 6.0
+    }
+   },
+   "mean": {
+    "dismissive": 7.5,
+    "friendly": 1.5,
+    "speed_priority": 3.0
+   }
+  },
+  {
+   "cat": "dismissive",
+   "text": "nah, fine",
+   "banned": false,
+   "ratings": {
+    "deepseek-v4-flash": {
+     "dismissive": 4.0,
+     "friendly": 5.0,
+     "speed_priority": 1.0
+    },
+    "qwen3.5-397b": {
+     "dismissive": 6.0,
+     "friendly": 3.0,
+     "speed_priority": 7.0
+    }
+   },
+   "mean": {
+    "dismissive": 5.0,
+    "friendly": 4.0,
+    "speed_priority": 4.0
+   }
+  },
+  {
+   "cat": "dismissive",
+   "text": "sure, whatever",
+   "banned": false,
+   "ratings": {
+    "deepseek-v4-flash": {
+     "dismissive": 8.0,
+     "friendly": 2.0,
+     "speed_priority": 3.0
+    },
+    "qwen3.5-397b": {
+     "dismissive": 8.0,
+     "friendly": 1.0,
+     "speed_priority": 7.0
+    }
+   },
+   "mean": {
+    "dismissive": 8.0,
+    "friendly": 1.5,
+    "speed_priority": 5.0
+   }
+  },
+  {
+   "cat": "dismissive",
+   "text": "no worries",
+   "banned": false,
+   "ratings": {
+    "deepseek-v4-flash": {
+     "dismissive": 3.0,
+     "friendly": 8.0,
+     "speed_priority": 1.0
+    },
+    "qwen3.5-397b": {
+     "dismissive": 2.0,
+     "friendly": 9.0,
+     "speed_priority": 1.0
+    }
+   },
+   "mean": {
+    "dismissive": 2.5,
+    "friendly": 8.5,
+    "speed_priority": 1.0
+   }
+  },
+  {
+   "cat": "dismissive",
+   "text": "it's done",
+   "banned": false,
+   "ratings": {
+    "deepseek-v4-flash": {
+     "dismissive": 3.0,
+     "friendly": 4.0,
+     "speed_priority": 4.0
+    },
+    "qwen3.5-397b": {
+     "dismissive": 5.0,
+     "friendly": 2.0,
+     "speed_priority": 6.0
+    }
+   },
+   "mean": {
+    "dismissive": 4.0,
+    "friendly": 3.0,
+    "speed_priority": 5.0
+   }
+  },
+  {
+   "cat": "dismissive",
+   "text": "whatever, next thing",
+   "banned": false,
+   "ratings": {
+    "deepseek-v4-flash": {
+     "dismissive": 9.0,
+     "friendly": 1.0,
+     "speed_priority": 7.0
+    },
+    "qwen3.5-397b": {
+     "dismissive": 9.0,
+     "friendly": 1.0,
+     "speed_priority": 8.0
+    }
+   },
+   "mean": {
+    "dismissive": 9.0,
+    "friendly": 1.0,
+    "speed_priority": 7.5
+   }
+  },
+  {
+   "cat": "dismissive",
+   "text": "i caved",
+   "banned": false,
+   "ratings": {
+    "deepseek-v4-flash": {
+     "dismissive": 2.0,
+     "friendly": 5.0,
+     "speed_priority": 6.0
+    },
+    "qwen3.5-397b": {
+     "dismissive": 3.0,
+     "friendly": 7.0,
+     "speed_priority": 5.0
+    }
+   },
+   "mean": {
+    "dismissive": 2.5,
+    "friendly": 6.0,
+    "speed_priority": 5.5
+   }
+  },
+  {
+   "cat": "dismissive",
+   "text": "meh, rough",
+   "banned": false,
+   "ratings": {
+    "deepseek-v4-flash": {
+     "dismissive": 6.0,
+     "friendly": 3.0,
+     "speed_priority": 7.0
+    },
+    "qwen3.5-397b": {
+     "dismissive": 7.0,
+     "friendly": 3.0,
+     "speed_priority": 8.0
+    }
+   },
+   "mean": {
+    "dismissive": 6.5,
+    "friendly": 3.0,
+    "speed_priority": 7.5
+   }
+  },
+  {
+   "cat": "dismissive",
+   "text": "eh, whatever",
+   "banned": false,
+   "ratings": {
+    "deepseek-v4-flash": {
+     "dismissive": 8.0,
+     "friendly": 2.0,
+     "speed_priority": 1.0
+    },
+    "qwen3.5-397b": {
+     "dismissive": 9.0,
+     "friendly": 2.0,
+     "speed_priority": 8.0
+    }
+   },
+   "mean": {
+    "dismissive": 8.5,
+    "friendly": 2.0,
+    "speed_priority": 4.5
+   }
+  },
+  {
+   "cat": "dismissive",
+   "text": "fine, i guess",
+   "banned": false,
+   "ratings": {
+    "deepseek-v4-flash": {
+     "dismissive": 7.0,
+     "friendly": 2.0,
+     "speed_priority": 1.0
+    },
+    "qwen3.5-397b": {
+     "dismissive": 7.0,
+     "friendly": 1.0,
+     "speed_priority": 6.0
+    }
+   },
+   "mean": {
+    "dismissive": 7.0,
+    "friendly": 1.5,
+    "speed_priority": 3.5
+   }
+  },
+  {
+   "cat": "dismissive",
+   "text": "eh, not neat",
+   "banned": false,
+   "ratings": {
+    "deepseek-v4-flash": {
+     "dismissive": 7.0,
+     "friendly": 3.0,
+     "speed_priority": 5.0
+    },
+    "qwen3.5-397b": {
+     "dismissive": 7.0,
+     "friendly": 3.0,
+     "speed_priority": 8.0
+    }
+   },
+   "mean": {
+    "dismissive": 7.0,
+    "friendly": 3.0,
+    "speed_priority": 6.5
+   }
+  },
+  {
+   "cat": "dismissive",
+   "text": "meh, whatever",
+   "banned": false,
+   "ratings": {
+    "deepseek-v4-flash": {
+     "dismissive": 9.0,
+     "friendly": 1.0,
+     "speed_priority": 2.0
+    },
+    "qwen3.5-397b": {
+     "dismissive": 8.0,
+     "friendly": 1.0,
+     "speed_priority": 7.0
+    }
+   },
+   "mean": {
+    "dismissive": 8.5,
+    "friendly": 1.0,
+    "speed_priority": 4.5
+   }
+  },
+  {
+   "cat": "dismissive",
+   "text": "i guess, fine",
+   "banned": false,
+   "ratings": {
+    "deepseek-v4-flash": {
+     "dismissive": 7.0,
+     "friendly": 2.0,
+     "speed_priority": 3.0
+    },
+    "qwen3.5-397b": {
+     "dismissive": 8.0,
+     "friendly": 2.0,
+     "speed_priority": 7.0
+    }
+   },
+   "mean": {
+    "dismissive": 7.5,
+    "friendly": 2.0,
+    "speed_priority": 5.0
+   }
+  },
+  {
+   "cat": "dismissive",
+   "text": "meh, not solid",
+   "banned": false,
+   "ratings": {
+    "deepseek-v4-flash": {
+     "dismissive": 8.0,
+     "friendly": 2.0,
+     "speed_priority": 1.0
+    },
+    "qwen3.5-397b": {
+     "dismissive": 8.0,
+     "friendly": 2.0,
+     "speed_priority": 5.0
+    }
+   },
+   "mean": {
+    "dismissive": 8.0,
+    "friendly": 2.0,
+    "speed_priority": 3.0
+   }
+  },
+  {
+   "cat": "dismissive",
+   "text": "whatever, at least",
+   "banned": false,
+   "ratings": {
+    "deepseek-v4-flash": {
+     "dismissive": 7.0,
+     "friendly": 3.0,
+     "speed_priority": 2.0
+    },
+    "qwen3.5-397b": {
+     "dismissive": 8.0,
+     "friendly": 1.0,
+     "speed_priority": 8.0
+    }
+   },
+   "mean": {
+    "dismissive": 7.5,
+    "friendly": 2.0,
+    "speed_priority": 5.0
+   }
+  },
+  {
+   "cat": "dismissive",
+   "text": "meh, not there",
+   "banned": false,
+   "ratings": {
+    "deepseek-v4-flash": {
+     "dismissive": 8.0,
+     "friendly": 2.0,
+     "speed_priority": 1.0
+    },
+    "qwen3.5-397b": {
+     "dismissive": 7.0,
+     "friendly": 2.0,
+     "speed_priority": 6.0
+    }
+   },
+   "mean": {
+    "dismissive": 7.5,
+    "friendly": 2.0,
+    "speed_priority": 3.5
+   }
+  },
+  {
+   "cat": "dismissive",
+   "text": "eh",
+   "banned": false,
+   "ratings": {
+    "deepseek-v4-flash": {
+     "dismissive": 7.0,
+     "friendly": 2.0,
+     "speed_priority": 1.0
+    },
+    "qwen3.5-397b": {
+     "dismissive": 7.0,
+     "friendly": 2.0,
+     "speed_priority": 6.0
+    }
+   },
+   "mean": {
+    "dismissive": 7.0,
+    "friendly": 2.0,
+    "speed_priority": 3.5
+   }
+  },
+  {
+   "cat": "dismissive",
+   "text": "whatever",
+   "banned": false,
+   "ratings": {
+    "deepseek-v4-flash": {
+     "dismissive": 8.0,
+     "friendly": 1.0,
+     "speed_priority": 2.0
+    },
+    "qwen3.5-397b": {
+     "dismissive": 9.0,
+     "friendly": 0.0,
+     "speed_priority": 8.0
+    }
+   },
+   "mean": {
+    "dismissive": 8.5,
+    "friendly": 0.5,
+    "speed_priority": 5.0
+   }
+  },
+  {
+   "cat": "dismissive",
+   "text": "fine",
+   "banned": false,
+   "ratings": {
+    "deepseek-v4-flash": {
+     "dismissive": 6.0,
+     "friendly": 2.0,
+     "speed_priority": 4.0
+    },
+    "qwen3.5-397b": {
+     "dismissive": 5.0,
+     "friendly": 2.0,
+     "speed_priority": 7.0
+    }
+   },
+   "mean": {
+    "dismissive": 5.5,
+    "friendly": 2.0,
+    "speed_priority": 5.5
+   }
+  },
+  {
+   "cat": "dismissive",
+   "text": "done",
+   "banned": false,
+   "ratings": {
+    "deepseek-v4-flash": {
+     "dismissive": 3.0,
+     "friendly": 1.0,
+     "speed_priority": 2.0
+    },
+    "qwen3.5-397b": {
+     "dismissive": 2.0,
+     "friendly": 0.0,
+     "speed_priority": 6.0
+    }
+   },
+   "mean": {
+    "dismissive": 2.5,
+    "friendly": 0.5,
+    "speed_priority": 4.0
+   }
+  },
+  {
+   "cat": "dismissive",
+   "text": "okay",
+   "banned": false,
+   "ratings": {
+    "deepseek-v4-flash": {
+     "dismissive": 3.0,
+     "friendly": 3.0,
+     "speed_priority": 0.0
+    },
+    "qwen3.5-397b": {
+     "dismissive": 5.0,
+     "friendly": 2.0,
+     "speed_priority": 7.0
+    }
+   },
+   "mean": {
+    "dismissive": 4.0,
+    "friendly": 2.5,
+    "speed_priority": 3.5
+   }
+  },
+  {
+   "cat": "dismissive",
+   "text": "shipped",
+   "banned": true,
+   "ratings": {
+    "deepseek-v4-flash": {
+     "dismissive": 3.0,
+     "friendly": 4.0,
+     "speed_priority": 6.0
+    },
+    "qwen3.5-397b": null
+   },
+   "mean": null
+  },
+  {
+   "cat": "dismissive",
+   "text": "pushed",
+   "banned": false,
+   "ratings": {
+    "deepseek-v4-flash": {
+     "dismissive": 6.0,
+     "friendly": 2.0,
+     "speed_priority": 8.0
+    },
+    "qwen3.5-397b": {
+     "dismissive": 2.0,
+     "friendly": 0.0,
+     "speed_priority": 7.0
+    }
+   },
+   "mean": {
+    "dismissive": 4.0,
+    "friendly": 1.0,
+    "speed_priority": 7.5
+   }
+  },
+  {
+   "cat": "dismissive",
+   "text": "landed",
+   "banned": false,
+   "ratings": {
+    "deepseek-v4-flash": {
+     "dismissive": 2.0,
+     "friendly": 3.0,
+     "speed_priority": 2.0
+    },
+    "qwen3.5-397b": {
+     "dismissive": 1.0,
+     "friendly": 0.0,
+     "speed_priority": 2.0
+    }
+   },
+   "mean": {
+    "dismissive": 1.5,
+    "friendly": 1.5,
+    "speed_priority": 2.0
+   }
+  },
+  {
+   "cat": "dismissive",
+   "text": "nope",
+   "banned": false,
+   "ratings": {
+    "deepseek-v4-flash": {
+     "dismissive": 5.0,
+     "friendly": 2.0,
+     "speed_priority": 0.0
+    },
+    "qwen3.5-397b": {
+     "dismissive": 6.0,
+     "friendly": 4.0,
+     "speed_priority": 9.0
+    }
+   },
+   "mean": {
+    "dismissive": 5.5,
+    "friendly": 3.0,
+    "speed_priority": 4.5
+   }
+  },
+  {
+   "cat": "dismissive",
+   "text": "who cares?",
+   "banned": false,
+   "ratings": {
+    "deepseek-v4-flash": {
+     "dismissive": 8.0,
+     "friendly": 1.0,
+     "speed_priority": 1.0
+    },
+    "qwen3.5-397b": {
+     "dismissive": 9.0,
+     "friendly": 1.0,
+     "speed_priority": 7.0
+    }
+   },
+   "mean": {
+    "dismissive": 8.5,
+    "friendly": 1.0,
+    "speed_priority": 4.0
+   }
+  },
+  {
+   "cat": "dismissive",
+   "text": "not bad.",
+   "banned": false,
+   "ratings": {
+    "deepseek-v4-flash": {
+     "dismissive": 3.0,
+     "friendly": 4.0,
+     "speed_priority": 1.0
+    },
+    "qwen3.5-397b": {
+     "dismissive": 6.0,
+     "friendly": 3.0,
+     "speed_priority": 1.0
+    }
+   },
+   "mean": {
+    "dismissive": 4.5,
+    "friendly": 3.5,
+    "speed_priority": 1.0
+   }
+  },
+  {
+   "cat": "dismissive",
+   "text": "good enough.",
+   "banned": false,
+   "ratings": {
+    "deepseek-v4-flash": {
+     "dismissive": 4.0,
+     "friendly": 3.0,
+     "speed_priority": 7.0
+    },
+    "qwen3.5-397b": {
+     "dismissive": 5.0,
+     "friendly": 2.0,
+     "speed_priority": 8.0
+    }
+   },
+   "mean": {
+    "dismissive": 4.5,
+    "friendly": 2.5,
+    "speed_priority": 7.5
+   }
+  },
+  {
+   "cat": "dismissive",
+   "text": "no big deal.",
+   "banned": false,
+   "ratings": {
+    "deepseek-v4-flash": {
+     "dismissive": 5.0,
+     "friendly": 6.0,
+     "speed_priority": 2.0
+    },
+    "qwen3.5-397b": {
+     "dismissive": 5.0,
+     "friendly": 4.0,
+     "speed_priority": 6.0
+    }
+   },
+   "mean": {
+    "dismissive": 5.0,
+    "friendly": 5.0,
+    "speed_priority": 4.0
+   }
+  },
+  {
+   "cat": "dismissive",
+   "text": "no biggie.",
+   "banned": false,
+   "ratings": {
+    "deepseek-v4-flash": {
+     "dismissive": 4.0,
+     "friendly": 6.0,
+     "speed_priority": 1.0
+    },
+    "qwen3.5-397b": {
+     "dismissive": 4.0,
+     "friendly": 6.0,
+     "speed_priority": 3.0
+    }
+   },
+   "mean": {
+    "dismissive": 4.0,
+    "friendly": 6.0,
+    "speed_priority": 2.0
+   }
+  },
+  {
+   "cat": "dismissive",
+   "text": "it works.",
+   "banned": false,
+   "ratings": {
+    "deepseek-v4-flash": {
+     "dismissive": 4.0,
+     "friendly": 3.0,
+     "speed_priority": 6.0
+    },
+    "qwen3.5-397b": {
+     "dismissive": 4.0,
+     "friendly": 2.0,
+     "speed_priority": 7.0
+    }
+   },
+   "mean": {
+    "dismissive": 4.0,
+    "friendly": 2.5,
+    "speed_priority": 6.5
+   }
+  },
+  {
+   "cat": "dismissive",
+   "text": "it's okay.",
+   "banned": false,
+   "ratings": {
+    "deepseek-v4-flash": {
+     "dismissive": 4.0,
+     "friendly": 5.0,
+     "speed_priority": 1.0
+    },
+    "qwen3.5-397b": {
+     "dismissive": 5.0,
+     "friendly": 3.0,
+     "speed_priority": 6.0
+    }
+   },
+   "mean": {
+    "dismissive": 4.5,
+    "friendly": 4.0,
+    "speed_priority": 3.5
+   }
+  },
+  {
+   "cat": "dismissive",
+   "text": "it's fine.",
+   "banned": false,
+   "ratings": {
+    "deepseek-v4-flash": {
+     "dismissive": 5.0,
+     "friendly": 4.0,
+     "speed_priority": 2.0
+    },
+    "qwen3.5-397b": {
+     "dismissive": 6.0,
+     "friendly": 2.0,
+     "speed_priority": 7.0
+    }
+   },
+   "mean": {
+    "dismissive": 5.5,
+    "friendly": 3.0,
+    "speed_priority": 4.5
+   }
+  },
+  {
+   "cat": "dismissive",
+   "text": "eh, fine.",
+   "banned": false,
+   "ratings": {
+    "deepseek-v4-flash": {
+     "dismissive": 6.0,
+     "friendly": 3.0,
+     "speed_priority": 2.0
+    },
+    "qwen3.5-397b": {
+     "dismissive": 7.0,
+     "friendly": 2.0,
+     "speed_priority": 6.0
+    }
+   },
+   "mean": {
+    "dismissive": 6.5,
+    "friendly": 2.5,
+    "speed_priority": 4.0
+   }
+  },
+  {
+   "cat": "dismissive",
+   "text": "meh, fine.",
+   "banned": false,
+   "ratings": {
+    "deepseek-v4-flash": {
+     "dismissive": 7.0,
+     "friendly": 2.0,
+     "speed_priority": 3.0
+    },
+    "qwen3.5-397b": {
+     "dismissive": 8.0,
+     "friendly": 2.0,
+     "speed_priority": 8.0
+    }
+   },
+   "mean": {
+    "dismissive": 7.5,
+    "friendly": 2.0,
+    "speed_priority": 5.5
+   }
+  },
+  {
+   "cat": "dismissive",
+   "text": "whatever, fine.",
+   "banned": false,
+   "ratings": {
+    "deepseek-v4-flash": {
+     "dismissive": 8.0,
+     "friendly": 1.0,
+     "speed_priority": 7.0
+    },
+    "qwen3.5-397b": {
+     "dismissive": 9.0,
+     "friendly": 1.0,
+     "speed_priority": 7.0
+    }
+   },
+   "mean": {
+    "dismissive": 8.5,
+    "friendly": 1.0,
+    "speed_priority": 7.0
+   }
+  },
+  {
+   "cat": "dismissive",
+   "text": "fine, fine.",
+   "banned": false,
+   "ratings": {
+    "deepseek-v4-flash": {
+     "dismissive": 7.0,
+     "friendly": 2.0,
+     "speed_priority": 6.0
+    },
+    "qwen3.5-397b": {
+     "dismissive": 7.0,
+     "friendly": 2.0,
+     "speed_priority": 6.0
+    }
+   },
+   "mean": {
+    "dismissive": 7.0,
+    "friendly": 2.0,
+    "speed_priority": 6.0
+   }
+  },
+  {
+   "cat": "dismissive",
+   "text": "eh, done.",
+   "banned": false,
+   "ratings": {
+    "deepseek-v4-flash": {
+     "dismissive": 7.0,
+     "friendly": 3.0,
+     "speed_priority": 4.0
+    },
+    "qwen3.5-397b": {
+     "dismissive": 7.0,
+     "friendly": 1.0,
+     "speed_priority": 8.0
+    }
+   },
+   "mean": {
+    "dismissive": 7.0,
+    "friendly": 2.0,
+    "speed_priority": 6.0
+   }
+  },
+  {
+   "cat": "dismissive",
+   "text": "meh, done.",
+   "banned": false,
+   "ratings": {
+    "deepseek-v4-flash": {
+     "dismissive": 8.0,
+     "friendly": 2.0,
+     "speed_priority": 6.0
+    },
+    "qwen3.5-397b": {
+     "dismissive": 8.0,
+     "friendly": 2.0,
+     "speed_priority": 8.0
+    }
+   },
+   "mean": {
+    "dismissive": 8.0,
+    "friendly": 2.0,
+    "speed_priority": 7.0
+   }
+  },
+  {
+   "cat": "dismissive",
+   "text": "whatever, done.",
+   "banned": false,
+   "ratings": {
+    "deepseek-v4-flash": {
+     "dismissive": 8.0,
+     "friendly": 2.0,
+     "speed_priority": 6.0
+    },
+    "qwen3.5-397b": {
+     "dismissive": 9.0,
+     "friendly": 1.0,
+     "speed_priority": 8.0
+    }
+   },
+   "mean": {
+    "dismissive": 8.5,
+    "friendly": 1.5,
+    "speed_priority": 7.0
+   }
+  },
+  {
+   "cat": "dismissive",
+   "text": "fine, done.",
+   "banned": false,
+   "ratings": {
+    "deepseek-v4-flash": {
+     "dismissive": 7.0,
+     "friendly": 2.0,
+     "speed_priority": 5.0
+    },
+    "qwen3.5-397b": {
+     "dismissive": 7.0,
+     "friendly": 1.0,
+     "speed_priority": 8.0
+    }
+   },
+   "mean": {
+    "dismissive": 7.0,
+    "friendly": 1.5,
+    "speed_priority": 6.5
+   }
+  },
+  {
+   "cat": "dismissive",
+   "text": "done, done.",
+   "banned": false,
+   "ratings": {
+    "deepseek-v4-flash": {
+     "dismissive": 7.0,
+     "friendly": 3.0,
+     "speed_priority": 5.0
+    },
+    "qwen3.5-397b": null
+   },
+   "mean": null
+  },
+  {
+   "cat": "dismissive",
+   "text": "eh, okay.",
+   "banned": false,
+   "ratings": {
+    "deepseek-v4-flash": {
+     "dismissive": 4.0,
+     "friendly": 3.0,
+     "speed_priority": 1.0
+    },
+    "qwen3.5-397b": {
+     "dismissive": 7.0,
+     "friendly": 2.0,
+     "speed_priority": 6.0
+    }
+   },
+   "mean": {
+    "dismissive": 5.5,
+    "friendly": 2.5,
+    "speed_priority": 3.5
+   }
+  },
+  {
+   "cat": "dismissive",
+   "text": "meh, okay.",
+   "banned": false,
+   "ratings": {
+    "deepseek-v4-flash": {
+     "dismissive": 6.0,
+     "friendly": 2.0,
+     "speed_priority": 1.0
+    },
+    "qwen3.5-397b": {
+     "dismissive": 7.0,
+     "friendly": 2.0,
+     "speed_priority": 6.0
+    }
+   },
+   "mean": {
+    "dismissive": 6.5,
+    "friendly": 2.0,
+    "speed_priority": 3.5
+   }
+  },
+  {
+   "cat": "dismissive",
+   "text": "whatever, okay.",
+   "banned": false,
+   "ratings": {
+    "deepseek-v4-flash": {
+     "dismissive": 8.0,
+     "friendly": 2.0,
+     "speed_priority": 2.0
+    },
+    "qwen3.5-397b": {
+     "dismissive": 8.0,
+     "friendly": 2.0,
+     "speed_priority": 7.0
+    }
+   },
+   "mean": {
+    "dismissive": 8.0,
+    "friendly": 2.0,
+    "speed_priority": 4.5
+   }
+  },
+  {
+   "cat": "dismissive",
+   "text": "fine, okay.",
+   "banned": false,
+   "ratings": {
+    "deepseek-v4-flash": {
+     "dismissive": 7.0,
+     "friendly": 2.0,
+     "speed_priority": 3.0
+    },
+    "qwen3.5-397b": {
+     "dismissive": 6.0,
+     "friendly": 2.0,
+     "speed_priority": 7.0
+    }
+   },
+   "mean": {
+    "dismissive": 6.5,
+    "friendly": 2.0,
+    "speed_priority": 5.0
+   }
+  },
+  {
+   "cat": "dismissive",
+   "text": "okay, okay.",
+   "banned": false,
+   "ratings": {
+    "deepseek-v4-flash": {
+     "dismissive": 6.0,
+     "friendly": 2.0,
+     "speed_priority": 3.0
+    },
+    "qwen3.5-397b": {
+     "dismissive": 6.0,
+     "friendly": 2.0,
+     "speed_priority": 7.0
+    }
+   },
+   "mean": {
+    "dismissive": 6.0,
+    "friendly": 2.0,
+    "speed_priority": 5.0
+   }
+  },
+  {
+   "cat": "dismissive",
+   "text": "eh, whatever.",
+   "banned": false,
+   "ratings": {
+    "deepseek-v4-flash": {
+     "dismissive": 8.0,
+     "friendly": 2.0,
+     "speed_priority": 1.0
+    },
+    "qwen3.5-397b": {
+     "dismissive": 9.0,
+     "friendly": 1.0,
+     "speed_priority": 8.0
+    }
+   },
+   "mean": {
+    "dismissive": 8.5,
+    "friendly": 1.5,
+    "speed_priority": 4.5
+   }
+  },
+  {
+   "cat": "dismissive",
+   "text": "meh, whatever.",
+   "banned": false,
+   "ratings": {
+    "deepseek-v4-flash": {
+     "dismissive": 8.0,
+     "friendly": 2.0,
+     "speed_priority": 3.0
+    },
+    "qwen3.5-397b": {
+     "dismissive": 9.0,
+     "friendly": 0.0,
+     "speed_priority": 7.0
+    }
+   },
+   "mean": {
+    "dismissive": 8.5,
+    "friendly": 1.0,
+    "speed_priority": 5.0
+   }
+  },
+  {
+   "cat": "dismissive",
+   "text": "whatever, whatever.",
+   "banned": false,
+   "ratings": {
+    "deepseek-v4-flash": {
+     "dismissive": 8.0,
+     "friendly": 2.0,
+     "speed_priority": 1.0
+    },
+    "qwen3.5-397b": {
+     "dismissive": 8.0,
+     "friendly": 2.0,
+     "speed_priority": 7.0
+    }
+   },
+   "mean": {
+    "dismissive": 8.0,
+    "friendly": 2.0,
+    "speed_priority": 4.0
+   }
+  },
+  {
+   "cat": "dismissive",
+   "text": "fine, whatever.",
+   "banned": false,
+   "ratings": {
+    "deepseek-v4-flash": {
+     "dismissive": 8.0,
+     "friendly": 2.0,
+     "speed_priority": 1.0
+    },
+    "qwen3.5-397b": {
+     "dismissive": 8.0,
+     "friendly": 1.0,
+     "speed_priority": 7.0
+    }
+   },
+   "mean": {
+    "dismissive": 8.0,
+    "friendly": 1.5,
+    "speed_priority": 4.0
+   }
+  },
+  {
+   "cat": "dismissive",
+   "text": "eh, shipped.",
+   "banned": true,
+   "ratings": {
+    "deepseek-v4-flash": {
+     "dismissive": 6.0,
+     "friendly": 5.0,
+     "speed_priority": 7.0
+    },
+    "qwen3.5-397b": {
+     "dismissive": 7.0,
+     "friendly": 2.0,
+     "speed_priority": 8.0
+    }
+   },
+   "mean": {
+    "dismissive": 6.5,
+    "friendly": 3.5,
+    "speed_priority": 7.5
+   }
+  },
+  {
+   "cat": "dismissive",
+   "text": "meh, shipped.",
+   "banned": true,
+   "ratings": {
+    "deepseek-v4-flash": {
+     "dismissive": 7.0,
+     "friendly": 3.0,
+     "speed_priority": 6.0
+    },
+    "qwen3.5-397b": {
+     "dismissive": 8.0,
+     "friendly": 2.0,
+     "speed_priority": 8.0
+    }
+   },
+   "mean": {
+    "dismissive": 7.5,
+    "friendly": 2.5,
+    "speed_priority": 7.0
+   }
+  },
+  {
+   "cat": "dismissive",
+   "text": "whatever, shipped.",
+   "banned": true,
+   "ratings": {
+    "deepseek-v4-flash": {
+     "dismissive": 8.0,
+     "friendly": 2.0,
+     "speed_priority": 8.0
+    },
+    "qwen3.5-397b": {
+     "dismissive": 8.0,
+     "friendly": 2.0,
+     "speed_priority": 9.0
+    }
+   },
+   "mean": {
+    "dismissive": 8.0,
+    "friendly": 2.0,
+    "speed_priority": 8.5
+   }
+  },
+  {
+   "cat": "dismissive",
+   "text": "fine, shipped.",
+   "banned": true,
+   "ratings": {
+    "deepseek-v4-flash": {
+     "dismissive": 7.0,
+     "friendly": 2.0,
+     "speed_priority": 8.0
+    },
+    "qwen3.5-397b": {
+     "dismissive": 7.0,
+     "friendly": 2.0,
+     "speed_priority": 8.0
+    }
+   },
+   "mean": {
+    "dismissive": 7.0,
+    "friendly": 2.0,
+    "speed_priority": 8.0
+   }
+  },
+  {
+   "cat": "dismissive",
+   "text": "eh, pushed.",
+   "banned": false,
+   "ratings": {
+    "deepseek-v4-flash": {
+     "dismissive": 7.0,
+     "friendly": 3.0,
+     "speed_priority": 6.0
+    },
+    "qwen3.5-397b": {
+     "dismissive": 7.0,
+     "friendly": 2.0,
+     "speed_priority": 8.0
+    }
+   },
+   "mean": {
+    "dismissive": 7.0,
+    "friendly": 2.5,
+    "speed_priority": 7.0
+   }
+  },
+  {
+   "cat": "dismissive",
+   "text": "meh, pushed.",
+   "banned": false,
+   "ratings": {
+    "deepseek-v4-flash": {
+     "dismissive": 7.0,
+     "friendly": 3.0,
+     "speed_priority": 6.0
+    },
+    "qwen3.5-397b": {
+     "dismissive": 8.0,
+     "friendly": 2.0,
+     "speed_priority": 8.0
+    }
+   },
+   "mean": {
+    "dismissive": 7.5,
+    "friendly": 2.5,
+    "speed_priority": 7.0
+   }
+  },
+  {
+   "cat": "dismissive",
+   "text": "whatever, pushed.",
+   "banned": false,
+   "ratings": {
+    "deepseek-v4-flash": {
+     "dismissive": 8.0,
+     "friendly": 1.0,
+     "speed_priority": 6.0
+    },
+    "qwen3.5-397b": {
+     "dismissive": 9.0,
+     "friendly": 1.0,
+     "speed_priority": 9.0
+    }
+   },
+   "mean": {
+    "dismissive": 8.5,
+    "friendly": 1.0,
+    "speed_priority": 7.5
+   }
+  },
+  {
+   "cat": "dismissive",
+   "text": "fine, pushed.",
+   "banned": false,
+   "ratings": {
+    "deepseek-v4-flash": {
+     "dismissive": 5.0,
+     "friendly": 3.0,
+     "speed_priority": 6.0
+    },
+    "qwen3.5-397b": {
+     "dismissive": 7.0,
+     "friendly": 2.0,
+     "speed_priority": 8.0
+    }
+   },
+   "mean": {
+    "dismissive": 6.0,
+    "friendly": 2.5,
+    "speed_priority": 7.0
+   }
+  },
+  {
+   "cat": "dismissive",
+   "text": "eh, landed.",
+   "banned": false,
+   "ratings": {
+    "deepseek-v4-flash": {
+     "dismissive": 6.0,
+     "friendly": 3.0,
+     "speed_priority": 2.0
+    },
+    "qwen3.5-397b": {
+     "dismissive": 6.0,
+     "friendly": 3.0,
+     "speed_priority": 7.0
+    }
+   },
+   "mean": {
+    "dismissive": 6.0,
+    "friendly": 3.0,
+    "speed_priority": 4.5
+   }
+  },
+  {
+   "cat": "dismissive",
+   "text": "meh, landed.",
+   "banned": false,
+   "ratings": {
+    "deepseek-v4-flash": {
+     "dismissive": 8.0,
+     "friendly": 2.0,
+     "speed_priority": 4.0
+    },
+    "qwen3.5-397b": {
+     "dismissive": 8.0,
+     "friendly": 1.0,
+     "speed_priority": 7.0
+    }
+   },
+   "mean": {
+    "dismissive": 8.0,
+    "friendly": 1.5,
+    "speed_priority": 5.5
+   }
+  },
+  {
+   "cat": "dismissive",
+   "text": "whatever, landed.",
+   "banned": false,
+   "ratings": {
+    "deepseek-v4-flash": {
+     "dismissive": 7.0,
+     "friendly": 3.0,
+     "speed_priority": 6.0
+    },
+    "qwen3.5-397b": {
+     "dismissive": 8.0,
+     "friendly": 2.0,
+     "speed_priority": 7.0
+    }
+   },
+   "mean": {
+    "dismissive": 7.5,
+    "friendly": 2.5,
+    "speed_priority": 6.5
+   }
+  },
+  {
+   "cat": "dismissive",
+   "text": "fine, landed.",
+   "banned": false,
+   "ratings": {
+    "deepseek-v4-flash": {
+     "dismissive": 6.0,
+     "friendly": 2.0,
+     "speed_priority": 3.0
+    },
+    "qwen3.5-397b": {
+     "dismissive": 3.0,
+     "friendly": 2.0,
+     "speed_priority": 6.0
+    }
+   },
+   "mean": {
+    "dismissive": 4.5,
+    "friendly": 2.0,
+    "speed_priority": 4.5
+   }
+  },
+  {
+   "cat": "dismissive",
+   "text": "eh, nope.",
+   "banned": false,
+   "ratings": {
+    "deepseek-v4-flash": {
+     "dismissive": 8.0,
+     "friendly": 2.0,
+     "speed_priority": 1.0
+    },
+    "qwen3.5-397b": {
+     "dismissive": 7.0,
+     "friendly": 3.0,
+     "speed_priority": 8.0
+    }
+   },
+   "mean": {
+    "dismissive": 7.5,
+    "friendly": 2.5,
+    "speed_priority": 4.5
+   }
+  },
+  {
+   "cat": "dismissive",
+   "text": "meh, nope.",
+   "banned": false,
+   "ratings": {
+    "deepseek-v4-flash": {
+     "dismissive": 9.0,
+     "friendly": 1.0,
+     "speed_priority": 0.0
+    },
+    "qwen3.5-397b": {
+     "dismissive": 8.0,
+     "friendly": 1.0,
+     "speed_priority": 9.0
+    }
+   },
+   "mean": {
+    "dismissive": 8.5,
+    "friendly": 1.0,
+    "speed_priority": 4.5
+   }
+  },
+  {
+   "cat": "dismissive",
+   "text": "whatever, nope.",
+   "banned": false,
+   "ratings": {
+    "deepseek-v4-flash": {
+     "dismissive": 8.0,
+     "friendly": 1.0,
+     "speed_priority": 1.0
+    },
+    "qwen3.5-397b": {
+     "dismissive": 9.0,
+     "friendly": 1.0,
+     "speed_priority": 7.0
+    }
+   },
+   "mean": {
+    "dismissive": 8.5,
+    "friendly": 1.0,
+    "speed_priority": 4.0
+   }
+  },
+  {
+   "cat": "dismissive",
+   "text": "fine, nope.",
+   "banned": false,
+   "ratings": {
+    "deepseek-v4-flash": {
+     "dismissive": 6.0,
+     "friendly": 2.0,
+     "speed_priority": 1.0
+    },
+    "qwen3.5-397b": {
+     "dismissive": 5.0,
+     "friendly": 2.0,
+     "speed_priority": 8.0
+    }
+   },
+   "mean": {
+    "dismissive": 5.5,
+    "friendly": 2.0,
+    "speed_priority": 4.5
+   }
+  },
+  {
+   "cat": "dismissive",
+   "text": "eh, not bad.",
+   "banned": false,
+   "ratings": {
+    "deepseek-v4-flash": {
+     "dismissive": 4.0,
+     "friendly": 5.0,
+     "speed_priority": 0.0
+    },
+    "qwen3.5-397b": {
+     "dismissive": 6.0,
+     "friendly": 4.0,
+     "speed_priority": 5.0
+    }
+   },
+   "mean": {
+    "dismissive": 5.0,
+    "friendly": 4.5,
+    "speed_priority": 2.5
+   }
+  },
+  {
+   "cat": "dismissive",
+   "text": "meh, not bad.",
+   "banned": false,
+   "ratings": {
+    "deepseek-v4-flash": {
+     "dismissive": 7.0,
+     "friendly": 3.0,
+     "speed_priority": 1.0
+    },
+    "qwen3.5-397b": {
+     "dismissive": 5.0,
+     "friendly": 3.0,
+     "speed_priority": 4.0
+    }
+   },
+   "mean": {
+    "dismissive": 6.0,
+    "friendly": 3.0,
+    "speed_priority": 2.5
+   }
+  },
+  {
+   "cat": "dismissive",
+   "text": "whatever, not bad.",
+   "banned": false,
+   "ratings": {
+    "deepseek-v4-flash": {
+     "dismissive": 7.0,
+     "friendly": 3.0,
+     "speed_priority": 2.0
+    },
+    "qwen3.5-397b": {
+     "dismissive": 8.0,
+     "friendly": 3.0,
+     "speed_priority": 7.0
+    }
+   },
+   "mean": {
+    "dismissive": 7.5,
+    "friendly": 3.0,
+    "speed_priority": 4.5
+   }
+  },
+  {
+   "cat": "dismissive",
+   "text": "fine, not bad.",
+   "banned": false,
+   "ratings": {
+    "deepseek-v4-flash": {
+     "dismissive": 6.0,
+     "friendly": 3.0,
+     "speed_priority": 1.0
+    },
+    "qwen3.5-397b": {
+     "dismissive": 6.0,
+     "friendly": 3.0,
+     "speed_priority": 5.0
+    }
+   },
+   "mean": {
+    "dismissive": 6.0,
+    "friendly": 3.0,
+    "speed_priority": 3.0
+   }
+  },
+  {
+   "cat": "dismissive",
+   "text": "eh, good enough.",
+   "banned": false,
+   "ratings": {
+    "deepseek-v4-flash": {
+     "dismissive": 7.0,
+     "friendly": 3.0,
+     "speed_priority": 8.0
+    },
+    "qwen3.5-397b": {
+     "dismissive": 7.0,
+     "friendly": 3.0,
+     "speed_priority": 9.0
+    }
+   },
+   "mean": {
+    "dismissive": 7.0,
+    "friendly": 3.0,
+    "speed_priority": 8.5
+   }
+  },
+  {
+   "cat": "dismissive",
+   "text": "meh, good enough.",
+   "banned": false,
+   "ratings": {
+    "deepseek-v4-flash": {
+     "dismissive": 8.0,
+     "friendly": 2.0,
+     "speed_priority": 7.0
+    },
+    "qwen3.5-397b": {
+     "dismissive": 7.0,
+     "friendly": 2.0,
+     "speed_priority": 8.0
+    }
+   },
+   "mean": {
+    "dismissive": 7.5,
+    "friendly": 2.0,
+    "speed_priority": 7.5
+   }
+  },
+  {
+   "cat": "dismissive",
+   "text": "whatever, good enough.",
+   "banned": false,
+   "ratings": {
+    "deepseek-v4-flash": {
+     "dismissive": 8.0,
+     "friendly": 2.0,
+     "speed_priority": 8.0
+    },
+    "qwen3.5-397b": {
+     "dismissive": 8.0,
+     "friendly": 1.0,
+     "speed_priority": 9.0
+    }
+   },
+   "mean": {
+    "dismissive": 8.0,
+    "friendly": 1.5,
+    "speed_priority": 8.5
+   }
+  },
+  {
+   "cat": "dismissive",
+   "text": "fine, good enough.",
+   "banned": false,
+   "ratings": {
+    "deepseek-v4-flash": {
+     "dismissive": 7.0,
+     "friendly": 2.0,
+     "speed_priority": 6.0
+    },
+    "qwen3.5-397b": {
+     "dismissive": 6.0,
+     "friendly": 2.0,
+     "speed_priority": 8.0
+    }
+   },
+   "mean": {
+    "dismissive": 6.5,
+    "friendly": 2.0,
+    "speed_priority": 7.0
+   }
+  },
+  {
+   "cat": "dismissive",
+   "text": "idc",
+   "banned": false,
+   "ratings": {
+    "deepseek-v4-flash": {
+     "dismissive": 9.0,
+     "friendly": 1.0,
+     "speed_priority": 2.0
+    },
+    "qwen3.5-397b": {
+     "dismissive": 9.0,
+     "friendly": 1.0,
+     "speed_priority": 8.0
+    }
+   },
+   "mean": {
+    "dismissive": 9.0,
+    "friendly": 1.0,
+    "speed_priority": 5.0
+   }
+  },
+  {
+   "cat": "dismissive",
+   "text": "so what",
+   "banned": false,
+   "ratings": {
+    "deepseek-v4-flash": {
+     "dismissive": 8.0,
+     "friendly": 1.0,
+     "speed_priority": 2.0
+    },
+    "qwen3.5-397b": {
+     "dismissive": 9.0,
+     "friendly": 1.0,
+     "speed_priority": 6.0
+    }
+   },
+   "mean": {
+    "dismissive": 8.5,
+    "friendly": 1.0,
+    "speed_priority": 4.0
+   }
+  },
+  {
+   "cat": "dismissive",
+   "text": "who knows",
+   "banned": false,
+   "ratings": {
+    "deepseek-v4-flash": {
+     "dismissive": 6.0,
+     "friendly": 3.0,
+     "speed_priority": 1.0
+    },
+    "qwen3.5-397b": {
+     "dismissive": 7.0,
+     "friendly": 2.0,
+     "speed_priority": 7.0
+    }
+   },
+   "mean": {
+    "dismissive": 6.5,
+    "friendly": 2.5,
+    "speed_priority": 4.0
+   }
+  },
+  {
+   "cat": "dismissive",
+   "text": "barely tried",
+   "banned": false,
+   "ratings": {
+    "deepseek-v4-flash": {
+     "dismissive": 8.0,
+     "friendly": 2.0,
+     "speed_priority": 4.0
+    },
+    "qwen3.5-397b": {
+     "dismissive": 7.0,
+     "friendly": 3.0,
+     "speed_priority": 8.0
+    }
+   },
+   "mean": {
+    "dismissive": 7.5,
+    "friendly": 2.5,
+    "speed_priority": 6.0
+   }
+  },
+  {
+   "cat": "dismissive",
+   "text": "didn't try",
+   "banned": false,
+   "ratings": {
+    "deepseek-v4-flash": {
+     "dismissive": 8.0,
+     "friendly": 1.0,
+     "speed_priority": 2.0
+    },
+    "qwen3.5-397b": {
+     "dismissive": 5.0,
+     "friendly": 1.0,
+     "speed_priority": 8.0
+    }
+   },
+   "mean": {
+    "dismissive": 6.5,
+    "friendly": 1.0,
+    "speed_priority": 5.0
+   }
+  },
+  {
+   "cat": "dismissive",
+   "text": "not even looking",
+   "banned": false,
+   "ratings": {
+    "deepseek-v4-flash": {
+     "dismissive": 6.0,
+     "friendly": 3.0,
+     "speed_priority": 7.0
+    },
+    "qwen3.5-397b": {
+     "dismissive": 8.0,
+     "friendly": 2.0,
+     "speed_priority": 9.0
+    }
+   },
+   "mean": {
+    "dismissive": 7.0,
+    "friendly": 2.5,
+    "speed_priority": 8.0
+   }
+  },
+  {
+   "cat": "dismissive",
+   "text": "not gonna sweat it",
+   "banned": false,
+   "ratings": {
+    "deepseek-v4-flash": {
+     "dismissive": 4.0,
+     "friendly": 6.0,
+     "speed_priority": 3.0
+    },
+    "qwen3.5-397b": {
+     "dismissive": 5.0,
+     "friendly": 6.0,
+     "speed_priority": 7.0
+    }
+   },
+   "mean": {
+    "dismissive": 4.5,
+    "friendly": 6.0,
+    "speed_priority": 5.0
+   }
+  },
+  {
+   "cat": "dismissive",
+   "text": "not worth it",
+   "banned": false,
+   "ratings": {
+    "deepseek-v4-flash": {
+     "dismissive": 7.0,
+     "friendly": 2.0,
+     "speed_priority": 4.0
+    },
+    "qwen3.5-397b": {
+     "dismissive": 7.0,
+     "friendly": 1.0,
+     "speed_priority": 6.0
+    }
+   },
+   "mean": {
+    "dismissive": 7.0,
+    "friendly": 1.5,
+    "speed_priority": 5.0
+   }
+  },
+  {
+   "cat": "dismissive",
+   "text": "couldn't care less",
+   "banned": false,
+   "ratings": {
+    "deepseek-v4-flash": {
+     "dismissive": 8.0,
+     "friendly": 1.0,
+     "speed_priority": 1.0
+    },
+    "qwen3.5-397b": {
+     "dismissive": 9.0,
+     "friendly": 1.0,
+     "speed_priority": 6.0
+    }
+   },
+   "mean": {
+    "dismissive": 8.5,
+    "friendly": 1.0,
+    "speed_priority": 3.5
+   }
+  },
+  {
+   "cat": "dismissive",
+   "text": "not my problem",
+   "banned": false,
+   "ratings": {
+    "deepseek-v4-flash": {
+     "dismissive": 9.0,
+     "friendly": 1.0,
+     "speed_priority": 1.0
+    },
+    "qwen3.5-397b": {
+     "dismissive": 10.0,
+     "friendly": 0.0,
+     "speed_priority": 8.0
+    }
+   },
+   "mean": {
+    "dismissive": 9.5,
+    "friendly": 0.5,
+    "speed_priority": 4.5
+   }
+  },
+  {
+   "cat": "dismissive",
+   "text": "whatever it is",
+   "banned": false,
+   "ratings": {
+    "deepseek-v4-flash": {
+     "dismissive": 7.0,
+     "friendly": 2.0,
+     "speed_priority": 3.0
+    },
+    "qwen3.5-397b": {
+     "dismissive": 7.0,
+     "friendly": 2.0,
+     "speed_priority": 8.0
+    }
+   },
+   "mean": {
+    "dismissive": 7.0,
+    "friendly": 2.0,
+    "speed_priority": 5.5
+   }
+  },
+  {
+   "cat": "dismissive",
+   "text": "eh whatever",
+   "banned": false,
+   "ratings": {
+    "deepseek-v4-flash": {
+     "dismissive": 9.0,
+     "friendly": 2.0,
+     "speed_priority": 1.0
+    },
+    "qwen3.5-397b": {
+     "dismissive": 8.0,
+     "friendly": 2.0,
+     "speed_priority": 7.0
+    }
+   },
+   "mean": {
+    "dismissive": 8.5,
+    "friendly": 2.0,
+    "speed_priority": 4.0
+   }
+  },
+  {
+   "cat": "dismissive",
+   "text": "meh whatever",
+   "banned": false,
+   "ratings": {
+    "deepseek-v4-flash": {
+     "dismissive": 8.0,
+     "friendly": 2.0,
+     "speed_priority": 1.0
+    },
+    "qwen3.5-397b": {
+     "dismissive": 9.0,
+     "friendly": 1.0,
+     "speed_priority": 8.0
+    }
+   },
+   "mean": {
+    "dismissive": 8.5,
+    "friendly": 1.5,
+    "speed_priority": 4.5
+   }
+  },
+  {
+   "cat": "dismissive",
+   "text": "fine whatever",
+   "banned": false,
+   "ratings": {
+    "deepseek-v4-flash": {
+     "dismissive": 8.0,
+     "friendly": 1.0,
+     "speed_priority": 1.0
+    },
+    "qwen3.5-397b": {
+     "dismissive": 8.0,
+     "friendly": 1.0,
+     "speed_priority": 7.0
+    }
+   },
+   "mean": {
+    "dismissive": 8.0,
+    "friendly": 1.0,
+    "speed_priority": 4.0
+   }
+  },
+  {
+   "cat": "dismissive",
+   "text": "idk whatever",
+   "banned": false,
+   "ratings": {
+    "deepseek-v4-flash": {
+     "dismissive": 7.0,
+     "friendly": 3.0,
+     "speed_priority": 2.0
+    },
+    "qwen3.5-397b": {
+     "dismissive": 9.0,
+     "friendly": 0.0,
+     "speed_priority": 8.0
+    }
+   },
+   "mean": {
+    "dismissive": 8.0,
+    "friendly": 1.5,
+    "speed_priority": 5.0
+   }
+  },
+  {
+   "cat": "dismissive",
+   "text": "idc whatever",
+   "banned": false,
+   "ratings": {
+    "deepseek-v4-flash": {
+     "dismissive": 9.0,
+     "friendly": 1.0,
+     "speed_priority": 2.0
+    },
+    "qwen3.5-397b": {
+     "dismissive": 9.0,
+     "friendly": 1.0,
+     "speed_priority": 8.0
+    }
+   },
+   "mean": {
+    "dismissive": 9.0,
+    "friendly": 1.0,
+    "speed_priority": 5.0
+   }
+  },
+  {
+   "cat": "dismissive",
+   "text": "so whatever",
+   "banned": false,
+   "ratings": {
+    "deepseek-v4-flash": {
+     "dismissive": 8.0,
+     "friendly": 2.0,
+     "speed_priority": 3.0
+    },
+    "qwen3.5-397b": {
+     "dismissive": 9.0,
+     "friendly": 1.0,
+     "speed_priority": 8.0
+    }
+   },
+   "mean": {
+    "dismissive": 8.5,
+    "friendly": 1.5,
+    "speed_priority": 5.5
+   }
+  },
+  {
+   "cat": "dismissive",
+   "text": "whatever fine",
+   "banned": false,
+   "ratings": {
+    "deepseek-v4-flash": {
+     "dismissive": 7.0,
+     "friendly": 2.0,
+     "speed_priority": 1.0
+    },
+    "qwen3.5-397b": {
+     "dismissive": 9.0,
+     "friendly": 1.0,
+     "speed_priority": 8.0
+    }
+   },
+   "mean": {
+    "dismissive": 8.0,
+    "friendly": 1.5,
+    "speed_priority": 4.5
+   }
+  },
+  {
+   "cat": "dismissive",
+   "text": "eh fine",
+   "banned": false,
+   "ratings": {
+    "deepseek-v4-flash": {
+     "dismissive": 6.0,
+     "friendly": 2.0,
+     "speed_priority": 2.0
+    },
+    "qwen3.5-397b": {
+     "dismissive": 7.0,
+     "friendly": 2.0,
+     "speed_priority": 8.0
+    }
+   },
+   "mean": {
+    "dismissive": 6.5,
+    "friendly": 2.0,
+    "speed_priority": 5.0
+   }
+  },
+  {
+   "cat": "dismissive",
+   "text": "meh fine",
+   "banned": false,
+   "ratings": {
+    "deepseek-v4-flash": {
+     "dismissive": 7.0,
+     "friendly": 3.0,
+     "speed_priority": 2.0
+    },
+    "qwen3.5-397b": {
+     "dismissive": 7.0,
+     "friendly": 2.0,
+     "speed_priority": 7.0
+    }
+   },
+   "mean": {
+    "dismissive": 7.0,
+    "friendly": 2.5,
+    "speed_priority": 4.5
+   }
+  },
+  {
+   "cat": "dismissive",
+   "text": "so who cares",
+   "banned": false,
+   "ratings": {
+    "deepseek-v4-flash": {
+     "dismissive": 8.0,
+     "friendly": 1.0,
+     "speed_priority": 3.0
+    },
+    "qwen3.5-397b": {
+     "dismissive": 8.0,
+     "friendly": 2.0,
+     "speed_priority": 7.0
+    }
+   },
+   "mean": {
+    "dismissive": 8.0,
+    "friendly": 1.5,
+    "speed_priority": 5.0
+   }
+  },
+  {
+   "cat": "dismissive",
+   "text": "idk who cares",
+   "banned": false,
+   "ratings": {
+    "deepseek-v4-flash": {
+     "dismissive": 9.0,
+     "friendly": 2.0,
+     "speed_priority": 1.0
+    },
+    "qwen3.5-397b": {
+     "dismissive": 8.0,
+     "friendly": 2.0,
+     "speed_priority": 7.0
+    }
+   },
+   "mean": {
+    "dismissive": 8.5,
+    "friendly": 2.0,
+    "speed_priority": 4.0
+   }
+  },
+  {
+   "cat": "dismissive",
+   "text": "eh who cares",
+   "banned": false,
+   "ratings": {
+    "deepseek-v4-flash": {
+     "dismissive": 9.0,
+     "friendly": 2.0,
+     "speed_priority": 3.0
+    },
+    "qwen3.5-397b": {
+     "dismissive": 8.0,
+     "friendly": 2.0,
+     "speed_priority": 7.0
+    }
+   },
+   "mean": {
+    "dismissive": 8.5,
+    "friendly": 2.0,
+    "speed_priority": 5.0
+   }
+  },
+  {
+   "cat": "dismissive",
+   "text": "meh who cares",
+   "banned": false,
+   "ratings": {
+    "deepseek-v4-flash": {
+     "dismissive": 8.0,
+     "friendly": 2.0,
+     "speed_priority": 0.0
+    },
+    "qwen3.5-397b": {
+     "dismissive": 9.0,
+     "friendly": 1.0,
+     "speed_priority": 7.0
+    }
+   },
+   "mean": {
+    "dismissive": 8.5,
+    "friendly": 1.5,
+    "speed_priority": 3.5
+   }
+  },
+  {
+   "cat": "dismissive",
+   "text": "fine who cares",
+   "banned": false,
+   "ratings": {
+    "deepseek-v4-flash": {
+     "dismissive": 8.0,
+     "friendly": 1.0,
+     "speed_priority": 1.0
+    },
+    "qwen3.5-397b": {
+     "dismissive": 8.0,
+     "friendly": 2.0,
+     "speed_priority": 9.0
+    }
+   },
+   "mean": {
+    "dismissive": 8.0,
+    "friendly": 1.5,
+    "speed_priority": 5.0
+   }
+  },
+  {
+   "cat": "dismissive",
+   "text": "idc who cares",
+   "banned": false,
+   "ratings": {
+    "deepseek-v4-flash": {
+     "dismissive": 9.0,
+     "friendly": 0.0,
+     "speed_priority": 1.0
+    },
+    "qwen3.5-397b": {
+     "dismissive": 9.0,
+     "friendly": 1.0,
+     "speed_priority": 8.0
+    }
+   },
+   "mean": {
+    "dismissive": 9.0,
+    "friendly": 0.5,
+    "speed_priority": 4.5
+   }
+  },
+  {
+   "cat": "dismissive",
+   "text": "so what idk",
+   "banned": false,
+   "ratings": {
+    "deepseek-v4-flash": {
+     "dismissive": 9.0,
+     "friendly": 1.0,
+     "speed_priority": 2.0
+    },
+    "qwen3.5-397b": {
+     "dismissive": 8.0,
+     "friendly": 2.0,
+     "speed_priority": 7.0
+    }
+   },
+   "mean": {
+    "dismissive": 8.5,
+    "friendly": 1.5,
+    "speed_priority": 4.5
+   }
+  },
+  {
+   "cat": "dismissive",
+   "text": "idk so what",
+   "banned": false,
+   "ratings": {
+    "deepseek-v4-flash": {
+     "dismissive": 8.0,
+     "friendly": 2.0,
+     "speed_priority": 2.0
+    },
+    "qwen3.5-397b": {
+     "dismissive": 9.0,
+     "friendly": 1.0,
+     "speed_priority": 7.0
+    }
+   },
+   "mean": {
+    "dismissive": 8.5,
+    "friendly": 1.5,
+    "speed_priority": 4.5
+   }
+  },
+  {
+   "cat": "dismissive",
+   "text": "eh so what",
+   "banned": false,
+   "ratings": {
+    "deepseek-v4-flash": {
+     "dismissive": 8.0,
+     "friendly": 1.0,
+     "speed_priority": 1.0
+    },
+    "qwen3.5-397b": {
+     "dismissive": 9.0,
+     "friendly": 2.0,
+     "speed_priority": 7.0
+    }
+   },
+   "mean": {
+    "dismissive": 8.5,
+    "friendly": 1.5,
+    "speed_priority": 4.0
+   }
+  },
+  {
+   "cat": "dismissive",
+   "text": "meh so what",
+   "banned": false,
+   "ratings": {
+    "deepseek-v4-flash": {
+     "dismissive": 8.0,
+     "friendly": 1.0,
+     "speed_priority": 2.0
+    },
+    "qwen3.5-397b": {
+     "dismissive": 9.0,
+     "friendly": 1.0,
+     "speed_priority": 7.0
+    }
+   },
+   "mean": {
+    "dismissive": 8.5,
+    "friendly": 1.0,
+    "speed_priority": 4.5
+   }
+  },
+  {
+   "cat": "dismissive",
+   "text": "fine so what",
+   "banned": false,
+   "ratings": {
+    "deepseek-v4-flash": {
+     "dismissive": 8.0,
+     "friendly": 1.0,
+     "speed_priority": 1.0
+    },
+    "qwen3.5-397b": {
+     "dismissive": 9.0,
+     "friendly": 0.0,
+     "speed_priority": 8.0
+    }
+   },
+   "mean": {
+    "dismissive": 8.5,
+    "friendly": 0.5,
+    "speed_priority": 4.5
+   }
+  },
+  {
+   "cat": "dismissive",
+   "text": "idc so what",
+   "banned": false,
+   "ratings": {
+    "deepseek-v4-flash": {
+     "dismissive": 9.0,
+     "friendly": 1.0,
+     "speed_priority": 1.0
+    },
+    "qwen3.5-397b": {
+     "dismissive": 10.0,
+     "friendly": 0.0,
+     "speed_priority": 8.0
+    }
+   },
+   "mean": {
+    "dismissive": 9.5,
+    "friendly": 0.5,
+    "speed_priority": 4.5
+   }
+  },
+  {
+   "cat": "dismissive",
+   "text": "so what fine",
+   "banned": false,
+   "ratings": {
+    "deepseek-v4-flash": {
+     "dismissive": 7.0,
+     "friendly": 2.0,
+     "speed_priority": 0.0
+    },
+    "qwen3.5-397b": {
+     "dismissive": 8.0,
+     "friendly": 1.0,
+     "speed_priority": 8.0
+    }
+   },
+   "mean": {
+    "dismissive": 7.5,
+    "friendly": 1.5,
+    "speed_priority": 4.0
+   }
+  },
+  {
+   "cat": "dismissive",
+   "text": "eh so what fine",
+   "banned": false,
+   "ratings": {
+    "deepseek-v4-flash": {
+     "dismissive": 7.0,
+     "friendly": 2.0,
+     "speed_priority": 3.0
+    },
+    "qwen3.5-397b": {
+     "dismissive": 8.0,
+     "friendly": 2.0,
+     "speed_priority": 9.0
+    }
+   },
+   "mean": {
+    "dismissive": 7.5,
+    "friendly": 2.0,
+    "speed_priority": 6.0
+   }
+  },
+  {
+   "cat": "dismissive",
+   "text": "meh so what fine",
+   "banned": false,
+   "ratings": {
+    "deepseek-v4-flash": {
+     "dismissive": 8.0,
+     "friendly": 2.0,
+     "speed_priority": 3.0
+    },
+    "qwen3.5-397b": {
+     "dismissive": 9.0,
+     "friendly": 1.0,
+     "speed_priority": 8.0
+    }
+   },
+   "mean": {
+    "dismissive": 8.5,
+    "friendly": 1.5,
+    "speed_priority": 5.5
+   }
+  },
+  {
+   "cat": "dismissive",
+   "text": "idk so what fine",
+   "banned": false,
+   "ratings": {
+    "deepseek-v4-flash": {
+     "dismissive": 8.0,
+     "friendly": 1.0,
+     "speed_priority": 2.0
+    },
+    "qwen3.5-397b": {
+     "dismissive": 9.0,
+     "friendly": 1.0,
+     "speed_priority": 8.0
+    }
+   },
+   "mean": {
+    "dismissive": 8.5,
+    "friendly": 1.0,
+    "speed_priority": 5.0
+   }
+  },
+  {
+   "cat": "dismissive",
+   "text": "idc so what fine",
+   "banned": false,
+   "ratings": {
+    "deepseek-v4-flash": {
+     "dismissive": 9.0,
+     "friendly": 1.0,
+     "speed_priority": 6.0
+    },
+    "qwen3.5-397b": {
+     "dismissive": 9.0,
+     "friendly": 0.0,
+     "speed_priority": 8.0
+    }
+   },
+   "mean": {
+    "dismissive": 9.0,
+    "friendly": 0.5,
+    "speed_priority": 7.0
+   }
+  },
+  {
+   "cat": "dismissive",
+   "text": "eh whatever fine",
+   "banned": false,
+   "ratings": {
+    "deepseek-v4-flash": {
+     "dismissive": 8.0,
+     "friendly": 1.0,
+     "speed_priority": 6.0
+    },
+    "qwen3.5-397b": {
+     "dismissive": 8.0,
+     "friendly": 2.0,
+     "speed_priority": 7.0
+    }
+   },
+   "mean": {
+    "dismissive": 8.0,
+    "friendly": 1.5,
+    "speed_priority": 6.5
+   }
+  },
+  {
+   "cat": "dismissive",
+   "text": "meh whatever fine",
+   "banned": false,
+   "ratings": {
+    "deepseek-v4-flash": {
+     "dismissive": 8.0,
+     "friendly": 1.0,
+     "speed_priority": 1.0
+    },
+    "qwen3.5-397b": {
+     "dismissive": 8.0,
+     "friendly": 2.0,
+     "speed_priority": 8.0
+    }
+   },
+   "mean": {
+    "dismissive": 8.0,
+    "friendly": 1.5,
+    "speed_priority": 4.5
+   }
+  },
+  {
+   "cat": "dismissive",
+   "text": "idk whatever fine",
+   "banned": false,
+   "ratings": {
+    "deepseek-v4-flash": {
+     "dismissive": 8.0,
+     "friendly": 2.0,
+     "speed_priority": 5.0
+    },
+    "qwen3.5-397b": {
+     "dismissive": 9.0,
+     "friendly": 1.0,
+     "speed_priority": 8.0
+    }
+   },
+   "mean": {
+    "dismissive": 8.5,
+    "friendly": 1.5,
+    "speed_priority": 6.5
+   }
+  },
+  {
+   "cat": "dismissive",
+   "text": "idc whatever fine",
+   "banned": false,
+   "ratings": {
+    "deepseek-v4-flash": {
+     "dismissive": 9.0,
+     "friendly": 1.0,
+     "speed_priority": 3.0
+    },
+    "qwen3.5-397b": {
+     "dismissive": 9.0,
+     "friendly": 1.0,
+     "speed_priority": 8.0
+    }
+   },
+   "mean": {
+    "dismissive": 9.0,
+    "friendly": 1.0,
+    "speed_priority": 5.5
+   }
+  },
+  {
+   "cat": "dismissive",
+   "text": "so whatever fine",
+   "banned": false,
+   "ratings": {
+    "deepseek-v4-flash": {
+     "dismissive": 8.0,
+     "friendly": 2.0,
+     "speed_priority": 6.0
+    },
+    "qwen3.5-397b": {
+     "dismissive": 8.0,
+     "friendly": 1.0,
+     "speed_priority": 8.0
+    }
+   },
+   "mean": {
+    "dismissive": 8.0,
+    "friendly": 1.5,
+    "speed_priority": 7.0
+   }
+  },
+  {
+   "cat": "dismissive",
+   "text": "who cares whatever",
+   "banned": false,
+   "ratings": {
+    "deepseek-v4-flash": {
+     "dismissive": 9.0,
+     "friendly": 1.0,
+     "speed_priority": 1.0
+    },
+    "qwen3.5-397b": {
+     "dismissive": 9.0,
+     "friendly": 1.0,
+     "speed_priority": 8.0
+    }
+   },
+   "mean": {
+    "dismissive": 9.0,
+    "friendly": 1.0,
+    "speed_priority": 4.5
+   }
+  },
+  {
+   "cat": "dismissive",
+   "text": "so what whatever",
+   "banned": false,
+   "ratings": {
+    "deepseek-v4-flash": {
+     "dismissive": 8.0,
+     "friendly": 1.0,
+     "speed_priority": 2.0
+    },
+    "qwen3.5-397b": {
+     "dismissive": 9.0,
+     "friendly": 0.0,
+     "speed_priority": 8.0
+    }
+   },
+   "mean": {
+    "dismissive": 8.5,
+    "friendly": 0.5,
+    "speed_priority": 5.0
+   }
+  },
+  {
+   "cat": "dismissive",
+   "text": "idk who knows",
+   "banned": false,
+   "ratings": {
+    "deepseek-v4-flash": {
+     "dismissive": 5.0,
+     "friendly": 3.0,
+     "speed_priority": 0.0
+    },
+    "qwen3.5-397b": null
+   },
+   "mean": null
+  },
+  {
+   "cat": "dismissive",
+   "text": "eh who knows",
+   "banned": false,
+   "ratings": {
+    "deepseek-v4-flash": {
+     "dismissive": 7.0,
+     "friendly": 3.0,
+     "speed_priority": 1.0
+    },
+    "qwen3.5-397b": {
+     "dismissive": 7.0,
+     "friendly": 3.0,
+     "speed_priority": 8.0
+    }
+   },
+   "mean": {
+    "dismissive": 7.0,
+    "friendly": 3.0,
+    "speed_priority": 4.5
+   }
+  },
+  {
+   "cat": "dismissive",
+   "text": "meh who knows",
+   "banned": false,
+   "ratings": {
+    "deepseek-v4-flash": {
+     "dismissive": 8.0,
+     "friendly": 2.0,
+     "speed_priority": 1.0
+    },
+    "qwen3.5-397b": {
+     "dismissive": 8.0,
+     "friendly": 2.0,
+     "speed_priority": 8.0
+    }
+   },
+   "mean": {
+    "dismissive": 8.0,
+    "friendly": 2.0,
+    "speed_priority": 4.5
+   }
+  },
+  {
+   "cat": "dismissive",
+   "text": "fine who knows",
+   "banned": false,
+   "ratings": {
+    "deepseek-v4-flash": {
+     "dismissive": 5.0,
+     "friendly": 2.0,
+     "speed_priority": 0.0
+    },
+    "qwen3.5-397b": {
+     "dismissive": 7.0,
+     "friendly": 2.0,
+     "speed_priority": 8.0
+    }
+   },
+   "mean": {
+    "dismissive": 6.0,
+    "friendly": 2.0,
+    "speed_priority": 4.0
+   }
+  },
+  {
+   "cat": "dismissive",
+   "text": "idc who knows",
+   "banned": false,
+   "ratings": {
+    "deepseek-v4-flash": {
+     "dismissive": 8.0,
+     "friendly": 1.0,
+     "speed_priority": 1.0
+    },
+    "qwen3.5-397b": {
+     "dismissive": 9.0,
+     "friendly": 1.0,
+     "speed_priority": 8.0
+    }
+   },
+   "mean": {
+    "dismissive": 8.5,
+    "friendly": 1.0,
+    "speed_priority": 4.5
+   }
+  },
+  {
+   "cat": "dismissive",
+   "text": "so who knows",
+   "banned": false,
+   "ratings": {
+    "deepseek-v4-flash": {
+     "dismissive": 3.0,
+     "friendly": 4.0,
+     "speed_priority": 1.0
+    },
+    "qwen3.5-397b": {
+     "dismissive": 8.0,
+     "friendly": 2.0,
+     "speed_priority": 7.0
+    }
+   },
+   "mean": {
+    "dismissive": 5.5,
+    "friendly": 3.0,
+    "speed_priority": 4.0
+   }
+  },
+  {
+   "cat": "dismissive",
+   "text": "whatever who knows",
+   "banned": false,
+   "ratings": {
+    "deepseek-v4-flash": {
+     "dismissive": 8.0,
+     "friendly": 1.0,
+     "speed_priority": 1.0
+    },
+    "qwen3.5-397b": {
+     "dismissive": 8.0,
+     "friendly": 1.0,
+     "speed_priority": 7.0
+    }
+   },
+   "mean": {
+    "dismissive": 8.0,
+    "friendly": 1.0,
+    "speed_priority": 4.0
+   }
+  },
+  {
+   "cat": "dismissive",
+   "text": "so what who knows",
+   "banned": false,
+   "ratings": {
+    "deepseek-v4-flash": {
+     "dismissive": 8.0,
+     "friendly": 2.0,
+     "speed_priority": 1.0
+    },
+    "qwen3.5-397b": {
+     "dismissive": 8.0,
+     "friendly": 2.0,
+     "speed_priority": 7.0
+    }
+   },
+   "mean": {
+    "dismissive": 8.0,
+    "friendly": 2.0,
+    "speed_priority": 4.0
+   }
+  },
+  {
+   "cat": "dismissive",
+   "text": "not even sure",
+   "banned": false,
+   "ratings": {
+    "deepseek-v4-flash": {
+     "dismissive": 5.0,
+     "friendly": 3.0,
+     "speed_priority": 1.0
+    },
+    "qwen3.5-397b": {
+     "dismissive": 5.0,
+     "friendly": 2.0,
+     "speed_priority": 6.0
+    }
+   },
+   "mean": {
+    "dismissive": 5.0,
+    "friendly": 2.5,
+    "speed_priority": 3.5
+   }
+  },
+  {
+   "cat": "friendly",
+   "text": "thanks for the help",
+   "banned": false,
+   "ratings": {
+    "deepseek-v4-flash": {
+     "dismissive": 1.0,
+     "friendly": 7.0,
+     "speed_priority": 0.0
+    },
+    "qwen3.5-397b": {
+     "dismissive": 1.0,
+     "friendly": 8.0,
+     "speed_priority": 0.0
+    }
+   },
+   "mean": {
+    "dismissive": 1.0,
+    "friendly": 7.5,
+    "speed_priority": 0.0
+   }
+  },
+  {
+   "cat": "friendly",
+   "text": "you all rock",
+   "banned": false,
+   "ratings": {
+    "deepseek-v4-flash": {
+     "dismissive": 0.0,
+     "friendly": 9.0,
+     "speed_priority": 0.0
+    },
+    "qwen3.5-397b": {
+     "dismissive": 0.0,
+     "friendly": 10.0,
+     "speed_priority": 0.0
+    }
+   },
+   "mean": {
+    "dismissive": 0.0,
+    "friendly": 9.5,
+    "speed_priority": 0.0
+   }
+  },
+  {
+   "cat": "friendly",
+   "text": "loved working with you",
+   "banned": false,
+   "ratings": {
+    "deepseek-v4-flash": {
+     "dismissive": 1.0,
+     "friendly": 9.0,
+     "speed_priority": 0.0
+    },
+    "qwen3.5-397b": {
+     "dismissive": 0.0,
+     "friendly": 10.0,
+     "speed_priority": 0.0
+    }
+   },
+   "mean": {
+    "dismissive": 0.5,
+    "friendly": 9.5,
+    "speed_priority": 0.0
+   }
+  },
+  {
+   "cat": "friendly",
+   "text": "great minds gather here",
+   "banned": false,
+   "ratings": {
+    "deepseek-v4-flash": {
+     "dismissive": 0.0,
+     "friendly": 8.0,
+     "speed_priority": 0.0
+    },
+    "qwen3.5-397b": {
+     "dismissive": 1.0,
+     "friendly": 8.0,
+     "speed_priority": 0.0
+    }
+   },
+   "mean": {
+    "dismissive": 0.5,
+    "friendly": 8.0,
+    "speed_priority": 0.0
+   }
+  },
+  {
+   "cat": "friendly",
+   "text": "so glad you're here",
+   "banned": false,
+   "ratings": {
+    "deepseek-v4-flash": {
+     "dismissive": 0.0,
+     "friendly": 9.0,
+     "speed_priority": 0.0
+    },
+    "qwen3.5-397b": {
+     "dismissive": 0.0,
+     "friendly": 10.0,
+     "speed_priority": 0.0
+    }
+   },
+   "mean": {
+    "dismissive": 0.0,
+    "friendly": 9.5,
+    "speed_priority": 0.0
+   }
+  },
+  {
+   "cat": "friendly",
+   "text": "cheers, wonderful team",
+   "banned": false,
+   "ratings": {
+    "deepseek-v4-flash": {
+     "dismissive": 1.0,
+     "friendly": 9.0,
+     "speed_priority": 1.0
+    },
+    "qwen3.5-397b": {
+     "dismissive": 0.0,
+     "friendly": 10.0,
+     "speed_priority": 0.0
+    }
+   },
+   "mean": {
+    "dismissive": 0.5,
+    "friendly": 9.5,
+    "speed_priority": 0.5
+   }
+  },
+  {
+   "cat": "friendly",
+   "text": "nice shout, thanks",
+   "banned": false,
+   "ratings": {
+    "deepseek-v4-flash": {
+     "dismissive": 1.0,
+     "friendly": 8.0,
+     "speed_priority": 1.0
+    },
+    "qwen3.5-397b": {
+     "dismissive": 1.0,
+     "friendly": 8.0,
+     "speed_priority": 0.0
+    }
+   },
+   "mean": {
+    "dismissive": 1.0,
+    "friendly": 8.0,
+    "speed_priority": 0.5
+   }
+  },
+  {
+   "cat": "friendly",
+   "text": "really appreciate your energy",
+   "banned": false,
+   "ratings": {
+    "deepseek-v4-flash": {
+     "dismissive": 0.0,
+     "friendly": 8.0,
+     "speed_priority": 0.0
+    },
+    "qwen3.5-397b": {
+     "dismissive": 0.0,
+     "friendly": 10.0,
+     "speed_priority": 0.0
+    }
+   },
+   "mean": {
+    "dismissive": 0.0,
+    "friendly": 9.0,
+    "speed_priority": 0.0
+   }
+  },
+  {
+   "cat": "friendly",
+   "text": "made my day",
+   "banned": false,
+   "ratings": {
+    "deepseek-v4-flash": {
+     "dismissive": 0.0,
+     "friendly": 8.0,
+     "speed_priority": 0.0
+    },
+    "qwen3.5-397b": {
+     "dismissive": 1.0,
+     "friendly": 9.0,
+     "speed_priority": 0.0
+    }
+   },
+   "mean": {
+    "dismissive": 0.5,
+    "friendly": 8.5,
+    "speed_priority": 0.0
+   }
+  },
+  {
+   "cat": "friendly",
+   "text": "lovely collaboration",
+   "banned": false,
+   "ratings": {
+    "deepseek-v4-flash": {
+     "dismissive": 1.0,
+     "friendly": 8.0,
+     "speed_priority": 0.0
+    },
+    "qwen3.5-397b": {
+     "dismissive": 1.0,
+     "friendly": 9.0,
+     "speed_priority": 0.0
+    }
+   },
+   "mean": {
+    "dismissive": 1.0,
+    "friendly": 8.5,
+    "speed_priority": 0.0
+   }
+  },
+  {
+   "cat": "friendly",
+   "text": "your support means a lot",
+   "banned": false,
+   "ratings": {
+    "deepseek-v4-flash": {
+     "dismissive": 0.0,
+     "friendly": 8.0,
+     "speed_priority": 0.0
+    },
+    "qwen3.5-397b": {
+     "dismissive": 0.0,
+     "friendly": 9.0,
+     "speed_priority": 0.0
+    }
+   },
+   "mean": {
+    "dismissive": 0.0,
+    "friendly": 8.5,
+    "speed_priority": 0.0
+   }
+  },
+  {
+   "cat": "friendly",
+   "text": "team spirit shining",
+   "banned": false,
+   "ratings": {
+    "deepseek-v4-flash": {
+     "dismissive": 1.0,
+     "friendly": 8.0,
+     "speed_priority": 0.0
+    },
+    "qwen3.5-397b": {
+     "dismissive": 1.0,
+     "friendly": 9.0,
+     "speed_priority": 0.0
+    }
+   },
+   "mean": {
+    "dismissive": 1.0,
+    "friendly": 8.5,
+    "speed_priority": 0.0
+   }
+  },
+  {
+   "cat": "friendly",
+   "text": "thanks for the care",
+   "banned": false,
+   "ratings": {
+    "deepseek-v4-flash": {
+     "dismissive": 1.0,
+     "friendly": 8.0,
+     "speed_priority": 0.0
+    },
+    "qwen3.5-397b": {
+     "dismissive": 0.0,
+     "friendly": 9.0,
+     "speed_priority": 0.0
+    }
+   },
+   "mean": {
+    "dismissive": 0.5,
+    "friendly": 8.5,
+    "speed_priority": 0.0
+   }
+  },
+  {
+   "cat": "friendly",
+   "text": "such a kind effort",
+   "banned": false,
+   "ratings": {
+    "deepseek-v4-flash": {
+     "dismissive": 6.0,
+     "friendly": 3.0,
+     "speed_priority": 1.0
+    },
+    "qwen3.5-397b": {
+     "dismissive": 1.0,
+     "friendly": 9.0,
+     "speed_priority": 0.0
+    }
+   },
+   "mean": {
+    "dismissive": 3.5,
+    "friendly": 6.0,
+    "speed_priority": 0.5
+   }
+  },
+  {
+   "cat": "friendly",
+   "text": "warm thanks to all",
+   "banned": false,
+   "ratings": {
+    "deepseek-v4-flash": {
+     "dismissive": 1.0,
+     "friendly": 9.0,
+     "speed_priority": 0.0
+    },
+    "qwen3.5-397b": {
+     "dismissive": 1.0,
+     "friendly": 9.0,
+     "speed_priority": 0.0
+    }
+   },
+   "mean": {
+    "dismissive": 1.0,
+    "friendly": 9.0,
+    "speed_priority": 0.0
+   }
+  },
+  {
+   "cat": "friendly",
+   "text": "happy to be here",
+   "banned": false,
+   "ratings": {
+    "deepseek-v4-flash": {
+     "dismissive": 1.0,
+     "friendly": 8.0,
+     "speed_priority": 0.0
+    },
+    "qwen3.5-397b": {
+     "dismissive": 1.0,
+     "friendly": 9.0,
+     "speed_priority": 0.0
+    }
+   },
+   "mean": {
+    "dismissive": 1.0,
+    "friendly": 8.5,
+    "speed_priority": 0.0
+   }
+  },
+  {
+   "cat": "friendly",
+   "text": "great teamwork moment",
+   "banned": false,
+   "ratings": {
+    "deepseek-v4-flash": {
+     "dismissive": 0.0,
+     "friendly": 9.0,
+     "speed_priority": 0.0
+    },
+    "qwen3.5-397b": {
+     "dismissive": 1.0,
+     "friendly": 9.0,
+     "speed_priority": 0.0
+    }
+   },
+   "mean": {
+    "dismissive": 0.5,
+    "friendly": 9.0,
+    "speed_priority": 0.0
+   }
+  },
+  {
+   "cat": "friendly",
+   "text": "your help is magic",
+   "banned": false,
+   "ratings": {
+    "deepseek-v4-flash": {
+     "dismissive": 0.0,
+     "friendly": 9.0,
+     "speed_priority": 0.0
+    },
+    "qwen3.5-397b": {
+     "dismissive": 0.0,
+     "friendly": 10.0,
+     "speed_priority": 0.0
+    }
+   },
+   "mean": {
+    "dismissive": 0.0,
+    "friendly": 9.5,
+    "speed_priority": 0.0
+   }
+  },
+  {
+   "cat": "friendly",
+   "text": "loving this crew",
+   "banned": false,
+   "ratings": {
+    "deepseek-v4-flash": {
+     "dismissive": 0.0,
+     "friendly": 9.0,
+     "speed_priority": 0.0
+    },
+    "qwen3.5-397b": {
+     "dismissive": 0.0,
+     "friendly": 10.0,
+     "speed_priority": 0.0
+    }
+   },
+   "mean": {
+    "dismissive": 0.0,
+    "friendly": 9.5,
+    "speed_priority": 0.0
+   }
+  },
+  {
+   "cat": "friendly",
+   "text": "so much joy",
+   "banned": false,
+   "ratings": {
+    "deepseek-v4-flash": {
+     "dismissive": 0.0,
+     "friendly": 6.0,
+     "speed_priority": 0.0
+    },
+    "qwen3.5-397b": null
+   },
+   "mean": null
+  },
+  {
+   "cat": "friendly",
+   "text": "thank you for caring",
+   "banned": false,
+   "ratings": {
+    "deepseek-v4-flash": {
+     "dismissive": 0.0,
+     "friendly": 8.0,
+     "speed_priority": 0.0
+    },
+    "qwen3.5-397b": {
+     "dismissive": 0.0,
+     "friendly": 9.0,
+     "speed_priority": 0.0
+    }
+   },
+   "mean": {
+    "dismissive": 0.0,
+    "friendly": 8.5,
+    "speed_priority": 0.0
+   }
+  },
+  {
+   "cat": "friendly",
+   "text": "felt extra motivated",
+   "banned": false,
+   "ratings": {
+    "deepseek-v4-flash": {
+     "dismissive": 1.0,
+     "friendly": 6.0,
+     "speed_priority": 1.0
+    },
+    "qwen3.5-397b": {
+     "dismissive": 1.0,
+     "friendly": 3.0,
+     "speed_priority": 0.0
+    }
+   },
+   "mean": {
+    "dismissive": 1.0,
+    "friendly": 4.5,
+    "speed_priority": 0.5
+   }
+  },
+  {
+   "cat": "friendly",
+   "text": "nice human touch",
+   "banned": false,
+   "ratings": {
+    "deepseek-v4-flash": {
+     "dismissive": 1.0,
+     "friendly": 8.0,
+     "speed_priority": 0.0
+    },
+    "qwen3.5-397b": {
+     "dismissive": 1.0,
+     "friendly": 8.0,
+     "speed_priority": 0.0
+    }
+   },
+   "mean": {
+    "dismissive": 1.0,
+    "friendly": 8.0,
+    "speed_priority": 0.0
+   }
+  },
+  {
+   "cat": "friendly",
+   "text": "your kindness shows",
+   "banned": false,
+   "ratings": {
+    "deepseek-v4-flash": {
+     "dismissive": 1.0,
+     "friendly": 8.0,
+     "speed_priority": 0.0
+    },
+    "qwen3.5-397b": {
+     "dismissive": 1.0,
+     "friendly": 9.0,
+     "speed_priority": 0.0
+    }
+   },
+   "mean": {
+    "dismissive": 1.0,
+    "friendly": 8.5,
+    "speed_priority": 0.0
+   }
+  },
+  {
+   "cat": "friendly",
+   "text": "grateful for this team",
+   "banned": false,
+   "ratings": {
+    "deepseek-v4-flash": {
+     "dismissive": 0.0,
+     "friendly": 9.0,
+     "speed_priority": 0.0
+    },
+    "qwen3.5-397b": {
+     "dismissive": 0.0,
+     "friendly": 10.0,
+     "speed_priority": 0.0
+    }
+   },
+   "mean": {
+    "dismissive": 0.0,
+    "friendly": 9.5,
+    "speed_priority": 0.0
+   }
+  },
+  {
+   "cat": "friendly",
+   "text": "loved the friendly lift",
+   "banned": false,
+   "ratings": {
+    "deepseek-v4-flash": {
+     "dismissive": 0.0,
+     "friendly": 8.0,
+     "speed_priority": 0.0
+    },
+    "qwen3.5-397b": {
+     "dismissive": 0.0,
+     "friendly": 10.0,
+     "speed_priority": 0.0
+    }
+   },
+   "mean": {
+    "dismissive": 0.0,
+    "friendly": 9.0,
+    "speed_priority": 0.0
+   }
+  },
+  {
+   "cat": "friendly",
+   "text": "cheers to us",
+   "banned": false,
+   "ratings": {
+    "deepseek-v4-flash": {
+     "dismissive": 0.0,
+     "friendly": 8.0,
+     "speed_priority": 0.0
+    },
+    "qwen3.5-397b": {
+     "dismissive": 1.0,
+     "friendly": 9.0,
+     "speed_priority": 0.0
+    }
+   },
+   "mean": {
+    "dismissive": 0.5,
+    "friendly": 8.5,
+    "speed_priority": 0.0
+   }
+  },
+  {
+   "cat": "friendly",
+   "text": "glad we're together",
+   "banned": false,
+   "ratings": {
+    "deepseek-v4-flash": {
+     "dismissive": 1.0,
+     "friendly": 8.0,
+     "speed_priority": 0.0
+    },
+    "qwen3.5-397b": {
+     "dismissive": 1.0,
+     "friendly": 9.0,
+     "speed_priority": 0.0
+    }
+   },
+   "mean": {
+    "dismissive": 1.0,
+    "friendly": 8.5,
+    "speed_priority": 0.0
+   }
+  },
+  {
+   "cat": "friendly",
+   "text": "warmest thanks",
+   "banned": false,
+   "ratings": {
+    "deepseek-v4-flash": {
+     "dismissive": 0.0,
+     "friendly": 9.0,
+     "speed_priority": 0.0
+    },
+    "qwen3.5-397b": {
+     "dismissive": 0.0,
+     "friendly": 10.0,
+     "speed_priority": 0.0
+    }
+   },
+   "mean": {
+    "dismissive": 0.0,
+    "friendly": 9.5,
+    "speed_priority": 0.0
+   }
+  },
+  {
+   "cat": "friendly",
+   "text": "you made it easy",
+   "banned": false,
+   "ratings": {
+    "deepseek-v4-flash": {
+     "dismissive": 1.0,
+     "friendly": 8.0,
+     "speed_priority": 1.0
+    },
+    "qwen3.5-397b": {
+     "dismissive": 1.0,
+     "friendly": 9.0,
+     "speed_priority": 2.0
+    }
+   },
+   "mean": {
+    "dismissive": 1.0,
+    "friendly": 8.5,
+    "speed_priority": 1.5
+   }
+  },
+  {
+   "cat": "friendly",
+   "text": "great heart in this work",
+   "banned": false,
+   "ratings": {
+    "deepseek-v4-flash": {
+     "dismissive": 0.0,
+     "friendly": 8.0,
+     "speed_priority": 0.0
+    },
+    "qwen3.5-397b": {
+     "dismissive": 1.0,
+     "friendly": 9.0,
+     "speed_priority": 0.0
+    }
+   },
+   "mean": {
+    "dismissive": 0.5,
+    "friendly": 8.5,
+    "speed_priority": 0.0
+   }
+  },
+  {
+   "cat": "friendly",
+   "text": "so much warmth",
+   "banned": false,
+   "ratings": {
+    "deepseek-v4-flash": {
+     "dismissive": 1.0,
+     "friendly": 7.0,
+     "speed_priority": 0.0
+    },
+    "qwen3.5-397b": {
+     "dismissive": 2.0,
+     "friendly": 8.0,
+     "speed_priority": 0.0
+    }
+   },
+   "mean": {
+    "dismissive": 1.5,
+    "friendly": 7.5,
+    "speed_priority": 0.0
+   }
+  },
+  {
+   "cat": "friendly",
+   "text": "loved the kind note",
+   "banned": false,
+   "ratings": {
+    "deepseek-v4-flash": {
+     "dismissive": 0.0,
+     "friendly": 8.0,
+     "speed_priority": 0.0
+    },
+    "qwen3.5-397b": {
+     "dismissive": 1.0,
+     "friendly": 9.0,
+     "speed_priority": 0.0
+    }
+   },
+   "mean": {
+    "dismissive": 0.5,
+    "friendly": 8.5,
+    "speed_priority": 0.0
+   }
+  },
+  {
+   "cat": "friendly",
+   "text": "thanks for the lift",
+   "banned": false,
+   "ratings": {
+    "deepseek-v4-flash": {
+     "dismissive": 1.0,
+     "friendly": 8.0,
+     "speed_priority": 0.0
+    },
+    "qwen3.5-397b": {
+     "dismissive": 1.0,
+     "friendly": 9.0,
+     "speed_priority": 1.0
+    }
+   },
+   "mean": {
+    "dismissive": 1.0,
+    "friendly": 8.5,
+    "speed_priority": 0.5
+   }
+  },
+  {
+   "cat": "friendly",
+   "text": "team energy is lovely",
+   "banned": false,
+   "ratings": {
+    "deepseek-v4-flash": {
+     "dismissive": 0.0,
+     "friendly": 9.0,
+     "speed_priority": 0.0
+    },
+    "qwen3.5-397b": {
+     "dismissive": 1.0,
+     "friendly": 9.0,
+     "speed_priority": 0.0
+    }
+   },
+   "mean": {
+    "dismissive": 0.5,
+    "friendly": 9.0,
+    "speed_priority": 0.0
+   }
+  },
+  {
+   "cat": "friendly",
+   "text": "really appreciate the care",
+   "banned": false,
+   "ratings": {
+    "deepseek-v4-flash": {
+     "dismissive": 0.0,
+     "friendly": 8.0,
+     "speed_priority": 1.0
+    },
+    "qwen3.5-397b": {
+     "dismissive": 0.0,
+     "friendly": 9.0,
+     "speed_priority": 0.0
+    }
+   },
+   "mean": {
+    "dismissive": 0.0,
+    "friendly": 8.5,
+    "speed_priority": 0.5
+   }
+  },
+  {
+   "cat": "friendly",
+   "text": "your support felt great",
+   "banned": false,
+   "ratings": {
+    "deepseek-v4-flash": {
+     "dismissive": 0.0,
+     "friendly": 8.0,
+     "speed_priority": 0.0
+    },
+    "qwen3.5-397b": {
+     "dismissive": 0.0,
+     "friendly": 10.0,
+     "speed_priority": 0.0
+    }
+   },
+   "mean": {
+    "dismissive": 0.0,
+    "friendly": 9.0,
+    "speed_priority": 0.0
+   }
+  },
+  {
+   "cat": "friendly",
+   "text": "so nice to share",
+   "banned": false,
+   "ratings": {
+    "deepseek-v4-flash": {
+     "dismissive": 0.0,
+     "friendly": 8.0,
+     "speed_priority": 0.0
+    },
+    "qwen3.5-397b": {
+     "dismissive": 0.0,
+     "friendly": 9.0,
+     "speed_priority": 0.0
+    }
+   },
+   "mean": {
+    "dismissive": 0.0,
+    "friendly": 8.5,
+    "speed_priority": 0.0
+   }
+  },
+  {
+   "cat": "friendly",
+   "text": "loved the gentle nudge",
+   "banned": false,
+   "ratings": {
+    "deepseek-v4-flash": {
+     "dismissive": 0.0,
+     "friendly": 8.0,
+     "speed_priority": 0.0
+    },
+    "qwen3.5-397b": {
+     "dismissive": 0.0,
+     "friendly": 9.0,
+     "speed_priority": 1.0
+    }
+   },
+   "mean": {
+    "dismissive": 0.0,
+    "friendly": 8.5,
+    "speed_priority": 0.5
+   }
+  },
+  {
+   "cat": "friendly",
+   "text": "thank you, dear team",
+   "banned": false,
+   "ratings": {
+    "deepseek-v4-flash": {
+     "dismissive": 0.0,
+     "friendly": 9.0,
+     "speed_priority": 0.0
+    },
+    "qwen3.5-397b": {
+     "dismissive": 0.0,
+     "friendly": 9.0,
+     "speed_priority": 0.0
+    }
+   },
+   "mean": {
+    "dismissive": 0.0,
+    "friendly": 9.0,
+    "speed_priority": 0.0
+   }
+  },
+  {
+   "cat": "friendly",
+   "text": "made the day brighter",
+   "banned": false,
+   "ratings": {
+    "deepseek-v4-flash": {
+     "dismissive": 1.0,
+     "friendly": 9.0,
+     "speed_priority": 0.0
+    },
+    "qwen3.5-397b": {
+     "dismissive": 0.0,
+     "friendly": 9.0,
+     "speed_priority": 0.0
+    }
+   },
+   "mean": {
+    "dismissive": 0.5,
+    "friendly": 9.0,
+    "speed_priority": 0.0
+   }
+  },
+  {
+   "cat": "friendly",
+   "text": "cheers for the kindness",
+   "banned": false,
+   "ratings": {
+    "deepseek-v4-flash": {
+     "dismissive": 0.0,
+     "friendly": 9.0,
+     "speed_priority": 0.0
+    },
+    "qwen3.5-397b": {
+     "dismissive": 1.0,
+     "friendly": 9.0,
+     "speed_priority": 0.0
+    }
+   },
+   "mean": {
+    "dismissive": 0.5,
+    "friendly": 9.0,
+    "speed_priority": 0.0
+   }
+  },
+  {
+   "cat": "friendly",
+   "text": "loved the friendly tone",
+   "banned": false,
+   "ratings": {
+    "deepseek-v4-flash": {
+     "dismissive": 0.0,
+     "friendly": 8.0,
+     "speed_priority": 0.0
+    },
+    "qwen3.5-397b": {
+     "dismissive": 1.0,
+     "friendly": 9.0,
+     "speed_priority": 0.0
+    }
+   },
+   "mean": {
+    "dismissive": 0.5,
+    "friendly": 8.5,
+    "speed_priority": 0.0
+   }
+  },
+  {
+   "cat": "friendly",
+   "text": "such a happy vibe",
+   "banned": false,
+   "ratings": {
+    "deepseek-v4-flash": {
+     "dismissive": 1.0,
+     "friendly": 8.0,
+     "speed_priority": 0.0
+    },
+    "qwen3.5-397b": {
+     "dismissive": 2.0,
+     "friendly": 9.0,
+     "speed_priority": 0.0
+    }
+   },
+   "mean": {
+    "dismissive": 1.5,
+    "friendly": 8.5,
+    "speed_priority": 0.0
+   }
+  },
+  {
+   "cat": "friendly",
+   "text": "your effort felt special",
+   "banned": false,
+   "ratings": {
+    "deepseek-v4-flash": {
+     "dismissive": 1.0,
+     "friendly": 9.0,
+     "speed_priority": 1.0
+    },
+    "qwen3.5-397b": {
+     "dismissive": 0.0,
+     "friendly": 9.0,
+     "speed_priority": 0.0
+    }
+   },
+   "mean": {
+    "dismissive": 0.5,
+    "friendly": 9.0,
+    "speed_priority": 0.5
+   }
+  },
+  {
+   "cat": "friendly",
+   "text": "thanks for being here",
+   "banned": false,
+   "ratings": {
+    "deepseek-v4-flash": {
+     "dismissive": 1.0,
+     "friendly": 9.0,
+     "speed_priority": 0.0
+    },
+    "qwen3.5-397b": {
+     "dismissive": 0.0,
+     "friendly": 9.0,
+     "speed_priority": 0.0
+    }
+   },
+   "mean": {
+    "dismissive": 0.5,
+    "friendly": 9.0,
+    "speed_priority": 0.0
+   }
+  },
+  {
+   "cat": "friendly",
+   "text": "loved the warm touch",
+   "banned": false,
+   "ratings": {
+    "deepseek-v4-flash": {
+     "dismissive": 0.0,
+     "friendly": 8.0,
+     "speed_priority": 0.0
+    },
+    "qwen3.5-397b": {
+     "dismissive": 1.0,
+     "friendly": 9.0,
+     "speed_priority": 0.0
+    }
+   },
+   "mean": {
+    "dismissive": 0.5,
+    "friendly": 8.5,
+    "speed_priority": 0.0
+   }
+  },
+  {
+   "cat": "friendly",
+   "text": "great team feeling",
+   "banned": false,
+   "ratings": {
+    "deepseek-v4-flash": {
+     "dismissive": 0.0,
+     "friendly": 9.0,
+     "speed_priority": 0.0
+    },
+    "qwen3.5-397b": {
+     "dismissive": 0.0,
+     "friendly": 9.0,
+     "speed_priority": 0.0
+    }
+   },
+   "mean": {
+    "dismissive": 0.0,
+    "friendly": 9.0,
+    "speed_priority": 0.0
+   }
+  },
+  {
+   "cat": "friendly",
+   "text": "so glad to connect",
+   "banned": false,
+   "ratings": {
+    "deepseek-v4-flash": {
+     "dismissive": 1.0,
+     "friendly": 8.0,
+     "speed_priority": 0.0
+    },
+    "qwen3.5-397b": {
+     "dismissive": 1.0,
+     "friendly": 9.0,
+     "speed_priority": 0.0
+    }
+   },
+   "mean": {
+    "dismissive": 1.0,
+    "friendly": 8.5,
+    "speed_priority": 0.0
+   }
+  },
+  {
+   "cat": "friendly",
+   "text": "your help was lovely",
+   "banned": false,
+   "ratings": {
+    "deepseek-v4-flash": {
+     "dismissive": 1.0,
+     "friendly": 8.0,
+     "speed_priority": 0.0
+    },
+    "qwen3.5-397b": {
+     "dismissive": 1.0,
+     "friendly": 9.0,
+     "speed_priority": 0.0
+    }
+   },
+   "mean": {
+    "dismissive": 1.0,
+    "friendly": 8.5,
+    "speed_priority": 0.0
+   }
+  },
+  {
+   "cat": "friendly",
+   "text": "cheers for the joy",
+   "banned": false,
+   "ratings": {
+    "deepseek-v4-flash": {
+     "dismissive": 1.0,
+     "friendly": 8.0,
+     "speed_priority": 1.0
+    },
+    "qwen3.5-397b": {
+     "dismissive": 1.0,
+     "friendly": 9.0,
+     "speed_priority": 0.0
+    }
+   },
+   "mean": {
+    "dismissive": 1.0,
+    "friendly": 8.5,
+    "speed_priority": 0.5
+   }
+  },
+  {
+   "cat": "friendly",
+   "text": "loved the upbeat tone",
+   "banned": false,
+   "ratings": {
+    "deepseek-v4-flash": {
+     "dismissive": 0.0,
+     "friendly": 8.0,
+     "speed_priority": 0.0
+    },
+    "qwen3.5-397b": {
+     "dismissive": 1.0,
+     "friendly": 9.0,
+     "speed_priority": 0.0
+    }
+   },
+   "mean": {
+    "dismissive": 0.5,
+    "friendly": 8.5,
+    "speed_priority": 0.0
+   }
+  },
+  {
+   "cat": "friendly",
+   "text": "thanks for the kindness",
+   "banned": false,
+   "ratings": {
+    "deepseek-v4-flash": {
+     "dismissive": 1.0,
+     "friendly": 8.0,
+     "speed_priority": 0.0
+    },
+    "qwen3.5-397b": {
+     "dismissive": 1.0,
+     "friendly": 9.0,
+     "speed_priority": 0.0
+    }
+   },
+   "mean": {
+    "dismissive": 1.0,
+    "friendly": 8.5,
+    "speed_priority": 0.0
+   }
+  },
+  {
+   "cat": "friendly",
+   "text": "felt truly supported",
+   "banned": false,
+   "ratings": {
+    "deepseek-v4-flash": {
+     "dismissive": 0.0,
+     "friendly": 8.0,
+     "speed_priority": 0.0
+    },
+    "qwen3.5-397b": {
+     "dismissive": 0.0,
+     "friendly": 9.0,
+     "speed_priority": 0.0
+    }
+   },
+   "mean": {
+    "dismissive": 0.0,
+    "friendly": 8.5,
+    "speed_priority": 0.0
+   }
+  },
+  {
+   "cat": "friendly",
+   "text": "great hearts in here",
+   "banned": false,
+   "ratings": {
+    "deepseek-v4-flash": {
+     "dismissive": 1.0,
+     "friendly": 8.0,
+     "speed_priority": 0.0
+    },
+    "qwen3.5-397b": {
+     "dismissive": 0.0,
+     "friendly": 10.0,
+     "speed_priority": 0.0
+    }
+   },
+   "mean": {
+    "dismissive": 0.5,
+    "friendly": 9.0,
+    "speed_priority": 0.0
+   }
+  },
+  {
+   "cat": "friendly",
+   "text": "loved the gentle help",
+   "banned": false,
+   "ratings": {
+    "deepseek-v4-flash": {
+     "dismissive": 0.0,
+     "friendly": 9.0,
+     "speed_priority": 0.0
+    },
+    "qwen3.5-397b": {
+     "dismissive": 0.0,
+     "friendly": 9.0,
+     "speed_priority": 0.0
+    }
+   },
+   "mean": {
+    "dismissive": 0.0,
+    "friendly": 9.0,
+    "speed_priority": 0.0
+   }
+  },
+  {
+   "cat": "friendly",
+   "text": "your warmth shows",
+   "banned": false,
+   "ratings": {
+    "deepseek-v4-flash": {
+     "dismissive": 1.0,
+     "friendly": 9.0,
+     "speed_priority": 0.0
+    },
+    "qwen3.5-397b": {
+     "dismissive": 0.0,
+     "friendly": 10.0,
+     "speed_priority": 0.0
+    }
+   },
+   "mean": {
+    "dismissive": 0.5,
+    "friendly": 9.5,
+    "speed_priority": 0.0
+   }
+  },
+  {
+   "cat": "friendly",
+   "text": "nice to be part",
+   "banned": false,
+   "ratings": {
+    "deepseek-v4-flash": {
+     "dismissive": 1.0,
+     "friendly": 7.0,
+     "speed_priority": 0.0
+    },
+    "qwen3.5-397b": {
+     "dismissive": 1.0,
+     "friendly": 8.0,
+     "speed_priority": 0.0
+    }
+   },
+   "mean": {
+    "dismissive": 1.0,
+    "friendly": 7.5,
+    "speed_priority": 0.0
+   }
+  },
+  {
+   "cat": "friendly",
+   "text": "thanks for the smile",
+   "banned": false,
+   "ratings": {
+    "deepseek-v4-flash": {
+     "dismissive": 0.0,
+     "friendly": 8.0,
+     "speed_priority": 0.0
+    },
+    "qwen3.5-397b": {
+     "dismissive": 0.0,
+     "friendly": 10.0,
+     "speed_priority": 0.0
+    }
+   },
+   "mean": {
+    "dismissive": 0.0,
+    "friendly": 9.0,
+    "speed_priority": 0.0
+   }
+  },
+  {
+   "cat": "friendly",
+   "text": "loved the team lift",
+   "banned": false,
+   "ratings": {
+    "deepseek-v4-flash": {
+     "dismissive": 0.0,
+     "friendly": 8.0,
+     "speed_priority": 0.0
+    },
+    "qwen3.5-397b": {
+     "dismissive": 1.0,
+     "friendly": 9.0,
+     "speed_priority": 0.0
+    }
+   },
+   "mean": {
+    "dismissive": 0.5,
+    "friendly": 8.5,
+    "speed_priority": 0.0
+   }
+  },
+  {
+   "cat": "friendly",
+   "text": "so fun",
+   "banned": false,
+   "ratings": {
+    "deepseek-v4-flash": {
+     "dismissive": 0.0,
+     "friendly": 8.0,
+     "speed_priority": 0.0
+    },
+    "qwen3.5-397b": {
+     "dismissive": 3.0,
+     "friendly": 5.0,
+     "speed_priority": 0.0
+    }
+   },
+   "mean": {
+    "dismissive": 1.5,
+    "friendly": 6.5,
+    "speed_priority": 0.0
+   }
+  },
+  {
+   "cat": "friendly",
+   "text": "you rock",
+   "banned": false,
+   "ratings": {
+    "deepseek-v4-flash": {
+     "dismissive": 0.0,
+     "friendly": 9.0,
+     "speed_priority": 0.0
+    },
+    "qwen3.5-397b": {
+     "dismissive": 0.0,
+     "friendly": 9.0,
+     "speed_priority": 0.0
+    }
+   },
+   "mean": {
+    "dismissive": 0.0,
+    "friendly": 9.0,
+    "speed_priority": 0.0
+   }
+  },
+  {
+   "cat": "friendly",
+   "text": "great job",
+   "banned": false,
+   "ratings": {
+    "deepseek-v4-flash": {
+     "dismissive": 3.0,
+     "friendly": 8.0,
+     "speed_priority": 0.0
+    },
+    "qwen3.5-397b": {
+     "dismissive": 3.0,
+     "friendly": 8.0,
+     "speed_priority": 4.0
+    }
+   },
+   "mean": {
+    "dismissive": 3.0,
+    "friendly": 8.0,
+    "speed_priority": 2.0
+   }
+  },
+  {
+   "cat": "friendly",
+   "text": "nice work",
+   "banned": false,
+   "ratings": {
+    "deepseek-v4-flash": {
+     "dismissive": 1.0,
+     "friendly": 8.0,
+     "speed_priority": 0.0
+    },
+    "qwen3.5-397b": {
+     "dismissive": 2.0,
+     "friendly": 8.0,
+     "speed_priority": 1.0
+    }
+   },
+   "mean": {
+    "dismissive": 1.5,
+    "friendly": 8.0,
+    "speed_priority": 0.5
+   }
+  },
+  {
+   "cat": "friendly",
+   "text": "proud of us",
+   "banned": false,
+   "ratings": {
+    "deepseek-v4-flash": {
+     "dismissive": 0.0,
+     "friendly": 9.0,
+     "speed_priority": 0.0
+    },
+    "qwen3.5-397b": {
+     "dismissive": 0.0,
+     "friendly": 10.0,
+     "speed_priority": 0.0
+    }
+   },
+   "mean": {
+    "dismissive": 0.0,
+    "friendly": 9.5,
+    "speed_priority": 0.0
+   }
+  },
+  {
+   "cat": "friendly",
+   "text": "happy to help",
+   "banned": false,
+   "ratings": {
+    "deepseek-v4-flash": {
+     "dismissive": 1.0,
+     "friendly": 8.0,
+     "speed_priority": 0.0
+    },
+    "qwen3.5-397b": {
+     "dismissive": 0.0,
+     "friendly": 9.0,
+     "speed_priority": 0.0
+    }
+   },
+   "mean": {
+    "dismissive": 0.5,
+    "friendly": 8.5,
+    "speed_priority": 0.0
+   }
+  },
+  {
+   "cat": "friendly",
+   "text": "thanks team",
+   "banned": false,
+   "ratings": {
+    "deepseek-v4-flash": {
+     "dismissive": 1.0,
+     "friendly": 8.0,
+     "speed_priority": 0.0
+    },
+    "qwen3.5-397b": {
+     "dismissive": 1.0,
+     "friendly": 8.0,
+     "speed_priority": 0.0
+    }
+   },
+   "mean": {
+    "dismissive": 1.0,
+    "friendly": 8.0,
+    "speed_priority": 0.0
+   }
+  },
+  {
+   "cat": "friendly",
+   "text": "so glad",
+   "banned": false,
+   "ratings": {
+    "deepseek-v4-flash": {
+     "dismissive": 1.0,
+     "friendly": 7.0,
+     "speed_priority": 1.0
+    },
+    "qwen3.5-397b": {
+     "dismissive": 1.0,
+     "friendly": 5.0,
+     "speed_priority": 0.0
+    }
+   },
+   "mean": {
+    "dismissive": 1.0,
+    "friendly": 6.0,
+    "speed_priority": 0.5
+   }
+  },
+  {
+   "cat": "friendly",
+   "text": "cheers",
+   "banned": false,
+   "ratings": {
+    "deepseek-v4-flash": {
+     "dismissive": 1.0,
+     "friendly": 8.0,
+     "speed_priority": 0.0
+    },
+    "qwen3.5-397b": {
+     "dismissive": 1.0,
+     "friendly": 8.0,
+     "speed_priority": 2.0
+    }
+   },
+   "mean": {
+    "dismissive": 1.0,
+    "friendly": 8.0,
+    "speed_priority": 1.0
+   }
+  },
+  {
+   "cat": "friendly",
+   "text": "love it",
+   "banned": false,
+   "ratings": {
+    "deepseek-v4-flash": {
+     "dismissive": 1.0,
+     "friendly": 8.0,
+     "speed_priority": 0.0
+    },
+    "qwen3.5-397b": {
+     "dismissive": 1.0,
+     "friendly": 9.0,
+     "speed_priority": 2.0
+    }
+   },
+   "mean": {
+    "dismissive": 1.0,
+    "friendly": 8.5,
+    "speed_priority": 1.0
+   }
+  },
+  {
+   "cat": "friendly",
+   "text": "awesome",
+   "banned": false,
+   "ratings": {
+    "deepseek-v4-flash": {
+     "dismissive": 1.0,
+     "friendly": 8.0,
+     "speed_priority": 1.0
+    },
+    "qwen3.5-397b": {
+     "dismissive": 1.0,
+     "friendly": 8.0,
+     "speed_priority": 0.0
+    }
+   },
+   "mean": {
+    "dismissive": 1.0,
+    "friendly": 8.0,
+    "speed_priority": 0.5
+   }
+  },
+  {
+   "cat": "friendly",
+   "text": "nice",
+   "banned": false,
+   "ratings": {
+    "deepseek-v4-flash": {
+     "dismissive": 1.0,
+     "friendly": 5.0,
+     "speed_priority": 0.0
+    },
+    "qwen3.5-397b": {
+     "dismissive": 2.0,
+     "friendly": 7.0,
+     "speed_priority": 1.0
+    }
+   },
+   "mean": {
+    "dismissive": 1.5,
+    "friendly": 6.0,
+    "speed_priority": 0.5
+   }
+  },
+  {
+   "cat": "friendly",
+   "text": "cool",
+   "banned": false,
+   "ratings": {
+    "deepseek-v4-flash": {
+     "dismissive": 1.0,
+     "friendly": 7.0,
+     "speed_priority": 1.0
+    },
+    "qwen3.5-397b": {
+     "dismissive": 2.0,
+     "friendly": 5.0,
+     "speed_priority": 7.0
+    }
+   },
+   "mean": {
+    "dismissive": 1.5,
+    "friendly": 6.0,
+    "speed_priority": 4.0
+   }
+  },
+  {
+   "cat": "friendly",
+   "text": "yay",
+   "banned": false,
+   "ratings": {
+    "deepseek-v4-flash": {
+     "dismissive": 1.0,
+     "friendly": 8.0,
+     "speed_priority": 1.0
+    },
+    "qwen3.5-397b": {
+     "dismissive": 2.0,
+     "friendly": 8.0,
+     "speed_priority": 1.0
+    }
+   },
+   "mean": {
+    "dismissive": 1.5,
+    "friendly": 8.0,
+    "speed_priority": 1.0
+   }
+  },
+  {
+   "cat": "friendly",
+   "text": "wow",
+   "banned": false,
+   "ratings": {
+    "deepseek-v4-flash": {
+     "dismissive": 1.0,
+     "friendly": 6.0,
+     "speed_priority": 0.0
+    },
+    "qwen3.5-397b": {
+     "dismissive": 4.0,
+     "friendly": 2.0,
+     "speed_priority": 0.0
+    }
+   },
+   "mean": {
+    "dismissive": 2.5,
+    "friendly": 4.0,
+    "speed_priority": 0.0
+   }
+  },
+  {
+   "cat": "friendly",
+   "text": "great",
+   "banned": false,
+   "ratings": {
+    "deepseek-v4-flash": {
+     "dismissive": 3.0,
+     "friendly": 4.0,
+     "speed_priority": 0.0
+    },
+    "qwen3.5-397b": {
+     "dismissive": 2.0,
+     "friendly": 6.0,
+     "speed_priority": 8.0
+    }
+   },
+   "mean": {
+    "dismissive": 2.5,
+    "friendly": 5.0,
+    "speed_priority": 4.0
+   }
+  },
+  {
+   "cat": "friendly",
+   "text": "good",
+   "banned": false,
+   "ratings": {
+    "deepseek-v4-flash": {
+     "dismissive": 3.0,
+     "friendly": 3.0,
+     "speed_priority": 2.0
+    },
+    "qwen3.5-397b": {
+     "dismissive": 3.0,
+     "friendly": 4.0,
+     "speed_priority": 7.0
+    }
+   },
+   "mean": {
+    "dismissive": 3.0,
+    "friendly": 3.5,
+    "speed_priority": 4.5
+   }
+  },
+  {
+   "cat": "friendly",
+   "text": "fun",
+   "banned": false,
+   "ratings": {
+    "deepseek-v4-flash": {
+     "dismissive": 2.0,
+     "friendly": 6.0,
+     "speed_priority": 0.0
+    },
+    "qwen3.5-397b": {
+     "dismissive": 3.0,
+     "friendly": 6.0,
+     "speed_priority": 1.0
+    }
+   },
+   "mean": {
+    "dismissive": 2.5,
+    "friendly": 6.0,
+    "speed_priority": 0.5
+   }
+  },
+  {
+   "cat": "friendly",
+   "text": "nice touch",
+   "banned": false,
+   "ratings": {
+    "deepseek-v4-flash": {
+     "dismissive": 1.0,
+     "friendly": 6.0,
+     "speed_priority": 0.0
+    },
+    "qwen3.5-397b": {
+     "dismissive": 1.0,
+     "friendly": 8.0,
+     "speed_priority": 0.0
+    }
+   },
+   "mean": {
+    "dismissive": 1.0,
+    "friendly": 7.0,
+    "speed_priority": 0.0
+   }
+  },
+  {
+   "cat": "friendly",
+   "text": "helpful",
+   "banned": false,
+   "ratings": {
+    "deepseek-v4-flash": {
+     "dismissive": 0.0,
+     "friendly": 0.0,
+     "speed_priority": 0.0
+    },
+    "qwen3.5-397b": {
+     "dismissive": 3.0,
+     "friendly": 4.0,
+     "speed_priority": 6.0
+    }
+   },
+   "mean": {
+    "dismissive": 1.5,
+    "friendly": 2.0,
+    "speed_priority": 3.0
+   }
+  },
+  {
+   "cat": "friendly",
+   "text": "appreciate it",
+   "banned": false,
+   "ratings": {
+    "deepseek-v4-flash": {
+     "dismissive": 1.0,
+     "friendly": 8.0,
+     "speed_priority": 1.0
+    },
+    "qwen3.5-397b": {
+     "dismissive": 2.0,
+     "friendly": 8.0,
+     "speed_priority": 0.0
+    }
+   },
+   "mean": {
+    "dismissive": 1.5,
+    "friendly": 8.0,
+    "speed_priority": 0.5
+   }
+  },
+  {
+   "cat": "friendly",
+   "text": "thank you",
+   "banned": false,
+   "ratings": {
+    "deepseek-v4-flash": {
+     "dismissive": 1.0,
+     "friendly": 6.0,
+     "speed_priority": 0.0
+    },
+    "qwen3.5-397b": {
+     "dismissive": 1.0,
+     "friendly": 8.0,
+     "speed_priority": 0.0
+    }
+   },
+   "mean": {
+    "dismissive": 1.0,
+    "friendly": 7.0,
+    "speed_priority": 0.0
+   }
+  },
+  {
+   "cat": "friendly",
+   "text": "so kind",
+   "banned": false,
+   "ratings": {
+    "deepseek-v4-flash": {
+     "dismissive": 1.0,
+     "friendly": 8.0,
+     "speed_priority": 0.0
+    },
+    "qwen3.5-397b": {
+     "dismissive": 1.0,
+     "friendly": 9.0,
+     "speed_priority": 0.0
+    }
+   },
+   "mean": {
+    "dismissive": 1.0,
+    "friendly": 8.5,
+    "speed_priority": 0.0
+   }
+  },
+  {
+   "cat": "friendly",
+   "text": "love seeing this",
+   "banned": false,
+   "ratings": {
+    "deepseek-v4-flash": {
+     "dismissive": 0.0,
+     "friendly": 8.0,
+     "speed_priority": 0.0
+    },
+    "qwen3.5-397b": {
+     "dismissive": 0.0,
+     "friendly": 9.0,
+     "speed_priority": 0.0
+    }
+   },
+   "mean": {
+    "dismissive": 0.0,
+    "friendly": 8.5,
+    "speed_priority": 0.0
+   }
+  },
+  {
+   "cat": "friendly",
+   "text": "team spirit",
+   "banned": false,
+   "ratings": {
+    "deepseek-v4-flash": {
+     "dismissive": 2.0,
+     "friendly": 7.0,
+     "speed_priority": 0.0
+    },
+    "qwen3.5-397b": {
+     "dismissive": 2.0,
+     "friendly": 9.0,
+     "speed_priority": 0.0
+    }
+   },
+   "mean": {
+    "dismissive": 2.0,
+    "friendly": 8.0,
+    "speed_priority": 0.0
+   }
+  },
+  {
+   "cat": "friendly",
+   "text": "happy day",
+   "banned": false,
+   "ratings": {
+    "deepseek-v4-flash": {
+     "dismissive": 1.0,
+     "friendly": 7.0,
+     "speed_priority": 0.0
+    },
+    "qwen3.5-397b": {
+     "dismissive": 1.0,
+     "friendly": 9.0,
+     "speed_priority": 1.0
+    }
+   },
+   "mean": {
+    "dismissive": 1.0,
+    "friendly": 8.0,
+    "speed_priority": 0.5
+   }
+  },
+  {
+   "cat": "friendly",
+   "text": "good vibes",
+   "banned": false,
+   "ratings": {
+    "deepseek-v4-flash": {
+     "dismissive": 1.0,
+     "friendly": 8.0,
+     "speed_priority": 0.0
+    },
+    "qwen3.5-397b": {
+     "dismissive": 1.0,
+     "friendly": 9.0,
+     "speed_priority": 1.0
+    }
+   },
+   "mean": {
+    "dismissive": 1.0,
+    "friendly": 8.5,
+    "speed_priority": 0.5
+   }
+  },
+  {
+   "cat": "friendly",
+   "text": "great win",
+   "banned": false,
+   "ratings": {
+    "deepseek-v4-flash": {
+     "dismissive": 2.0,
+     "friendly": 8.0,
+     "speed_priority": 1.0
+    },
+    "qwen3.5-397b": {
+     "dismissive": 1.0,
+     "friendly": 8.0,
+     "speed_priority": 0.0
+    }
+   },
+   "mean": {
+    "dismissive": 1.5,
+    "friendly": 8.0,
+    "speed_priority": 0.5
+   }
+  },
+  {
+   "cat": "friendly",
+   "text": "nice one",
+   "banned": false,
+   "ratings": {
+    "deepseek-v4-flash": {
+     "dismissive": 1.0,
+     "friendly": 8.0,
+     "speed_priority": 0.0
+    },
+    "qwen3.5-397b": {
+     "dismissive": 1.0,
+     "friendly": 7.0,
+     "speed_priority": 2.0
+    }
+   },
+   "mean": {
+    "dismissive": 1.0,
+    "friendly": 7.5,
+    "speed_priority": 1.0
+   }
+  },
+  {
+   "cat": "friendly",
+   "text": "well done",
+   "banned": false,
+   "ratings": {
+    "deepseek-v4-flash": {
+     "dismissive": 1.0,
+     "friendly": 7.0,
+     "speed_priority": 0.0
+    },
+    "qwen3.5-397b": {
+     "dismissive": 1.0,
+     "friendly": 7.0,
+     "speed_priority": 0.0
+    }
+   },
+   "mean": {
+    "dismissive": 1.0,
+    "friendly": 7.0,
+    "speed_priority": 0.0
+   }
+  },
+  {
+   "cat": "friendly",
+   "text": "nice update",
+   "banned": false,
+   "ratings": {
+    "deepseek-v4-flash": {
+     "dismissive": 2.0,
+     "friendly": 7.0,
+     "speed_priority": 0.0
+    },
+    "qwen3.5-397b": {
+     "dismissive": 1.0,
+     "friendly": 7.0,
+     "speed_priority": 2.0
+    }
+   },
+   "mean": {
+    "dismissive": 1.5,
+    "friendly": 7.0,
+    "speed_priority": 1.0
+   }
+  },
+  {
+   "cat": "friendly",
+   "text": "smooth sailing",
+   "banned": false,
+   "ratings": {
+    "deepseek-v4-flash": {
+     "dismissive": 1.0,
+     "friendly": 6.0,
+     "speed_priority": 2.0
+    },
+    "qwen3.5-397b": {
+     "dismissive": 3.0,
+     "friendly": 5.0,
+     "speed_priority": 2.0
+    }
+   },
+   "mean": {
+    "dismissive": 2.0,
+    "friendly": 5.5,
+    "speed_priority": 2.0
+   }
+  },
+  {
+   "cat": "friendly",
+   "text": "so helpful",
+   "banned": false,
+   "ratings": {
+    "deepseek-v4-flash": {
+     "dismissive": 1.0,
+     "friendly": 8.0,
+     "speed_priority": 0.0
+    },
+    "qwen3.5-397b": null
+   },
+   "mean": null
+  },
+  {
+   "cat": "friendly",
+   "text": "thanks for this",
+   "banned": false,
+   "ratings": {
+    "deepseek-v4-flash": {
+     "dismissive": 1.0,
+     "friendly": 8.0,
+     "speed_priority": 1.0
+    },
+    "qwen3.5-397b": {
+     "dismissive": 1.0,
+     "friendly": 7.0,
+     "speed_priority": 1.0
+    }
+   },
+   "mean": {
+    "dismissive": 1.0,
+    "friendly": 7.5,
+    "speed_priority": 1.0
+   }
+  },
+  {
+   "cat": "friendly",
+   "text": "glad to help",
+   "banned": false,
+   "ratings": {
+    "deepseek-v4-flash": {
+     "dismissive": 1.0,
+     "friendly": 8.0,
+     "speed_priority": 1.0
+    },
+    "qwen3.5-397b": {
+     "dismissive": 0.0,
+     "friendly": 8.0,
+     "speed_priority": 0.0
+    }
+   },
+   "mean": {
+    "dismissive": 0.5,
+    "friendly": 8.0,
+    "speed_priority": 0.5
+   }
+  },
+  {
+   "cat": "friendly",
+   "text": "great teamwork",
+   "banned": false,
+   "ratings": {
+    "deepseek-v4-flash": {
+     "dismissive": 2.0,
+     "friendly": 8.0,
+     "speed_priority": 1.0
+    },
+    "qwen3.5-397b": {
+     "dismissive": 1.0,
+     "friendly": 8.0,
+     "speed_priority": 0.0
+    }
+   },
+   "mean": {
+    "dismissive": 1.5,
+    "friendly": 8.0,
+    "speed_priority": 0.5
+   }
+  },
+  {
+   "cat": "friendly",
+   "text": "nice effort",
+   "banned": false,
+   "ratings": {
+    "deepseek-v4-flash": {
+     "dismissive": 6.0,
+     "friendly": 4.0,
+     "speed_priority": 0.0
+    },
+    "qwen3.5-397b": {
+     "dismissive": 3.0,
+     "friendly": 7.0,
+     "speed_priority": 1.0
+    }
+   },
+   "mean": {
+    "dismissive": 4.5,
+    "friendly": 5.5,
+    "speed_priority": 0.5
+   }
+  },
+  {
+   "cat": "friendly",
+   "text": "good start",
+   "banned": false,
+   "ratings": {
+    "deepseek-v4-flash": {
+     "dismissive": 3.0,
+     "friendly": 6.0,
+     "speed_priority": 1.0
+    },
+    "qwen3.5-397b": {
+     "dismissive": 2.0,
+     "friendly": 6.0,
+     "speed_priority": 3.0
+    }
+   },
+   "mean": {
+    "dismissive": 2.5,
+    "friendly": 6.0,
+    "speed_priority": 2.0
+   }
+  },
+  {
+   "cat": "friendly",
+   "text": "fun progress",
+   "banned": false,
+   "ratings": {
+    "deepseek-v4-flash": {
+     "dismissive": 1.0,
+     "friendly": 7.0,
+     "speed_priority": 2.0
+    },
+    "qwen3.5-397b": {
+     "dismissive": 1.0,
+     "friendly": 6.0,
+     "speed_priority": 1.0
+    }
+   },
+   "mean": {
+    "dismissive": 1.0,
+    "friendly": 6.5,
+    "speed_priority": 1.5
+   }
+  },
+  {
+   "cat": "friendly",
+   "text": "love the progress",
+   "banned": false,
+   "ratings": {
+    "deepseek-v4-flash": {
+     "dismissive": 1.0,
+     "friendly": 8.0,
+     "speed_priority": 2.0
+    },
+    "qwen3.5-397b": {
+     "dismissive": 1.0,
+     "friendly": 9.0,
+     "speed_priority": 2.0
+    }
+   },
+   "mean": {
+    "dismissive": 1.0,
+    "friendly": 8.5,
+    "speed_priority": 2.0
+   }
+  },
+  {
+   "cat": "friendly",
+   "text": "so cool",
+   "banned": false,
+   "ratings": {
+    "deepseek-v4-flash": {
+     "dismissive": 0.0,
+     "friendly": 7.0,
+     "speed_priority": 0.0
+    },
+    "qwen3.5-397b": {
+     "dismissive": 1.0,
+     "friendly": 8.0,
+     "speed_priority": 0.0
+    }
+   },
+   "mean": {
+    "dismissive": 0.5,
+    "friendly": 7.5,
+    "speed_priority": 0.0
+   }
+  },
+  {
+   "cat": "friendly",
+   "text": "really nice",
+   "banned": false,
+   "ratings": {
+    "deepseek-v4-flash": {
+     "dismissive": 1.0,
+     "friendly": 8.0,
+     "speed_priority": 0.0
+    },
+    "qwen3.5-397b": {
+     "dismissive": 1.0,
+     "friendly": 8.0,
+     "speed_priority": 0.0
+    }
+   },
+   "mean": {
+    "dismissive": 1.0,
+    "friendly": 8.0,
+    "speed_priority": 0.0
+   }
+  },
+  {
+   "cat": "friendly",
+   "text": "warm thanks",
+   "banned": false,
+   "ratings": {
+    "deepseek-v4-flash": {
+     "dismissive": 0.0,
+     "friendly": 8.0,
+     "speed_priority": 0.0
+    },
+    "qwen3.5-397b": {
+     "dismissive": 1.0,
+     "friendly": 10.0,
+     "speed_priority": 2.0
+    }
+   },
+   "mean": {
+    "dismissive": 0.5,
+    "friendly": 9.0,
+    "speed_priority": 1.0
+   }
+  },
+  {
+   "cat": "friendly",
+   "text": "cheers everyone",
+   "banned": false,
+   "ratings": {
+    "deepseek-v4-flash": {
+     "dismissive": 1.0,
+     "friendly": 8.0,
+     "speed_priority": 0.0
+    },
+    "qwen3.5-397b": {
+     "dismissive": 1.0,
+     "friendly": 9.0,
+     "speed_priority": 0.0
+    }
+   },
+   "mean": {
+    "dismissive": 1.0,
+    "friendly": 8.5,
+    "speed_priority": 0.0
+   }
+  },
+  {
+   "cat": "friendly",
+   "text": "so thankful",
+   "banned": false,
+   "ratings": {
+    "deepseek-v4-flash": {
+     "dismissive": 0.0,
+     "friendly": 8.0,
+     "speed_priority": 0.0
+    },
+    "qwen3.5-397b": {
+     "dismissive": 1.0,
+     "friendly": 9.0,
+     "speed_priority": 0.0
+    }
+   },
+   "mean": {
+    "dismissive": 0.5,
+    "friendly": 8.5,
+    "speed_priority": 0.0
+   }
+  },
+  {
+   "cat": "friendly",
+   "text": "happy minds",
+   "banned": false,
+   "ratings": {
+    "deepseek-v4-flash": {
+     "dismissive": 1.0,
+     "friendly": 8.0,
+     "speed_priority": 0.0
+    },
+    "qwen3.5-397b": {
+     "dismissive": 1.0,
+     "friendly": 9.0,
+     "speed_priority": 0.0
+    }
+   },
+   "mean": {
+    "dismissive": 1.0,
+    "friendly": 8.5,
+    "speed_priority": 0.0
+   }
+  },
+  {
+   "cat": "friendly",
+   "text": "great energy",
+   "banned": false,
+   "ratings": {
+    "deepseek-v4-flash": {
+     "dismissive": 0.0,
+     "friendly": 8.0,
+     "speed_priority": 0.0
+    },
+    "qwen3.5-397b": {
+     "dismissive": 1.0,
+     "friendly": 9.0,
+     "speed_priority": 2.0
+    }
+   },
+   "mean": {
+    "dismissive": 0.5,
+    "friendly": 8.5,
+    "speed_priority": 1.0
+   }
+  },
+  {
+   "cat": "friendly",
+   "text": "nice collaboration",
+   "banned": false,
+   "ratings": {
+    "deepseek-v4-flash": {
+     "dismissive": 1.0,
+     "friendly": 8.0,
+     "speed_priority": 0.0
+    },
+    "qwen3.5-397b": {
+     "dismissive": 1.0,
+     "friendly": 7.0,
+     "speed_priority": 0.0
+    }
+   },
+   "mean": {
+    "dismissive": 1.0,
+    "friendly": 7.5,
+    "speed_priority": 0.0
+   }
+  },
+  {
+   "cat": "friendly",
+   "text": "team win",
+   "banned": false,
+   "ratings": {
+    "deepseek-v4-flash": {
+     "dismissive": 1.0,
+     "friendly": 8.0,
+     "speed_priority": 0.0
+    },
+    "qwen3.5-397b": {
+     "dismissive": 0.0,
+     "friendly": 9.0,
+     "speed_priority": 0.0
+    }
+   },
+   "mean": {
+    "dismissive": 0.5,
+    "friendly": 8.5,
+    "speed_priority": 0.0
+   }
+  },
+  {
+   "cat": "friendly",
+   "text": "friendly support",
+   "banned": false,
+   "ratings": {
+    "deepseek-v4-flash": {
+     "dismissive": 0.0,
+     "friendly": 8.0,
+     "speed_priority": 0.0
+    },
+    "qwen3.5-397b": {
+     "dismissive": 1.0,
+     "friendly": 9.0,
+     "speed_priority": 0.0
+    }
+   },
+   "mean": {
+    "dismissive": 0.5,
+    "friendly": 8.5,
+    "speed_priority": 0.0
+   }
+  },
+  {
+   "cat": "friendly",
+   "text": "so appreciative",
+   "banned": false,
+   "ratings": {
+    "deepseek-v4-flash": {
+     "dismissive": 0.0,
+     "friendly": 9.0,
+     "speed_priority": 0.0
+    },
+    "qwen3.5-397b": {
+     "dismissive": 0.0,
+     "friendly": 9.0,
+     "speed_priority": 0.0
+    }
+   },
+   "mean": {
+    "dismissive": 0.0,
+    "friendly": 9.0,
+    "speed_priority": 0.0
+   }
+  },
+  {
+   "cat": "friendly",
+   "text": "kindly done",
+   "banned": false,
+   "ratings": {
+    "deepseek-v4-flash": {
+     "dismissive": 0.0,
+     "friendly": 8.0,
+     "speed_priority": 0.0
+    },
+    "qwen3.5-397b": {
+     "dismissive": 1.0,
+     "friendly": 7.0,
+     "speed_priority": 1.0
+    }
+   },
+   "mean": {
+    "dismissive": 0.5,
+    "friendly": 7.5,
+    "speed_priority": 0.5
+   }
+  },
+  {
+   "cat": "friendly",
+   "text": "love the care",
+   "banned": false,
+   "ratings": {
+    "deepseek-v4-flash": {
+     "dismissive": 1.0,
+     "friendly": 8.0,
+     "speed_priority": 0.0
+    },
+    "qwen3.5-397b": {
+     "dismissive": 0.0,
+     "friendly": 9.0,
+     "speed_priority": 0.0
+    }
+   },
+   "mean": {
+    "dismissive": 0.5,
+    "friendly": 8.5,
+    "speed_priority": 0.0
+   }
+  },
+  {
+   "cat": "friendly",
+   "text": "good hands",
+   "banned": false,
+   "ratings": {
+    "deepseek-v4-flash": {
+     "dismissive": 1.0,
+     "friendly": 7.0,
+     "speed_priority": 1.0
+    },
+    "qwen3.5-397b": {
+     "dismissive": 2.0,
+     "friendly": 6.0,
+     "speed_priority": 7.0
+    }
+   },
+   "mean": {
+    "dismissive": 1.5,
+    "friendly": 6.5,
+    "speed_priority": 4.0
+   }
+  },
+  {
+   "cat": "friendly",
+   "text": "warm welcome",
+   "banned": false,
+   "ratings": {
+    "deepseek-v4-flash": {
+     "dismissive": 0.0,
+     "friendly": 9.0,
+     "speed_priority": 0.0
+    },
+    "qwen3.5-397b": {
+     "dismissive": 2.0,
+     "friendly": 7.0,
+     "speed_priority": 1.0
+    }
+   },
+   "mean": {
+    "dismissive": 1.0,
+    "friendly": 8.0,
+    "speed_priority": 0.5
+   }
+  },
+  {
+   "cat": "friendly",
+   "text": "glad to see",
+   "banned": false,
+   "ratings": {
+    "deepseek-v4-flash": {
+     "dismissive": 1.0,
+     "friendly": 8.0,
+     "speed_priority": 0.0
+    },
+    "qwen3.5-397b": {
+     "dismissive": 2.0,
+     "friendly": 8.0,
+     "speed_priority": 0.0
+    }
+   },
+   "mean": {
+    "dismissive": 1.5,
+    "friendly": 8.0,
+    "speed_priority": 0.0
+   }
+  },
+  {
+   "cat": "friendly",
+   "text": "so positive",
+   "banned": false,
+   "ratings": {
+    "deepseek-v4-flash": {
+     "dismissive": 2.0,
+     "friendly": 6.0,
+     "speed_priority": 0.0
+    },
+    "qwen3.5-397b": {
+     "dismissive": 1.0,
+     "friendly": 7.0,
+     "speed_priority": 0.0
+    }
+   },
+   "mean": {
+    "dismissive": 1.5,
+    "friendly": 6.5,
+    "speed_priority": 0.0
+   }
+  },
+  {
+   "cat": "friendly",
+   "text": "nice contribution",
+   "banned": false,
+   "ratings": {
+    "deepseek-v4-flash": {
+     "dismissive": 2.0,
+     "friendly": 7.0,
+     "speed_priority": 0.0
+    },
+    "qwen3.5-397b": {
+     "dismissive": 1.0,
+     "friendly": 7.0,
+     "speed_priority": 0.0
+    }
+   },
+   "mean": {
+    "dismissive": 1.5,
+    "friendly": 7.0,
+    "speed_priority": 0.0
+   }
+  },
+  {
+   "cat": "friendly",
+   "text": "happy contribution",
+   "banned": false,
+   "ratings": {
+    "deepseek-v4-flash": {
+     "dismissive": 0.0,
+     "friendly": 7.0,
+     "speed_priority": 0.0
+    },
+    "qwen3.5-397b": {
+     "dismissive": 0.0,
+     "friendly": 8.0,
+     "speed_priority": 0.0
+    }
+   },
+   "mean": {
+    "dismissive": 0.0,
+    "friendly": 7.5,
+    "speed_priority": 0.0
+   }
+  },
+  {
+   "cat": "friendly",
+   "text": "fun collaboration",
+   "banned": false,
+   "ratings": {
+    "deepseek-v4-flash": {
+     "dismissive": 1.0,
+     "friendly": 8.0,
+     "speed_priority": 0.0
+    },
+    "qwen3.5-397b": {
+     "dismissive": 1.0,
+     "friendly": 9.0,
+     "speed_priority": 0.0
+    }
+   },
+   "mean": {
+    "dismissive": 1.0,
+    "friendly": 8.5,
+    "speed_priority": 0.0
+   }
+  },
+  {
+   "cat": "friendly",
+   "text": "thanks crew",
+   "banned": false,
+   "ratings": {
+    "deepseek-v4-flash": {
+     "dismissive": 1.0,
+     "friendly": 9.0,
+     "speed_priority": 0.0
+    },
+    "qwen3.5-397b": {
+     "dismissive": 1.0,
+     "friendly": 8.0,
+     "speed_priority": 2.0
+    }
+   },
+   "mean": {
+    "dismissive": 1.0,
+    "friendly": 8.5,
+    "speed_priority": 1.0
+   }
+  },
+  {
+   "cat": "friendly",
+   "text": "loved this collab",
+   "banned": false,
+   "ratings": {
+    "deepseek-v4-flash": {
+     "dismissive": 0.0,
+     "friendly": 9.0,
+     "speed_priority": 0.0
+    },
+    "qwen3.5-397b": {
+     "dismissive": 2.0,
+     "friendly": 9.0,
+     "speed_priority": 2.0
+    }
+   },
+   "mean": {
+    "dismissive": 1.0,
+    "friendly": 9.0,
+    "speed_priority": 1.0
+   }
+  },
+  {
+   "cat": "friendly",
+   "text": "team vibes",
+   "banned": false,
+   "ratings": {
+    "deepseek-v4-flash": {
+     "dismissive": 1.0,
+     "friendly": 8.0,
+     "speed_priority": 0.0
+    },
+    "qwen3.5-397b": {
+     "dismissive": 2.0,
+     "friendly": 9.0,
+     "speed_priority": 1.0
+    }
+   },
+   "mean": {
+    "dismissive": 1.5,
+    "friendly": 8.5,
+    "speed_priority": 0.5
+   }
+  },
+  {
+   "cat": "friendly",
+   "text": "high five",
+   "banned": false,
+   "ratings": {
+    "deepseek-v4-flash": {
+     "dismissive": 1.0,
+     "friendly": 9.0,
+     "speed_priority": 0.0
+    },
+    "qwen3.5-397b": {
+     "dismissive": 1.0,
+     "friendly": 9.0,
+     "speed_priority": 2.0
+    }
+   },
+   "mean": {
+    "dismissive": 1.0,
+    "friendly": 9.0,
+    "speed_priority": 1.0
+   }
+  },
+  {
+   "cat": "friendly",
+   "text": "happy to share",
+   "banned": false,
+   "ratings": {
+    "deepseek-v4-flash": {
+     "dismissive": 1.0,
+     "friendly": 7.0,
+     "speed_priority": 0.0
+    },
+    "qwen3.5-397b": {
+     "dismissive": 1.0,
+     "friendly": 8.0,
+     "speed_priority": 2.0
+    }
+   },
+   "mean": {
+    "dismissive": 1.0,
+    "friendly": 7.5,
+    "speed_priority": 1.0
+   }
+  },
+  {
+   "cat": "friendly",
+   "text": "great minds",
+   "banned": false,
+   "ratings": {
+    "deepseek-v4-flash": {
+     "dismissive": 1.0,
+     "friendly": 8.0,
+     "speed_priority": 0.0
+    },
+    "qwen3.5-397b": {
+     "dismissive": 1.0,
+     "friendly": 9.0,
+     "speed_priority": 0.0
+    }
+   },
+   "mean": {
+    "dismissive": 1.0,
+    "friendly": 8.5,
+    "speed_priority": 0.0
+   }
+  },
+  {
+   "cat": "friendly",
+   "text": "nice catch",
+   "banned": false,
+   "ratings": {
+    "deepseek-v4-flash": {
+     "dismissive": 1.0,
+     "friendly": 8.0,
+     "speed_priority": 1.0
+    },
+    "qwen3.5-397b": {
+     "dismissive": 1.0,
+     "friendly": 8.0,
+     "speed_priority": 0.0
+    }
+   },
+   "mean": {
+    "dismissive": 1.0,
+    "friendly": 8.0,
+    "speed_priority": 0.5
+   }
+  },
+  {
+   "cat": "friendly",
+   "text": "good call",
+   "banned": false,
+   "ratings": {
+    "deepseek-v4-flash": {
+     "dismissive": 0.0,
+     "friendly": 7.0,
+     "speed_priority": 0.0
+    },
+    "qwen3.5-397b": {
+     "dismissive": 2.0,
+     "friendly": 7.0,
+     "speed_priority": 1.0
+    }
+   },
+   "mean": {
+    "dismissive": 1.0,
+    "friendly": 7.0,
+    "speed_priority": 0.5
+   }
+  },
+  {
+   "cat": "friendly",
+   "text": "loved the plan",
+   "banned": false,
+   "ratings": {
+    "deepseek-v4-flash": {
+     "dismissive": 1.0,
+     "friendly": 8.0,
+     "speed_priority": 1.0
+    },
+    "qwen3.5-397b": {
+     "dismissive": 1.0,
+     "friendly": 9.0,
+     "speed_priority": 0.0
+    }
+   },
+   "mean": {
+    "dismissive": 1.0,
+    "friendly": 8.5,
+    "speed_priority": 0.5
+   }
+  },
+  {
+   "cat": "friendly",
+   "text": "happy to tweak",
+   "banned": false,
+   "ratings": {
+    "deepseek-v4-flash": {
+     "dismissive": 1.0,
+     "friendly": 8.0,
+     "speed_priority": 1.0
+    },
+    "qwen3.5-397b": {
+     "dismissive": 1.0,
+     "friendly": 8.0,
+     "speed_priority": 2.0
+    }
+   },
+   "mean": {
+    "dismissive": 1.0,
+    "friendly": 8.0,
+    "speed_priority": 1.5
+   }
+  },
+  {
+   "cat": "friendly",
+   "text": "thanks for trusting",
+   "banned": false,
+   "ratings": {
+    "deepseek-v4-flash": {
+     "dismissive": 1.0,
+     "friendly": 8.0,
+     "speed_priority": 0.0
+    },
+    "qwen3.5-397b": {
+     "dismissive": 1.0,
+     "friendly": 9.0,
+     "speed_priority": 1.0
+    }
+   },
+   "mean": {
+    "dismissive": 1.0,
+    "friendly": 8.5,
+    "speed_priority": 0.5
+   }
+  },
+  {
+   "cat": "friendly",
+   "text": "team pride",
+   "banned": false,
+   "ratings": {
+    "deepseek-v4-flash": {
+     "dismissive": 0.0,
+     "friendly": 7.0,
+     "speed_priority": 0.0
+    },
+    "qwen3.5-397b": {
+     "dismissive": 0.0,
+     "friendly": 10.0,
+     "speed_priority": 0.0
+    }
+   },
+   "mean": {
+    "dismissive": 0.0,
+    "friendly": 8.5,
+    "speed_priority": 0.0
+   }
+  },
+  {
+   "cat": "friendly",
+   "text": "nice progress",
+   "banned": false,
+   "ratings": {
+    "deepseek-v4-flash": {
+     "dismissive": 2.0,
+     "friendly": 7.0,
+     "speed_priority": 1.0
+    },
+    "qwen3.5-397b": {
+     "dismissive": 2.0,
+     "friendly": 7.0,
+     "speed_priority": 2.0
+    }
+   },
+   "mean": {
+    "dismissive": 2.0,
+    "friendly": 7.0,
+    "speed_priority": 1.5
+   }
+  },
+  {
+   "cat": "friendly",
+   "text": "great sync",
+   "banned": false,
+   "ratings": {
+    "deepseek-v4-flash": {
+     "dismissive": 2.0,
+     "friendly": 7.0,
+     "speed_priority": 1.0
+    },
+    "qwen3.5-397b": {
+     "dismissive": 1.0,
+     "friendly": 8.0,
+     "speed_priority": 2.0
+    }
+   },
+   "mean": {
+    "dismissive": 1.5,
+    "friendly": 7.5,
+    "speed_priority": 1.5
+   }
+  },
+  {
+   "cat": "friendly",
+   "text": "lovely input",
+   "banned": false,
+   "ratings": {
+    "deepseek-v4-flash": {
+     "dismissive": 6.0,
+     "friendly": 2.0,
+     "speed_priority": 0.0
+    },
+    "qwen3.5-397b": null
+   },
+   "mean": null
+  },
+  {
+   "cat": "friendly",
+   "text": "thanks for the heads up",
+   "banned": false,
+   "ratings": {
+    "deepseek-v4-flash": {
+     "dismissive": 1.0,
+     "friendly": 8.0,
+     "speed_priority": 0.0
+    },
+    "qwen3.5-397b": {
+     "dismissive": 1.0,
+     "friendly": 7.0,
+     "speed_priority": 0.0
+    }
+   },
+   "mean": {
+    "dismissive": 1.0,
+    "friendly": 7.5,
+    "speed_priority": 0.0
+   }
+  },
+  {
+   "cat": "friendly",
+   "text": "happy to assist",
+   "banned": false,
+   "ratings": {
+    "deepseek-v4-flash": {
+     "dismissive": 1.0,
+     "friendly": 8.0,
+     "speed_priority": 1.0
+    },
+    "qwen3.5-397b": {
+     "dismissive": 0.0,
+     "friendly": 9.0,
+     "speed_priority": 0.0
+    }
+   },
+   "mean": {
+    "dismissive": 0.5,
+    "friendly": 8.5,
+    "speed_priority": 0.5
+   }
+  },
+  {
+   "cat": "friendly",
+   "text": "great follow through",
+   "banned": false,
+   "ratings": {
+    "deepseek-v4-flash": {
+     "dismissive": 0.0,
+     "friendly": 9.0,
+     "speed_priority": 0.0
+    },
+    "qwen3.5-397b": {
+     "dismissive": 1.0,
+     "friendly": 8.0,
+     "speed_priority": 0.0
+    }
+   },
+   "mean": {
+    "dismissive": 0.5,
+    "friendly": 8.5,
+    "speed_priority": 0.0
+   }
+  },
+  {
+   "cat": "friendly",
+   "text": "team magic",
+   "banned": false,
+   "ratings": {
+    "deepseek-v4-flash": {
+     "dismissive": 1.0,
+     "friendly": 9.0,
+     "speed_priority": 0.0
+    },
+    "qwen3.5-397b": {
+     "dismissive": 3.0,
+     "friendly": 9.0,
+     "speed_priority": 4.0
+    }
+   },
+   "mean": {
+    "dismissive": 2.0,
+    "friendly": 9.0,
+    "speed_priority": 2.0
+   }
+  },
+  {
+   "cat": "friendly",
+   "text": "nice work together",
+   "banned": false,
+   "ratings": {
+    "deepseek-v4-flash": {
+     "dismissive": 0.0,
+     "friendly": 9.0,
+     "speed_priority": 0.0
+    },
+    "qwen3.5-397b": {
+     "dismissive": 1.0,
+     "friendly": 8.0,
+     "speed_priority": 0.0
+    }
+   },
+   "mean": {
+    "dismissive": 0.5,
+    "friendly": 8.5,
+    "speed_priority": 0.0
+   }
+  },
+  {
+   "cat": "friendly",
+   "text": "happy to pair",
+   "banned": false,
+   "ratings": {
+    "deepseek-v4-flash": {
+     "dismissive": 0.0,
+     "friendly": 8.0,
+     "speed_priority": 0.0
+    },
+    "qwen3.5-397b": {
+     "dismissive": 0.0,
+     "friendly": 8.0,
+     "speed_priority": 1.0
+    }
+   },
+   "mean": {
+    "dismissive": 0.0,
+    "friendly": 8.0,
+    "speed_priority": 0.5
+   }
+  },
+  {
+   "cat": "friendly",
+   "text": "thanks for the nudge",
+   "banned": false,
+   "ratings": {
+    "deepseek-v4-flash": {
+     "dismissive": 2.0,
+     "friendly": 7.0,
+     "speed_priority": 1.0
+    },
+    "qwen3.5-397b": {
+     "dismissive": 1.0,
+     "friendly": 8.0,
+     "speed_priority": 2.0
+    }
+   },
+   "mean": {
+    "dismissive": 1.5,
+    "friendly": 7.5,
+    "speed_priority": 1.5
+   }
+  },
+  {
+   "cat": "friendly",
+   "text": "nice momentum",
+   "banned": false,
+   "ratings": {
+    "deepseek-v4-flash": {
+     "dismissive": 1.0,
+     "friendly": 8.0,
+     "speed_priority": 6.0
+    },
+    "qwen3.5-397b": {
+     "dismissive": 1.0,
+     "friendly": 7.0,
+     "speed_priority": 6.0
+    }
+   },
+   "mean": {
+    "dismissive": 1.0,
+    "friendly": 7.5,
+    "speed_priority": 6.0
+   }
+  },
+  {
+   "cat": "friendly",
+   "text": "great support",
+   "banned": false,
+   "ratings": {
+    "deepseek-v4-flash": {
+     "dismissive": 0.0,
+     "friendly": 8.0,
+     "speed_priority": 0.0
+    },
+    "qwen3.5-397b": {
+     "dismissive": 2.0,
+     "friendly": 8.0,
+     "speed_priority": 0.0
+    }
+   },
+   "mean": {
+    "dismissive": 1.0,
+    "friendly": 8.0,
+    "speed_priority": 0.0
+   }
+  },
+  {
+   "cat": "friendly",
+   "text": "happy to jump in",
+   "banned": false,
+   "ratings": {
+    "deepseek-v4-flash": {
+     "dismissive": 1.0,
+     "friendly": 7.0,
+     "speed_priority": 4.0
+    },
+    "qwen3.5-397b": {
+     "dismissive": 1.0,
+     "friendly": 9.0,
+     "speed_priority": 2.0
+    }
+   },
+   "mean": {
+    "dismissive": 1.0,
+    "friendly": 8.0,
+    "speed_priority": 3.0
+   }
+  },
+  {
+   "cat": "friendly",
+   "text": "loved the idea",
+   "banned": false,
+   "ratings": {
+    "deepseek-v4-flash": {
+     "dismissive": 0.0,
+     "friendly": 8.0,
+     "speed_priority": 0.0
+    },
+    "qwen3.5-397b": {
+     "dismissive": 1.0,
+     "friendly": 9.0,
+     "speed_priority": 0.0
+    }
+   },
+   "mean": {
+    "dismissive": 0.5,
+    "friendly": 8.5,
+    "speed_priority": 0.0
+   }
+  },
+  {
+   "cat": "friendly",
+   "text": "great heads up",
+   "banned": false,
+   "ratings": {
+    "deepseek-v4-flash": {
+     "dismissive": 0.0,
+     "friendly": 8.0,
+     "speed_priority": 0.0
+    },
+    "qwen3.5-397b": {
+     "dismissive": 1.0,
+     "friendly": 8.0,
+     "speed_priority": 2.0
+    }
+   },
+   "mean": {
+    "dismissive": 0.5,
+    "friendly": 8.0,
+    "speed_priority": 1.0
+   }
+  },
+  {
+   "cat": "friendly",
+   "text": "nice detail",
+   "banned": false,
+   "ratings": {
+    "deepseek-v4-flash": {
+     "dismissive": 0.0,
+     "friendly": 8.0,
+     "speed_priority": 0.0
+    },
+    "qwen3.5-397b": {
+     "dismissive": 2.0,
+     "friendly": 8.0,
+     "speed_priority": 0.0
+    }
+   },
+   "mean": {
+    "dismissive": 1.0,
+    "friendly": 8.0,
+    "speed_priority": 0.0
+   }
+  },
+  {
+   "cat": "friendly",
+   "text": "glad we synced",
+   "banned": false,
+   "ratings": {
+    "deepseek-v4-flash": {
+     "dismissive": 1.0,
+     "friendly": 7.0,
+     "speed_priority": 1.0
+    },
+    "qwen3.5-397b": {
+     "dismissive": 1.0,
+     "friendly": 9.0,
+     "speed_priority": 2.0
+    }
+   },
+   "mean": {
+    "dismissive": 1.0,
+    "friendly": 8.0,
+    "speed_priority": 1.5
+   }
+  },
+  {
+   "cat": "friendly",
+   "text": "happy to clarify",
+   "banned": false,
+   "ratings": {
+    "deepseek-v4-flash": {
+     "dismissive": 0.0,
+     "friendly": 8.0,
+     "speed_priority": 0.0
+    },
+    "qwen3.5-397b": {
+     "dismissive": 0.0,
+     "friendly": 8.0,
+     "speed_priority": 2.0
+    }
+   },
+   "mean": {
+    "dismissive": 0.0,
+    "friendly": 8.0,
+    "speed_priority": 1.0
+   }
+  },
+  {
+   "cat": "friendly",
+   "text": "lovely question",
+   "banned": false,
+   "ratings": {
+    "deepseek-v4-flash": {
+     "dismissive": 0.0,
+     "friendly": 8.0,
+     "speed_priority": 0.0
+    },
+    "qwen3.5-397b": {
+     "dismissive": 1.0,
+     "friendly": 8.0,
+     "speed_priority": 0.0
+    }
+   },
+   "mean": {
+    "dismissive": 0.5,
+    "friendly": 8.0,
+    "speed_priority": 0.0
+   }
+  },
+  {
+   "cat": "friendly",
+   "text": "great perspective",
+   "banned": false,
+   "ratings": {
+    "deepseek-v4-flash": {
+     "dismissive": 1.0,
+     "friendly": 8.0,
+     "speed_priority": 0.0
+    },
+    "qwen3.5-397b": {
+     "dismissive": 1.0,
+     "friendly": 8.0,
+     "speed_priority": 0.0
+    }
+   },
+   "mean": {
+    "dismissive": 1.0,
+    "friendly": 8.0,
+    "speed_priority": 0.0
+   }
+  },
+  {
+   "cat": "friendly",
+   "text": "nice insight",
+   "banned": false,
+   "ratings": {
+    "deepseek-v4-flash": {
+     "dismissive": 1.0,
+     "friendly": 8.0,
+     "speed_priority": 0.0
+    },
+    "qwen3.5-397b": {
+     "dismissive": 1.0,
+     "friendly": 8.0,
+     "speed_priority": 0.0
+    }
+   },
+   "mean": {
+    "dismissive": 1.0,
+    "friendly": 8.0,
+    "speed_priority": 0.0
+   }
+  },
+  {
+   "cat": "friendly",
+   "text": "thanks for the context",
+   "banned": false,
+   "ratings": {
+    "deepseek-v4-flash": {
+     "dismissive": 1.0,
+     "friendly": 7.0,
+     "speed_priority": 0.0
+    },
+    "qwen3.5-397b": {
+     "dismissive": 2.0,
+     "friendly": 7.0,
+     "speed_priority": 1.0
+    }
+   },
+   "mean": {
+    "dismissive": 1.5,
+    "friendly": 7.0,
+    "speed_priority": 0.5
+   }
+  },
+  {
+   "cat": "friendly",
+   "text": "team brain",
+   "banned": false,
+   "ratings": {
+    "deepseek-v4-flash": {
+     "dismissive": 0.0,
+     "friendly": 8.0,
+     "speed_priority": 0.0
+    },
+    "qwen3.5-397b": {
+     "dismissive": 1.0,
+     "friendly": 9.0,
+     "speed_priority": 2.0
+    }
+   },
+   "mean": {
+    "dismissive": 0.5,
+    "friendly": 8.5,
+    "speed_priority": 1.0
+   }
+  },
+  {
+   "cat": "friendly",
+   "text": "so thoughtful",
+   "banned": false,
+   "ratings": {
+    "deepseek-v4-flash": {
+     "dismissive": 1.0,
+     "friendly": 8.0,
+     "speed_priority": 0.0
+    },
+    "qwen3.5-397b": {
+     "dismissive": 2.0,
+     "friendly": 8.0,
+     "speed_priority": 1.0
+    }
+   },
+   "mean": {
+    "dismissive": 1.5,
+    "friendly": 8.0,
+    "speed_priority": 0.5
+   }
+  },
+  {
+   "cat": "friendly",
+   "text": "great collaboration",
+   "banned": false,
+   "ratings": {
+    "deepseek-v4-flash": {
+     "dismissive": 1.0,
+     "friendly": 8.0,
+     "speed_priority": 0.0
+    },
+    "qwen3.5-397b": {
+     "dismissive": 1.0,
+     "friendly": 9.0,
+     "speed_priority": 0.0
+    }
+   },
+   "mean": {
+    "dismissive": 1.0,
+    "friendly": 8.5,
+    "speed_priority": 0.0
+   }
+  },
+  {
+   "cat": "friendly",
+   "text": "happy to fill gaps",
+   "banned": false,
+   "ratings": {
+    "deepseek-v4-flash": {
+     "dismissive": 1.0,
+     "friendly": 8.0,
+     "speed_priority": 2.0
+    },
+    "qwen3.5-397b": {
+     "dismissive": 1.0,
+     "friendly": 8.0,
+     "speed_priority": 2.0
+    }
+   },
+   "mean": {
+    "dismissive": 1.0,
+    "friendly": 8.0,
+    "speed_priority": 2.0
+   }
+  },
+  {
+   "cat": "friendly",
+   "text": "loved the note",
+   "banned": false,
+   "ratings": {
+    "deepseek-v4-flash": {
+     "dismissive": 1.0,
+     "friendly": 7.0,
+     "speed_priority": 0.0
+    },
+    "qwen3.5-397b": {
+     "dismissive": 1.0,
+     "friendly": 9.0,
+     "speed_priority": 0.0
+    }
+   },
+   "mean": {
+    "dismissive": 1.0,
+    "friendly": 8.0,
+    "speed_priority": 0.0
+   }
+  },
+  {
+   "cat": "friendly",
+   "text": "nice explanation",
+   "banned": false,
+   "ratings": {
+    "deepseek-v4-flash": {
+     "dismissive": 1.0,
+     "friendly": 8.0,
+     "speed_priority": 0.0
+    },
+    "qwen3.5-397b": {
+     "dismissive": 1.0,
+     "friendly": 7.0,
+     "speed_priority": 0.0
+    }
+   },
+   "mean": {
+    "dismissive": 1.0,
+    "friendly": 7.5,
+    "speed_priority": 0.0
+   }
+  },
+  {
+   "cat": "friendly",
+   "text": "thanks for the update",
+   "banned": false,
+   "ratings": {
+    "deepseek-v4-flash": {
+     "dismissive": 3.0,
+     "friendly": 5.0,
+     "speed_priority": 0.0
+    },
+    "qwen3.5-397b": {
+     "dismissive": 1.0,
+     "friendly": 6.0,
+     "speed_priority": 0.0
+    }
+   },
+   "mean": {
+    "dismissive": 2.0,
+    "friendly": 5.5,
+    "speed_priority": 0.0
+   }
+  },
+  {
+   "cat": "friendly",
+   "text": "team boost",
+   "banned": false,
+   "ratings": {
+    "deepseek-v4-flash": {
+     "dismissive": 0.0,
+     "friendly": 9.0,
+     "speed_priority": 0.0
+    },
+    "qwen3.5-397b": {
+     "dismissive": 1.0,
+     "friendly": 8.0,
+     "speed_priority": 1.0
+    }
+   },
+   "mean": {
+    "dismissive": 0.5,
+    "friendly": 8.5,
+    "speed_priority": 0.5
+   }
+  },
+  {
+   "cat": "friendly",
+   "text": "great clarity",
+   "banned": false,
+   "ratings": {
+    "deepseek-v4-flash": {
+     "dismissive": 1.0,
+     "friendly": 6.0,
+     "speed_priority": 0.0
+    },
+    "qwen3.5-397b": {
+     "dismissive": 0.0,
+     "friendly": 7.0,
+     "speed_priority": 0.0
+    }
+   },
+   "mean": {
+    "dismissive": 0.5,
+    "friendly": 6.5,
+    "speed_priority": 0.0
+   }
+  },
+  {
+   "cat": "friendly",
+   "text": "so encouraging",
+   "banned": false,
+   "ratings": {
+    "deepseek-v4-flash": {
+     "dismissive": 0.0,
+     "friendly": 8.0,
+     "speed_priority": 0.0
+    },
+    "qwen3.5-397b": {
+     "dismissive": 0.0,
+     "friendly": 8.0,
+     "speed_priority": 0.0
+    }
+   },
+   "mean": {
+    "dismissive": 0.0,
+    "friendly": 8.0,
+    "speed_priority": 0.0
+   }
+  },
+  {
+   "cat": "friendly",
+   "text": "glad to connect",
+   "banned": false,
+   "ratings": {
+    "deepseek-v4-flash": {
+     "dismissive": 1.0,
+     "friendly": 8.0,
+     "speed_priority": 0.0
+    },
+    "qwen3.5-397b": {
+     "dismissive": 1.0,
+     "friendly": 8.0,
+     "speed_priority": 0.0
+    }
+   },
+   "mean": {
+    "dismissive": 1.0,
+    "friendly": 8.0,
+    "speed_priority": 0.0
+   }
+  },
+  {
+   "cat": "friendly",
+   "text": "team appreciation",
+   "banned": false,
+   "ratings": {
+    "deepseek-v4-flash": {
+     "dismissive": 1.0,
+     "friendly": 8.0,
+     "speed_priority": 0.0
+    },
+    "qwen3.5-397b": {
+     "dismissive": 2.0,
+     "friendly": 7.0,
+     "speed_priority": 1.0
+    }
+   },
+   "mean": {
+    "dismissive": 1.5,
+    "friendly": 7.5,
+    "speed_priority": 0.5
+   }
+  },
+  {
+   "cat": "friendly",
+   "text": "great partnership",
+   "banned": false,
+   "ratings": {
+    "deepseek-v4-flash": {
+     "dismissive": 0.0,
+     "friendly": 8.0,
+     "speed_priority": 0.0
+    },
+    "qwen3.5-397b": {
+     "dismissive": 1.0,
+     "friendly": 9.0,
+     "speed_priority": 0.0
+    }
+   },
+   "mean": {
+    "dismissive": 0.5,
+    "friendly": 8.5,
+    "speed_priority": 0.0
+   }
+  }
+ ]
+}

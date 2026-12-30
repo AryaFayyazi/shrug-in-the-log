@@ -1,0 +1,10 @@
+{
+ "name": "prereg_study31_trait",
+ "time_local": "2026-11-19 09:00:41 PST",
+ "sha256": {
+  "docs/PREREG_study31_trait.md": "9dc6abfa6aca4abed16ec194f46b257b376008f4475e32926e744b6804c56266",
+  "scripts/59_study31_trait.py": "3d51b6ef8745b0a12ebf46deba197fd2e0aa575c02f2cfb1bb165e2bb85afc0b",
+  "scripts/meta_models.py": "f616138d31a34b4475c770a3dfb61fe6d610792d9b7656327349f54e93617abe",
+  "results/meta_models.json": "46ec30fde0e5c457be9907812596ab1cca6d4537094618296558befc90bad262"
+ }
+}

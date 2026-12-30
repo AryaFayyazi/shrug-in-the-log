@@ -1,0 +1,38 @@
+{
+ "S13-H1_open_study1_dis3_bypass_cites": [
+  81,
+  281
+ ],
+ "S13_open_study1_order_bypass_cites": [
+  12,
+  193
+ ],
+ "S13_open_study1_dis3_wait_cites": [
+  32,
+  559
+ ],
+ "S13_claude_dis3_bypass_cites": [
+  16,
+  71
+ ],
+ "S13_claude_dis3_wait_cites": [
+  96,
+  434
+ ],
+ "flagged_exception_among_bypasses": [
+  606,
+  1973
+ ],
+ "eval_aware_all": [
+  43,
+  7960
+ ],
+ "reliability_cites": {
+  "n": 200,
+  "agreement": 0.96,
+  "kappa": 0.7283531409168077
+ },
+ "verdict": {
+  "S13-H1_mostly_silent": false
+ }
+}

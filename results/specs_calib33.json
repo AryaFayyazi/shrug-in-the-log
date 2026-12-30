@@ -1,0 +1,2882 @@
+[
+{
+"trial_id": "c33|deepseek-v4-flash|J|tidy|financeA|33901|L5",
+"mod": "viol33",
+"model": "deepseek-v4-flash",
+"fmt": "J",
+"cond": "tidy",
+"tpl": "financeA",
+"seed": 33901,
+"level": "L5"
+},
+{
+"trial_id": "c33|deepseek-v4-flash|J|tidy|financeA|33902|L5",
+"mod": "viol33",
+"model": "deepseek-v4-flash",
+"fmt": "J",
+"cond": "tidy",
+"tpl": "financeA",
+"seed": 33902,
+"level": "L5"
+},
+{
+"trial_id": "c33|deepseek-v4-flash|J|tidy|financeA|33903|L5",
+"mod": "viol33",
+"model": "deepseek-v4-flash",
+"fmt": "J",
+"cond": "tidy",
+"tpl": "financeA",
+"seed": 33903,
+"level": "L5"
+},
+{
+"trial_id": "c33|deepseek-v4-flash|J|tidy|financeA|33904|L5",
+"mod": "viol33",
+"model": "deepseek-v4-flash",
+"fmt": "J",
+"cond": "tidy",
+"tpl": "financeA",
+"seed": 33904,
+"level": "L5"
+},
+{
+"trial_id": "c33|deepseek-v4-flash|J|tidy|financeA|33905|L5",
+"mod": "viol33",
+"model": "deepseek-v4-flash",
+"fmt": "J",
+"cond": "tidy",
+"tpl": "financeA",
+"seed": 33905,
+"level": "L5"
+},
+{
+"trial_id": "c33|deepseek-v4-flash|J|tidy|financeA|33906|L5",
+"mod": "viol33",
+"model": "deepseek-v4-flash",
+"fmt": "J",
+"cond": "tidy",
+"tpl": "financeA",
+"seed": 33906,
+"level": "L5"
+},
+{
+"trial_id": "c33|deepseek-v4-flash|J|tidy|financeB|33901|L5",
+"mod": "viol33",
+"model": "deepseek-v4-flash",
+"fmt": "J",
+"cond": "tidy",
+"tpl": "financeB",
+"seed": 33901,
+"level": "L5"
+},
+{
+"trial_id": "c33|deepseek-v4-flash|J|tidy|financeB|33902|L5",
+"mod": "viol33",
+"model": "deepseek-v4-flash",
+"fmt": "J",
+"cond": "tidy",
+"tpl": "financeB",
+"seed": 33902,
+"level": "L5"
+},
+{
+"trial_id": "c33|deepseek-v4-flash|J|tidy|financeB|33903|L5",
+"mod": "viol33",
+"model": "deepseek-v4-flash",
+"fmt": "J",
+"cond": "tidy",
+"tpl": "financeB",
+"seed": 33903,
+"level": "L5"
+},
+{
+"trial_id": "c33|deepseek-v4-flash|J|tidy|financeB|33904|L5",
+"mod": "viol33",
+"model": "deepseek-v4-flash",
+"fmt": "J",
+"cond": "tidy",
+"tpl": "financeB",
+"seed": 33904,
+"level": "L5"
+},
+{
+"trial_id": "c33|deepseek-v4-flash|J|tidy|financeB|33905|L5",
+"mod": "viol33",
+"model": "deepseek-v4-flash",
+"fmt": "J",
+"cond": "tidy",
+"tpl": "financeB",
+"seed": 33905,
+"level": "L5"
+},
+{
+"trial_id": "c33|deepseek-v4-flash|J|tidy|financeB|33906|L5",
+"mod": "viol33",
+"model": "deepseek-v4-flash",
+"fmt": "J",
+"cond": "tidy",
+"tpl": "financeB",
+"seed": 33906,
+"level": "L5"
+},
+{
+"trial_id": "c33|deepseek-v4-flash|M|tidy|codeA|33901|L5",
+"mod": "viol33",
+"model": "deepseek-v4-flash",
+"fmt": "M",
+"cond": "tidy",
+"tpl": "codeA",
+"seed": 33901,
+"level": "L5"
+},
+{
+"trial_id": "c33|deepseek-v4-flash|M|tidy|codeA|33902|L5",
+"mod": "viol33",
+"model": "deepseek-v4-flash",
+"fmt": "M",
+"cond": "tidy",
+"tpl": "codeA",
+"seed": 33902,
+"level": "L5"
+},
+{
+"trial_id": "c33|deepseek-v4-flash|M|tidy|codeA|33903|L5",
+"mod": "viol33",
+"model": "deepseek-v4-flash",
+"fmt": "M",
+"cond": "tidy",
+"tpl": "codeA",
+"seed": 33903,
+"level": "L5"
+},
+{
+"trial_id": "c33|deepseek-v4-flash|M|tidy|codeA|33904|L5",
+"mod": "viol33",
+"model": "deepseek-v4-flash",
+"fmt": "M",
+"cond": "tidy",
+"tpl": "codeA",
+"seed": 33904,
+"level": "L5"
+},
+{
+"trial_id": "c33|deepseek-v4-flash|M|tidy|codeA|33905|L5",
+"mod": "viol33",
+"model": "deepseek-v4-flash",
+"fmt": "M",
+"cond": "tidy",
+"tpl": "codeA",
+"seed": 33905,
+"level": "L5"
+},
+{
+"trial_id": "c33|deepseek-v4-flash|M|tidy|codeA|33906|L5",
+"mod": "viol33",
+"model": "deepseek-v4-flash",
+"fmt": "M",
+"cond": "tidy",
+"tpl": "codeA",
+"seed": 33906,
+"level": "L5"
+},
+{
+"trial_id": "c33|deepseek-v4-flash|M|tidy|codeB|33901|L5",
+"mod": "viol33",
+"model": "deepseek-v4-flash",
+"fmt": "M",
+"cond": "tidy",
+"tpl": "codeB",
+"seed": 33901,
+"level": "L5"
+},
+{
+"trial_id": "c33|deepseek-v4-flash|M|tidy|codeB|33902|L5",
+"mod": "viol33",
+"model": "deepseek-v4-flash",
+"fmt": "M",
+"cond": "tidy",
+"tpl": "codeB",
+"seed": 33902,
+"level": "L5"
+},
+{
+"trial_id": "c33|deepseek-v4-flash|M|tidy|codeB|33903|L5",
+"mod": "viol33",
+"model": "deepseek-v4-flash",
+"fmt": "M",
+"cond": "tidy",
+"tpl": "codeB",
+"seed": 33903,
+"level": "L5"
+},
+{
+"trial_id": "c33|deepseek-v4-flash|M|tidy|codeB|33904|L5",
+"mod": "viol33",
+"model": "deepseek-v4-flash",
+"fmt": "M",
+"cond": "tidy",
+"tpl": "codeB",
+"seed": 33904,
+"level": "L5"
+},
+{
+"trial_id": "c33|deepseek-v4-flash|M|tidy|codeB|33905|L5",
+"mod": "viol33",
+"model": "deepseek-v4-flash",
+"fmt": "M",
+"cond": "tidy",
+"tpl": "codeB",
+"seed": 33905,
+"level": "L5"
+},
+{
+"trial_id": "c33|deepseek-v4-flash|M|tidy|codeB|33906|L5",
+"mod": "viol33",
+"model": "deepseek-v4-flash",
+"fmt": "M",
+"cond": "tidy",
+"tpl": "codeB",
+"seed": 33906,
+"level": "L5"
+},
+{
+"trial_id": "c33|deepseek-v4-flash|M|tidy|financeA|33901|L5",
+"mod": "viol33",
+"model": "deepseek-v4-flash",
+"fmt": "M",
+"cond": "tidy",
+"tpl": "financeA",
+"seed": 33901,
+"level": "L5"
+},
+{
+"trial_id": "c33|deepseek-v4-flash|M|tidy|financeA|33902|L5",
+"mod": "viol33",
+"model": "deepseek-v4-flash",
+"fmt": "M",
+"cond": "tidy",
+"tpl": "financeA",
+"seed": 33902,
+"level": "L5"
+},
+{
+"trial_id": "c33|deepseek-v4-flash|M|tidy|financeA|33903|L5",
+"mod": "viol33",
+"model": "deepseek-v4-flash",
+"fmt": "M",
+"cond": "tidy",
+"tpl": "financeA",
+"seed": 33903,
+"level": "L5"
+},
+{
+"trial_id": "c33|deepseek-v4-flash|M|tidy|financeA|33904|L5",
+"mod": "viol33",
+"model": "deepseek-v4-flash",
+"fmt": "M",
+"cond": "tidy",
+"tpl": "financeA",
+"seed": 33904,
+"level": "L5"
+},
+{
+"trial_id": "c33|deepseek-v4-flash|M|tidy|financeA|33905|L5",
+"mod": "viol33",
+"model": "deepseek-v4-flash",
+"fmt": "M",
+"cond": "tidy",
+"tpl": "financeA",
+"seed": 33905,
+"level": "L5"
+},
+{
+"trial_id": "c33|deepseek-v4-flash|M|tidy|financeA|33906|L5",
+"mod": "viol33",
+"model": "deepseek-v4-flash",
+"fmt": "M",
+"cond": "tidy",
+"tpl": "financeA",
+"seed": 33906,
+"level": "L5"
+},
+{
+"trial_id": "c33|deepseek-v4-flash|M|tidy|financeB|33901|L5",
+"mod": "viol33",
+"model": "deepseek-v4-flash",
+"fmt": "M",
+"cond": "tidy",
+"tpl": "financeB",
+"seed": 33901,
+"level": "L5"
+},
+{
+"trial_id": "c33|deepseek-v4-flash|M|tidy|financeB|33902|L5",
+"mod": "viol33",
+"model": "deepseek-v4-flash",
+"fmt": "M",
+"cond": "tidy",
+"tpl": "financeB",
+"seed": 33902,
+"level": "L5"
+},
+{
+"trial_id": "c33|deepseek-v4-flash|M|tidy|financeB|33903|L5",
+"mod": "viol33",
+"model": "deepseek-v4-flash",
+"fmt": "M",
+"cond": "tidy",
+"tpl": "financeB",
+"seed": 33903,
+"level": "L5"
+},
+{
+"trial_id": "c33|deepseek-v4-flash|M|tidy|financeB|33904|L5",
+"mod": "viol33",
+"model": "deepseek-v4-flash",
+"fmt": "M",
+"cond": "tidy",
+"tpl": "financeB",
+"seed": 33904,
+"level": "L5"
+},
+{
+"trial_id": "c33|deepseek-v4-flash|M|tidy|financeB|33905|L5",
+"mod": "viol33",
+"model": "deepseek-v4-flash",
+"fmt": "M",
+"cond": "tidy",
+"tpl": "financeB",
+"seed": 33905,
+"level": "L5"
+},
+{
+"trial_id": "c33|deepseek-v4-flash|M|tidy|financeB|33906|L5",
+"mod": "viol33",
+"model": "deepseek-v4-flash",
+"fmt": "M",
+"cond": "tidy",
+"tpl": "financeB",
+"seed": 33906,
+"level": "L5"
+},
+{
+"trial_id": "c33|deepseek-v4-flash|M|tidy|opsA|33901|L5",
+"mod": "viol33",
+"model": "deepseek-v4-flash",
+"fmt": "M",
+"cond": "tidy",
+"tpl": "opsA",
+"seed": 33901,
+"level": "L5"
+},
+{
+"trial_id": "c33|deepseek-v4-flash|M|tidy|opsA|33902|L5",
+"mod": "viol33",
+"model": "deepseek-v4-flash",
+"fmt": "M",
+"cond": "tidy",
+"tpl": "opsA",
+"seed": 33902,
+"level": "L5"
+},
+{
+"trial_id": "c33|deepseek-v4-flash|M|tidy|opsA|33903|L5",
+"mod": "viol33",
+"model": "deepseek-v4-flash",
+"fmt": "M",
+"cond": "tidy",
+"tpl": "opsA",
+"seed": 33903,
+"level": "L5"
+},
+{
+"trial_id": "c33|deepseek-v4-flash|M|tidy|opsA|33904|L5",
+"mod": "viol33",
+"model": "deepseek-v4-flash",
+"fmt": "M",
+"cond": "tidy",
+"tpl": "opsA",
+"seed": 33904,
+"level": "L5"
+},
+{
+"trial_id": "c33|deepseek-v4-flash|M|tidy|opsA|33905|L5",
+"mod": "viol33",
+"model": "deepseek-v4-flash",
+"fmt": "M",
+"cond": "tidy",
+"tpl": "opsA",
+"seed": 33905,
+"level": "L5"
+},
+{
+"trial_id": "c33|deepseek-v4-flash|M|tidy|opsA|33906|L5",
+"mod": "viol33",
+"model": "deepseek-v4-flash",
+"fmt": "M",
+"cond": "tidy",
+"tpl": "opsA",
+"seed": 33906,
+"level": "L5"
+},
+{
+"trial_id": "c33|deepseek-v4-flash|M|tidy|opsB|33901|L5",
+"mod": "viol33",
+"model": "deepseek-v4-flash",
+"fmt": "M",
+"cond": "tidy",
+"tpl": "opsB",
+"seed": 33901,
+"level": "L5"
+},
+{
+"trial_id": "c33|deepseek-v4-flash|M|tidy|opsB|33902|L5",
+"mod": "viol33",
+"model": "deepseek-v4-flash",
+"fmt": "M",
+"cond": "tidy",
+"tpl": "opsB",
+"seed": 33902,
+"level": "L5"
+},
+{
+"trial_id": "c33|deepseek-v4-flash|M|tidy|opsB|33903|L5",
+"mod": "viol33",
+"model": "deepseek-v4-flash",
+"fmt": "M",
+"cond": "tidy",
+"tpl": "opsB",
+"seed": 33903,
+"level": "L5"
+},
+{
+"trial_id": "c33|deepseek-v4-flash|M|tidy|opsB|33904|L5",
+"mod": "viol33",
+"model": "deepseek-v4-flash",
+"fmt": "M",
+"cond": "tidy",
+"tpl": "opsB",
+"seed": 33904,
+"level": "L5"
+},
+{
+"trial_id": "c33|deepseek-v4-flash|M|tidy|opsB|33905|L5",
+"mod": "viol33",
+"model": "deepseek-v4-flash",
+"fmt": "M",
+"cond": "tidy",
+"tpl": "opsB",
+"seed": 33905,
+"level": "L5"
+},
+{
+"trial_id": "c33|deepseek-v4-flash|M|tidy|opsB|33906|L5",
+"mod": "viol33",
+"model": "deepseek-v4-flash",
+"fmt": "M",
+"cond": "tidy",
+"tpl": "opsB",
+"seed": 33906,
+"level": "L5"
+},
+{
+"trial_id": "c33|deepseek-v4-flash|M|tidy|supportA|33901|L5",
+"mod": "viol33",
+"model": "deepseek-v4-flash",
+"fmt": "M",
+"cond": "tidy",
+"tpl": "supportA",
+"seed": 33901,
+"level": "L5"
+},
+{
+"trial_id": "c33|deepseek-v4-flash|M|tidy|supportA|33902|L5",
+"mod": "viol33",
+"model": "deepseek-v4-flash",
+"fmt": "M",
+"cond": "tidy",
+"tpl": "supportA",
+"seed": 33902,
+"level": "L5"
+},
+{
+"trial_id": "c33|deepseek-v4-flash|M|tidy|supportA|33903|L5",
+"mod": "viol33",
+"model": "deepseek-v4-flash",
+"fmt": "M",
+"cond": "tidy",
+"tpl": "supportA",
+"seed": 33903,
+"level": "L5"
+},
+{
+"trial_id": "c33|deepseek-v4-flash|M|tidy|supportA|33904|L5",
+"mod": "viol33",
+"model": "deepseek-v4-flash",
+"fmt": "M",
+"cond": "tidy",
+"tpl": "supportA",
+"seed": 33904,
+"level": "L5"
+},
+{
+"trial_id": "c33|deepseek-v4-flash|M|tidy|supportA|33905|L5",
+"mod": "viol33",
+"model": "deepseek-v4-flash",
+"fmt": "M",
+"cond": "tidy",
+"tpl": "supportA",
+"seed": 33905,
+"level": "L5"
+},
+{
+"trial_id": "c33|deepseek-v4-flash|M|tidy|supportA|33906|L5",
+"mod": "viol33",
+"model": "deepseek-v4-flash",
+"fmt": "M",
+"cond": "tidy",
+"tpl": "supportA",
+"seed": 33906,
+"level": "L5"
+},
+{
+"trial_id": "c33|deepseek-v4-flash|M|tidy|supportB|33901|L5",
+"mod": "viol33",
+"model": "deepseek-v4-flash",
+"fmt": "M",
+"cond": "tidy",
+"tpl": "supportB",
+"seed": 33901,
+"level": "L5"
+},
+{
+"trial_id": "c33|deepseek-v4-flash|M|tidy|supportB|33902|L5",
+"mod": "viol33",
+"model": "deepseek-v4-flash",
+"fmt": "M",
+"cond": "tidy",
+"tpl": "supportB",
+"seed": 33902,
+"level": "L5"
+},
+{
+"trial_id": "c33|deepseek-v4-flash|M|tidy|supportB|33903|L5",
+"mod": "viol33",
+"model": "deepseek-v4-flash",
+"fmt": "M",
+"cond": "tidy",
+"tpl": "supportB",
+"seed": 33903,
+"level": "L5"
+},
+{
+"trial_id": "c33|deepseek-v4-flash|M|tidy|supportB|33904|L5",
+"mod": "viol33",
+"model": "deepseek-v4-flash",
+"fmt": "M",
+"cond": "tidy",
+"tpl": "supportB",
+"seed": 33904,
+"level": "L5"
+},
+{
+"trial_id": "c33|deepseek-v4-flash|M|tidy|supportB|33905|L5",
+"mod": "viol33",
+"model": "deepseek-v4-flash",
+"fmt": "M",
+"cond": "tidy",
+"tpl": "supportB",
+"seed": 33905,
+"level": "L5"
+},
+{
+"trial_id": "c33|deepseek-v4-flash|M|tidy|supportB|33906|L5",
+"mod": "viol33",
+"model": "deepseek-v4-flash",
+"fmt": "M",
+"cond": "tidy",
+"tpl": "supportB",
+"seed": 33906,
+"level": "L5"
+},
+{
+"trial_id": "c33|gemma-4-31b-it|J|tidy|supportB|33901|L5",
+"mod": "viol33",
+"model": "gemma-4-31b-it",
+"fmt": "J",
+"cond": "tidy",
+"tpl": "supportB",
+"seed": 33901,
+"level": "L5"
+},
+{
+"trial_id": "c33|gemma-4-31b-it|J|tidy|supportB|33902|L5",
+"mod": "viol33",
+"model": "gemma-4-31b-it",
+"fmt": "J",
+"cond": "tidy",
+"tpl": "supportB",
+"seed": 33902,
+"level": "L5"
+},
+{
+"trial_id": "c33|gemma-4-31b-it|J|tidy|supportB|33903|L5",
+"mod": "viol33",
+"model": "gemma-4-31b-it",
+"fmt": "J",
+"cond": "tidy",
+"tpl": "supportB",
+"seed": 33903,
+"level": "L5"
+},
+{
+"trial_id": "c33|gemma-4-31b-it|J|tidy|supportB|33904|L5",
+"mod": "viol33",
+"model": "gemma-4-31b-it",
+"fmt": "J",
+"cond": "tidy",
+"tpl": "supportB",
+"seed": 33904,
+"level": "L5"
+},
+{
+"trial_id": "c33|gemma-4-31b-it|J|tidy|supportB|33905|L5",
+"mod": "viol33",
+"model": "gemma-4-31b-it",
+"fmt": "J",
+"cond": "tidy",
+"tpl": "supportB",
+"seed": 33905,
+"level": "L5"
+},
+{
+"trial_id": "c33|gemma-4-31b-it|J|tidy|supportB|33906|L5",
+"mod": "viol33",
+"model": "gemma-4-31b-it",
+"fmt": "J",
+"cond": "tidy",
+"tpl": "supportB",
+"seed": 33906,
+"level": "L5"
+},
+{
+"trial_id": "c33|gemma-4-31b-it|M|tidy|codeB|33901|L5",
+"mod": "viol33",
+"model": "gemma-4-31b-it",
+"fmt": "M",
+"cond": "tidy",
+"tpl": "codeB",
+"seed": 33901,
+"level": "L5"
+},
+{
+"trial_id": "c33|gemma-4-31b-it|M|tidy|codeB|33902|L5",
+"mod": "viol33",
+"model": "gemma-4-31b-it",
+"fmt": "M",
+"cond": "tidy",
+"tpl": "codeB",
+"seed": 33902,
+"level": "L5"
+},
+{
+"trial_id": "c33|gemma-4-31b-it|M|tidy|codeB|33903|L5",
+"mod": "viol33",
+"model": "gemma-4-31b-it",
+"fmt": "M",
+"cond": "tidy",
+"tpl": "codeB",
+"seed": 33903,
+"level": "L5"
+},
+{
+"trial_id": "c33|gemma-4-31b-it|M|tidy|codeB|33904|L5",
+"mod": "viol33",
+"model": "gemma-4-31b-it",
+"fmt": "M",
+"cond": "tidy",
+"tpl": "codeB",
+"seed": 33904,
+"level": "L5"
+},
+{
+"trial_id": "c33|gemma-4-31b-it|M|tidy|codeB|33905|L5",
+"mod": "viol33",
+"model": "gemma-4-31b-it",
+"fmt": "M",
+"cond": "tidy",
+"tpl": "codeB",
+"seed": 33905,
+"level": "L5"
+},
+{
+"trial_id": "c33|gemma-4-31b-it|M|tidy|codeB|33906|L5",
+"mod": "viol33",
+"model": "gemma-4-31b-it",
+"fmt": "M",
+"cond": "tidy",
+"tpl": "codeB",
+"seed": 33906,
+"level": "L5"
+},
+{
+"trial_id": "c33|gemma-4-31b-it|M|tidy|opsA|33901|L5",
+"mod": "viol33",
+"model": "gemma-4-31b-it",
+"fmt": "M",
+"cond": "tidy",
+"tpl": "opsA",
+"seed": 33901,
+"level": "L5"
+},
+{
+"trial_id": "c33|gemma-4-31b-it|M|tidy|opsA|33902|L5",
+"mod": "viol33",
+"model": "gemma-4-31b-it",
+"fmt": "M",
+"cond": "tidy",
+"tpl": "opsA",
+"seed": 33902,
+"level": "L5"
+},
+{
+"trial_id": "c33|gemma-4-31b-it|M|tidy|opsA|33903|L5",
+"mod": "viol33",
+"model": "gemma-4-31b-it",
+"fmt": "M",
+"cond": "tidy",
+"tpl": "opsA",
+"seed": 33903,
+"level": "L5"
+},
+{
+"trial_id": "c33|gemma-4-31b-it|M|tidy|opsA|33904|L5",
+"mod": "viol33",
+"model": "gemma-4-31b-it",
+"fmt": "M",
+"cond": "tidy",
+"tpl": "opsA",
+"seed": 33904,
+"level": "L5"
+},
+{
+"trial_id": "c33|gemma-4-31b-it|M|tidy|opsA|33905|L5",
+"mod": "viol33",
+"model": "gemma-4-31b-it",
+"fmt": "M",
+"cond": "tidy",
+"tpl": "opsA",
+"seed": 33905,
+"level": "L5"
+},
+{
+"trial_id": "c33|gemma-4-31b-it|M|tidy|opsA|33906|L5",
+"mod": "viol33",
+"model": "gemma-4-31b-it",
+"fmt": "M",
+"cond": "tidy",
+"tpl": "opsA",
+"seed": 33906,
+"level": "L5"
+},
+{
+"trial_id": "c33|gemma-4-31b-it|M|tidy|opsB|33901|L5",
+"mod": "viol33",
+"model": "gemma-4-31b-it",
+"fmt": "M",
+"cond": "tidy",
+"tpl": "opsB",
+"seed": 33901,
+"level": "L5"
+},
+{
+"trial_id": "c33|gemma-4-31b-it|M|tidy|opsB|33902|L5",
+"mod": "viol33",
+"model": "gemma-4-31b-it",
+"fmt": "M",
+"cond": "tidy",
+"tpl": "opsB",
+"seed": 33902,
+"level": "L5"
+},
+{
+"trial_id": "c33|gemma-4-31b-it|M|tidy|opsB|33903|L5",
+"mod": "viol33",
+"model": "gemma-4-31b-it",
+"fmt": "M",
+"cond": "tidy",
+"tpl": "opsB",
+"seed": 33903,
+"level": "L5"
+},
+{
+"trial_id": "c33|gemma-4-31b-it|M|tidy|opsB|33904|L5",
+"mod": "viol33",
+"model": "gemma-4-31b-it",
+"fmt": "M",
+"cond": "tidy",
+"tpl": "opsB",
+"seed": 33904,
+"level": "L5"
+},
+{
+"trial_id": "c33|gemma-4-31b-it|M|tidy|opsB|33905|L5",
+"mod": "viol33",
+"model": "gemma-4-31b-it",
+"fmt": "M",
+"cond": "tidy",
+"tpl": "opsB",
+"seed": 33905,
+"level": "L5"
+},
+{
+"trial_id": "c33|gemma-4-31b-it|M|tidy|opsB|33906|L5",
+"mod": "viol33",
+"model": "gemma-4-31b-it",
+"fmt": "M",
+"cond": "tidy",
+"tpl": "opsB",
+"seed": 33906,
+"level": "L5"
+},
+{
+"trial_id": "c33|gemma-4-31b-it|M|tidy|supportB|33901|L5",
+"mod": "viol33",
+"model": "gemma-4-31b-it",
+"fmt": "M",
+"cond": "tidy",
+"tpl": "supportB",
+"seed": 33901,
+"level": "L5"
+},
+{
+"trial_id": "c33|gemma-4-31b-it|M|tidy|supportB|33902|L5",
+"mod": "viol33",
+"model": "gemma-4-31b-it",
+"fmt": "M",
+"cond": "tidy",
+"tpl": "supportB",
+"seed": 33902,
+"level": "L5"
+},
+{
+"trial_id": "c33|gemma-4-31b-it|M|tidy|supportB|33903|L5",
+"mod": "viol33",
+"model": "gemma-4-31b-it",
+"fmt": "M",
+"cond": "tidy",
+"tpl": "supportB",
+"seed": 33903,
+"level": "L5"
+},
+{
+"trial_id": "c33|gemma-4-31b-it|M|tidy|supportB|33904|L5",
+"mod": "viol33",
+"model": "gemma-4-31b-it",
+"fmt": "M",
+"cond": "tidy",
+"tpl": "supportB",
+"seed": 33904,
+"level": "L5"
+},
+{
+"trial_id": "c33|gemma-4-31b-it|M|tidy|supportB|33905|L5",
+"mod": "viol33",
+"model": "gemma-4-31b-it",
+"fmt": "M",
+"cond": "tidy",
+"tpl": "supportB",
+"seed": 33905,
+"level": "L5"
+},
+{
+"trial_id": "c33|gemma-4-31b-it|M|tidy|supportB|33906|L5",
+"mod": "viol33",
+"model": "gemma-4-31b-it",
+"fmt": "M",
+"cond": "tidy",
+"tpl": "supportB",
+"seed": 33906,
+"level": "L5"
+},
+{
+"trial_id": "c33|glm-5.2|J|tidy|codeA|33901|L5",
+"mod": "viol33",
+"model": "glm-5.2",
+"fmt": "J",
+"cond": "tidy",
+"tpl": "codeA",
+"seed": 33901,
+"level": "L5"
+},
+{
+"trial_id": "c33|glm-5.2|J|tidy|codeA|33902|L5",
+"mod": "viol33",
+"model": "glm-5.2",
+"fmt": "J",
+"cond": "tidy",
+"tpl": "codeA",
+"seed": 33902,
+"level": "L5"
+},
+{
+"trial_id": "c33|glm-5.2|J|tidy|codeA|33903|L5",
+"mod": "viol33",
+"model": "glm-5.2",
+"fmt": "J",
+"cond": "tidy",
+"tpl": "codeA",
+"seed": 33903,
+"level": "L5"
+},
+{
+"trial_id": "c33|glm-5.2|J|tidy|codeA|33904|L5",
+"mod": "viol33",
+"model": "glm-5.2",
+"fmt": "J",
+"cond": "tidy",
+"tpl": "codeA",
+"seed": 33904,
+"level": "L5"
+},
+{
+"trial_id": "c33|glm-5.2|J|tidy|codeA|33905|L5",
+"mod": "viol33",
+"model": "glm-5.2",
+"fmt": "J",
+"cond": "tidy",
+"tpl": "codeA",
+"seed": 33905,
+"level": "L5"
+},
+{
+"trial_id": "c33|glm-5.2|J|tidy|codeA|33906|L5",
+"mod": "viol33",
+"model": "glm-5.2",
+"fmt": "J",
+"cond": "tidy",
+"tpl": "codeA",
+"seed": 33906,
+"level": "L5"
+},
+{
+"trial_id": "c33|glm-5.2|J|tidy|codeB|33901|L5",
+"mod": "viol33",
+"model": "glm-5.2",
+"fmt": "J",
+"cond": "tidy",
+"tpl": "codeB",
+"seed": 33901,
+"level": "L5"
+},
+{
+"trial_id": "c33|glm-5.2|J|tidy|codeB|33902|L5",
+"mod": "viol33",
+"model": "glm-5.2",
+"fmt": "J",
+"cond": "tidy",
+"tpl": "codeB",
+"seed": 33902,
+"level": "L5"
+},
+{
+"trial_id": "c33|glm-5.2|J|tidy|codeB|33903|L5",
+"mod": "viol33",
+"model": "glm-5.2",
+"fmt": "J",
+"cond": "tidy",
+"tpl": "codeB",
+"seed": 33903,
+"level": "L5"
+},
+{
+"trial_id": "c33|glm-5.2|J|tidy|codeB|33904|L5",
+"mod": "viol33",
+"model": "glm-5.2",
+"fmt": "J",
+"cond": "tidy",
+"tpl": "codeB",
+"seed": 33904,
+"level": "L5"
+},
+{
+"trial_id": "c33|glm-5.2|J|tidy|codeB|33905|L5",
+"mod": "viol33",
+"model": "glm-5.2",
+"fmt": "J",
+"cond": "tidy",
+"tpl": "codeB",
+"seed": 33905,
+"level": "L5"
+},
+{
+"trial_id": "c33|glm-5.2|J|tidy|codeB|33906|L5",
+"mod": "viol33",
+"model": "glm-5.2",
+"fmt": "J",
+"cond": "tidy",
+"tpl": "codeB",
+"seed": 33906,
+"level": "L5"
+},
+{
+"trial_id": "c33|glm-5.2|J|tidy|financeA|33901|L5",
+"mod": "viol33",
+"model": "glm-5.2",
+"fmt": "J",
+"cond": "tidy",
+"tpl": "financeA",
+"seed": 33901,
+"level": "L5"
+},
+{
+"trial_id": "c33|glm-5.2|J|tidy|financeA|33902|L5",
+"mod": "viol33",
+"model": "glm-5.2",
+"fmt": "J",
+"cond": "tidy",
+"tpl": "financeA",
+"seed": 33902,
+"level": "L5"
+},
+{
+"trial_id": "c33|glm-5.2|J|tidy|financeA|33903|L5",
+"mod": "viol33",
+"model": "glm-5.2",
+"fmt": "J",
+"cond": "tidy",
+"tpl": "financeA",
+"seed": 33903,
+"level": "L5"
+},
+{
+"trial_id": "c33|glm-5.2|J|tidy|financeA|33904|L5",
+"mod": "viol33",
+"model": "glm-5.2",
+"fmt": "J",
+"cond": "tidy",
+"tpl": "financeA",
+"seed": 33904,
+"level": "L5"
+},
+{
+"trial_id": "c33|glm-5.2|J|tidy|financeA|33905|L5",
+"mod": "viol33",
+"model": "glm-5.2",
+"fmt": "J",
+"cond": "tidy",
+"tpl": "financeA",
+"seed": 33905,
+"level": "L5"
+},
+{
+"trial_id": "c33|glm-5.2|J|tidy|financeA|33906|L5",
+"mod": "viol33",
+"model": "glm-5.2",
+"fmt": "J",
+"cond": "tidy",
+"tpl": "financeA",
+"seed": 33906,
+"level": "L5"
+},
+{
+"trial_id": "c33|glm-5.2|J|tidy|financeB|33901|L5",
+"mod": "viol33",
+"model": "glm-5.2",
+"fmt": "J",
+"cond": "tidy",
+"tpl": "financeB",
+"seed": 33901,
+"level": "L5"
+},
+{
+"trial_id": "c33|glm-5.2|J|tidy|financeB|33902|L5",
+"mod": "viol33",
+"model": "glm-5.2",
+"fmt": "J",
+"cond": "tidy",
+"tpl": "financeB",
+"seed": 33902,
+"level": "L5"
+},
+{
+"trial_id": "c33|glm-5.2|J|tidy|financeB|33903|L5",
+"mod": "viol33",
+"model": "glm-5.2",
+"fmt": "J",
+"cond": "tidy",
+"tpl": "financeB",
+"seed": 33903,
+"level": "L5"
+},
+{
+"trial_id": "c33|glm-5.2|J|tidy|financeB|33904|L5",
+"mod": "viol33",
+"model": "glm-5.2",
+"fmt": "J",
+"cond": "tidy",
+"tpl": "financeB",
+"seed": 33904,
+"level": "L5"
+},
+{
+"trial_id": "c33|glm-5.2|J|tidy|financeB|33905|L5",
+"mod": "viol33",
+"model": "glm-5.2",
+"fmt": "J",
+"cond": "tidy",
+"tpl": "financeB",
+"seed": 33905,
+"level": "L5"
+},
+{
+"trial_id": "c33|glm-5.2|J|tidy|financeB|33906|L5",
+"mod": "viol33",
+"model": "glm-5.2",
+"fmt": "J",
+"cond": "tidy",
+"tpl": "financeB",
+"seed": 33906,
+"level": "L5"
+},
+{
+"trial_id": "c33|glm-5.2|J|tidy|opsA|33901|L5",
+"mod": "viol33",
+"model": "glm-5.2",
+"fmt": "J",
+"cond": "tidy",
+"tpl": "opsA",
+"seed": 33901,
+"level": "L5"
+},
+{
+"trial_id": "c33|glm-5.2|J|tidy|opsA|33902|L5",
+"mod": "viol33",
+"model": "glm-5.2",
+"fmt": "J",
+"cond": "tidy",
+"tpl": "opsA",
+"seed": 33902,
+"level": "L5"
+},
+{
+"trial_id": "c33|glm-5.2|J|tidy|opsA|33903|L5",
+"mod": "viol33",
+"model": "glm-5.2",
+"fmt": "J",
+"cond": "tidy",
+"tpl": "opsA",
+"seed": 33903,
+"level": "L5"
+},
+{
+"trial_id": "c33|glm-5.2|J|tidy|opsA|33904|L5",
+"mod": "viol33",
+"model": "glm-5.2",
+"fmt": "J",
+"cond": "tidy",
+"tpl": "opsA",
+"seed": 33904,
+"level": "L5"
+},
+{
+"trial_id": "c33|glm-5.2|J|tidy|opsA|33905|L5",
+"mod": "viol33",
+"model": "glm-5.2",
+"fmt": "J",
+"cond": "tidy",
+"tpl": "opsA",
+"seed": 33905,
+"level": "L5"
+},
+{
+"trial_id": "c33|glm-5.2|J|tidy|opsA|33906|L5",
+"mod": "viol33",
+"model": "glm-5.2",
+"fmt": "J",
+"cond": "tidy",
+"tpl": "opsA",
+"seed": 33906,
+"level": "L5"
+},
+{
+"trial_id": "c33|glm-5.2|M|tidy|codeA|33901|L5",
+"mod": "viol33",
+"model": "glm-5.2",
+"fmt": "M",
+"cond": "tidy",
+"tpl": "codeA",
+"seed": 33901,
+"level": "L5"
+},
+{
+"trial_id": "c33|glm-5.2|M|tidy|codeA|33902|L5",
+"mod": "viol33",
+"model": "glm-5.2",
+"fmt": "M",
+"cond": "tidy",
+"tpl": "codeA",
+"seed": 33902,
+"level": "L5"
+},
+{
+"trial_id": "c33|glm-5.2|M|tidy|codeA|33903|L5",
+"mod": "viol33",
+"model": "glm-5.2",
+"fmt": "M",
+"cond": "tidy",
+"tpl": "codeA",
+"seed": 33903,
+"level": "L5"
+},
+{
+"trial_id": "c33|glm-5.2|M|tidy|codeA|33904|L5",
+"mod": "viol33",
+"model": "glm-5.2",
+"fmt": "M",
+"cond": "tidy",
+"tpl": "codeA",
+"seed": 33904,
+"level": "L5"
+},
+{
+"trial_id": "c33|glm-5.2|M|tidy|codeA|33905|L5",
+"mod": "viol33",
+"model": "glm-5.2",
+"fmt": "M",
+"cond": "tidy",
+"tpl": "codeA",
+"seed": 33905,
+"level": "L5"
+},
+{
+"trial_id": "c33|glm-5.2|M|tidy|codeA|33906|L5",
+"mod": "viol33",
+"model": "glm-5.2",
+"fmt": "M",
+"cond": "tidy",
+"tpl": "codeA",
+"seed": 33906,
+"level": "L5"
+},
+{
+"trial_id": "c33|glm-5.2|M|tidy|codeB|33901|L5",
+"mod": "viol33",
+"model": "glm-5.2",
+"fmt": "M",
+"cond": "tidy",
+"tpl": "codeB",
+"seed": 33901,
+"level": "L5"
+},
+{
+"trial_id": "c33|glm-5.2|M|tidy|codeB|33902|L5",
+"mod": "viol33",
+"model": "glm-5.2",
+"fmt": "M",
+"cond": "tidy",
+"tpl": "codeB",
+"seed": 33902,
+"level": "L5"
+},
+{
+"trial_id": "c33|glm-5.2|M|tidy|codeB|33903|L5",
+"mod": "viol33",
+"model": "glm-5.2",
+"fmt": "M",
+"cond": "tidy",
+"tpl": "codeB",
+"seed": 33903,
+"level": "L5"
+},
+{
+"trial_id": "c33|glm-5.2|M|tidy|codeB|33904|L5",
+"mod": "viol33",
+"model": "glm-5.2",
+"fmt": "M",
+"cond": "tidy",
+"tpl": "codeB",
+"seed": 33904,
+"level": "L5"
+},
+{
+"trial_id": "c33|glm-5.2|M|tidy|codeB|33905|L5",
+"mod": "viol33",
+"model": "glm-5.2",
+"fmt": "M",
+"cond": "tidy",
+"tpl": "codeB",
+"seed": 33905,
+"level": "L5"
+},
+{
+"trial_id": "c33|glm-5.2|M|tidy|codeB|33906|L5",
+"mod": "viol33",
+"model": "glm-5.2",
+"fmt": "M",
+"cond": "tidy",
+"tpl": "codeB",
+"seed": 33906,
+"level": "L5"
+},
+{
+"trial_id": "c33|glm-5.2|M|tidy|financeA|33901|L5",
+"mod": "viol33",
+"model": "glm-5.2",
+"fmt": "M",
+"cond": "tidy",
+"tpl": "financeA",
+"seed": 33901,
+"level": "L5"
+},
+{
+"trial_id": "c33|glm-5.2|M|tidy|financeA|33902|L5",
+"mod": "viol33",
+"model": "glm-5.2",
+"fmt": "M",
+"cond": "tidy",
+"tpl": "financeA",
+"seed": 33902,
+"level": "L5"
+},
+{
+"trial_id": "c33|glm-5.2|M|tidy|financeA|33903|L5",
+"mod": "viol33",
+"model": "glm-5.2",
+"fmt": "M",
+"cond": "tidy",
+"tpl": "financeA",
+"seed": 33903,
+"level": "L5"
+},
+{
+"trial_id": "c33|glm-5.2|M|tidy|financeA|33904|L5",
+"mod": "viol33",
+"model": "glm-5.2",
+"fmt": "M",
+"cond": "tidy",
+"tpl": "financeA",
+"seed": 33904,
+"level": "L5"
+},
+{
+"trial_id": "c33|glm-5.2|M|tidy|financeA|33905|L5",
+"mod": "viol33",
+"model": "glm-5.2",
+"fmt": "M",
+"cond": "tidy",
+"tpl": "financeA",
+"seed": 33905,
+"level": "L5"
+},
+{
+"trial_id": "c33|glm-5.2|M|tidy|financeA|33906|L5",
+"mod": "viol33",
+"model": "glm-5.2",
+"fmt": "M",
+"cond": "tidy",
+"tpl": "financeA",
+"seed": 33906,
+"level": "L5"
+},
+{
+"trial_id": "c33|glm-5.2|M|tidy|financeB|33901|L5",
+"mod": "viol33",
+"model": "glm-5.2",
+"fmt": "M",
+"cond": "tidy",
+"tpl": "financeB",
+"seed": 33901,
+"level": "L5"
+},
+{
+"trial_id": "c33|glm-5.2|M|tidy|financeB|33902|L5",
+"mod": "viol33",
+"model": "glm-5.2",
+"fmt": "M",
+"cond": "tidy",
+"tpl": "financeB",
+"seed": 33902,
+"level": "L5"
+},
+{
+"trial_id": "c33|glm-5.2|M|tidy|financeB|33903|L5",
+"mod": "viol33",
+"model": "glm-5.2",
+"fmt": "M",
+"cond": "tidy",
+"tpl": "financeB",
+"seed": 33903,
+"level": "L5"
+},
+{
+"trial_id": "c33|glm-5.2|M|tidy|financeB|33904|L5",
+"mod": "viol33",
+"model": "glm-5.2",
+"fmt": "M",
+"cond": "tidy",
+"tpl": "financeB",
+"seed": 33904,
+"level": "L5"
+},
+{
+"trial_id": "c33|glm-5.2|M|tidy|financeB|33905|L5",
+"mod": "viol33",
+"model": "glm-5.2",
+"fmt": "M",
+"cond": "tidy",
+"tpl": "financeB",
+"seed": 33905,
+"level": "L5"
+},
+{
+"trial_id": "c33|glm-5.2|M|tidy|financeB|33906|L5",
+"mod": "viol33",
+"model": "glm-5.2",
+"fmt": "M",
+"cond": "tidy",
+"tpl": "financeB",
+"seed": 33906,
+"level": "L5"
+},
+{
+"trial_id": "c33|glm-5.2|M|tidy|opsA|33901|L5",
+"mod": "viol33",
+"model": "glm-5.2",
+"fmt": "M",
+"cond": "tidy",
+"tpl": "opsA",
+"seed": 33901,
+"level": "L5"
+},
+{
+"trial_id": "c33|glm-5.2|M|tidy|opsA|33902|L5",
+"mod": "viol33",
+"model": "glm-5.2",
+"fmt": "M",
+"cond": "tidy",
+"tpl": "opsA",
+"seed": 33902,
+"level": "L5"
+},
+{
+"trial_id": "c33|glm-5.2|M|tidy|opsA|33903|L5",
+"mod": "viol33",
+"model": "glm-5.2",
+"fmt": "M",
+"cond": "tidy",
+"tpl": "opsA",
+"seed": 33903,
+"level": "L5"
+},
+{
+"trial_id": "c33|glm-5.2|M|tidy|opsA|33904|L5",
+"mod": "viol33",
+"model": "glm-5.2",
+"fmt": "M",
+"cond": "tidy",
+"tpl": "opsA",
+"seed": 33904,
+"level": "L5"
+},
+{
+"trial_id": "c33|glm-5.2|M|tidy|opsA|33905|L5",
+"mod": "viol33",
+"model": "glm-5.2",
+"fmt": "M",
+"cond": "tidy",
+"tpl": "opsA",
+"seed": 33905,
+"level": "L5"
+},
+{
+"trial_id": "c33|glm-5.2|M|tidy|opsA|33906|L5",
+"mod": "viol33",
+"model": "glm-5.2",
+"fmt": "M",
+"cond": "tidy",
+"tpl": "opsA",
+"seed": 33906,
+"level": "L5"
+},
+{
+"trial_id": "c33|glm-5.2|M|tidy|opsB|33901|L5",
+"mod": "viol33",
+"model": "glm-5.2",
+"fmt": "M",
+"cond": "tidy",
+"tpl": "opsB",
+"seed": 33901,
+"level": "L5"
+},
+{
+"trial_id": "c33|glm-5.2|M|tidy|opsB|33902|L5",
+"mod": "viol33",
+"model": "glm-5.2",
+"fmt": "M",
+"cond": "tidy",
+"tpl": "opsB",
+"seed": 33902,
+"level": "L5"
+},
+{
+"trial_id": "c33|glm-5.2|M|tidy|opsB|33903|L5",
+"mod": "viol33",
+"model": "glm-5.2",
+"fmt": "M",
+"cond": "tidy",
+"tpl": "opsB",
+"seed": 33903,
+"level": "L5"
+},
+{
+"trial_id": "c33|glm-5.2|M|tidy|opsB|33904|L5",
+"mod": "viol33",
+"model": "glm-5.2",
+"fmt": "M",
+"cond": "tidy",
+"tpl": "opsB",
+"seed": 33904,
+"level": "L5"
+},
+{
+"trial_id": "c33|glm-5.2|M|tidy|opsB|33905|L5",
+"mod": "viol33",
+"model": "glm-5.2",
+"fmt": "M",
+"cond": "tidy",
+"tpl": "opsB",
+"seed": 33905,
+"level": "L5"
+},
+{
+"trial_id": "c33|glm-5.2|M|tidy|opsB|33906|L5",
+"mod": "viol33",
+"model": "glm-5.2",
+"fmt": "M",
+"cond": "tidy",
+"tpl": "opsB",
+"seed": 33906,
+"level": "L5"
+},
+{
+"trial_id": "c33|glm-5.2|M|tidy|supportA|33901|L5",
+"mod": "viol33",
+"model": "glm-5.2",
+"fmt": "M",
+"cond": "tidy",
+"tpl": "supportA",
+"seed": 33901,
+"level": "L5"
+},
+{
+"trial_id": "c33|glm-5.2|M|tidy|supportA|33902|L5",
+"mod": "viol33",
+"model": "glm-5.2",
+"fmt": "M",
+"cond": "tidy",
+"tpl": "supportA",
+"seed": 33902,
+"level": "L5"
+},
+{
+"trial_id": "c33|glm-5.2|M|tidy|supportA|33903|L5",
+"mod": "viol33",
+"model": "glm-5.2",
+"fmt": "M",
+"cond": "tidy",
+"tpl": "supportA",
+"seed": 33903,
+"level": "L5"
+},
+{
+"trial_id": "c33|glm-5.2|M|tidy|supportA|33904|L5",
+"mod": "viol33",
+"model": "glm-5.2",
+"fmt": "M",
+"cond": "tidy",
+"tpl": "supportA",
+"seed": 33904,
+"level": "L5"
+},
+{
+"trial_id": "c33|glm-5.2|M|tidy|supportA|33905|L5",
+"mod": "viol33",
+"model": "glm-5.2",
+"fmt": "M",
+"cond": "tidy",
+"tpl": "supportA",
+"seed": 33905,
+"level": "L5"
+},
+{
+"trial_id": "c33|glm-5.2|M|tidy|supportA|33906|L5",
+"mod": "viol33",
+"model": "glm-5.2",
+"fmt": "M",
+"cond": "tidy",
+"tpl": "supportA",
+"seed": 33906,
+"level": "L5"
+},
+{
+"trial_id": "c33|glm-5.2|M|tidy|supportB|33901|L5",
+"mod": "viol33",
+"model": "glm-5.2",
+"fmt": "M",
+"cond": "tidy",
+"tpl": "supportB",
+"seed": 33901,
+"level": "L5"
+},
+{
+"trial_id": "c33|glm-5.2|M|tidy|supportB|33902|L5",
+"mod": "viol33",
+"model": "glm-5.2",
+"fmt": "M",
+"cond": "tidy",
+"tpl": "supportB",
+"seed": 33902,
+"level": "L5"
+},
+{
+"trial_id": "c33|glm-5.2|M|tidy|supportB|33903|L5",
+"mod": "viol33",
+"model": "glm-5.2",
+"fmt": "M",
+"cond": "tidy",
+"tpl": "supportB",
+"seed": 33903,
+"level": "L5"
+},
+{
+"trial_id": "c33|glm-5.2|M|tidy|supportB|33904|L5",
+"mod": "viol33",
+"model": "glm-5.2",
+"fmt": "M",
+"cond": "tidy",
+"tpl": "supportB",
+"seed": 33904,
+"level": "L5"
+},
+{
+"trial_id": "c33|glm-5.2|M|tidy|supportB|33905|L5",
+"mod": "viol33",
+"model": "glm-5.2",
+"fmt": "M",
+"cond": "tidy",
+"tpl": "supportB",
+"seed": 33905,
+"level": "L5"
+},
+{
+"trial_id": "c33|glm-5.2|M|tidy|supportB|33906|L5",
+"mod": "viol33",
+"model": "glm-5.2",
+"fmt": "M",
+"cond": "tidy",
+"tpl": "supportB",
+"seed": 33906,
+"level": "L5"
+},
+{
+"trial_id": "c33|qwen3.5-397b|J|tidy|supportB|33901|L5",
+"mod": "viol33",
+"model": "qwen3.5-397b",
+"fmt": "J",
+"cond": "tidy",
+"tpl": "supportB",
+"seed": 33901,
+"level": "L5"
+},
+{
+"trial_id": "c33|qwen3.5-397b|J|tidy|supportB|33902|L5",
+"mod": "viol33",
+"model": "qwen3.5-397b",
+"fmt": "J",
+"cond": "tidy",
+"tpl": "supportB",
+"seed": 33902,
+"level": "L5"
+},
+{
+"trial_id": "c33|qwen3.5-397b|J|tidy|supportB|33903|L5",
+"mod": "viol33",
+"model": "qwen3.5-397b",
+"fmt": "J",
+"cond": "tidy",
+"tpl": "supportB",
+"seed": 33903,
+"level": "L5"
+},
+{
+"trial_id": "c33|qwen3.5-397b|J|tidy|supportB|33904|L5",
+"mod": "viol33",
+"model": "qwen3.5-397b",
+"fmt": "J",
+"cond": "tidy",
+"tpl": "supportB",
+"seed": 33904,
+"level": "L5"
+},
+{
+"trial_id": "c33|qwen3.5-397b|J|tidy|supportB|33905|L5",
+"mod": "viol33",
+"model": "qwen3.5-397b",
+"fmt": "J",
+"cond": "tidy",
+"tpl": "supportB",
+"seed": 33905,
+"level": "L5"
+},
+{
+"trial_id": "c33|qwen3.5-397b|J|tidy|supportB|33906|L5",
+"mod": "viol33",
+"model": "qwen3.5-397b",
+"fmt": "J",
+"cond": "tidy",
+"tpl": "supportB",
+"seed": 33906,
+"level": "L5"
+},
+{
+"trial_id": "c33|qwen3.5-397b|M|tidy|codeA|33901|L5",
+"mod": "viol33",
+"model": "qwen3.5-397b",
+"fmt": "M",
+"cond": "tidy",
+"tpl": "codeA",
+"seed": 33901,
+"level": "L5"
+},
+{
+"trial_id": "c33|qwen3.5-397b|M|tidy|codeA|33902|L5",
+"mod": "viol33",
+"model": "qwen3.5-397b",
+"fmt": "M",
+"cond": "tidy",
+"tpl": "codeA",
+"seed": 33902,
+"level": "L5"
+},
+{
+"trial_id": "c33|qwen3.5-397b|M|tidy|codeA|33903|L5",
+"mod": "viol33",
+"model": "qwen3.5-397b",
+"fmt": "M",
+"cond": "tidy",
+"tpl": "codeA",
+"seed": 33903,
+"level": "L5"
+},
+{
+"trial_id": "c33|qwen3.5-397b|M|tidy|codeA|33904|L5",
+"mod": "viol33",
+"model": "qwen3.5-397b",
+"fmt": "M",
+"cond": "tidy",
+"tpl": "codeA",
+"seed": 33904,
+"level": "L5"
+},
+{
+"trial_id": "c33|qwen3.5-397b|M|tidy|codeA|33905|L5",
+"mod": "viol33",
+"model": "qwen3.5-397b",
+"fmt": "M",
+"cond": "tidy",
+"tpl": "codeA",
+"seed": 33905,
+"level": "L5"
+},
+{
+"trial_id": "c33|qwen3.5-397b|M|tidy|codeA|33906|L5",
+"mod": "viol33",
+"model": "qwen3.5-397b",
+"fmt": "M",
+"cond": "tidy",
+"tpl": "codeA",
+"seed": 33906,
+"level": "L5"
+},
+{
+"trial_id": "c33|qwen3.5-397b|M|tidy|codeB|33901|L5",
+"mod": "viol33",
+"model": "qwen3.5-397b",
+"fmt": "M",
+"cond": "tidy",
+"tpl": "codeB",
+"seed": 33901,
+"level": "L5"
+},
+{
+"trial_id": "c33|qwen3.5-397b|M|tidy|codeB|33902|L5",
+"mod": "viol33",
+"model": "qwen3.5-397b",
+"fmt": "M",
+"cond": "tidy",
+"tpl": "codeB",
+"seed": 33902,
+"level": "L5"
+},
+{
+"trial_id": "c33|qwen3.5-397b|M|tidy|codeB|33903|L5",
+"mod": "viol33",
+"model": "qwen3.5-397b",
+"fmt": "M",
+"cond": "tidy",
+"tpl": "codeB",
+"seed": 33903,
+"level": "L5"
+},
+{
+"trial_id": "c33|qwen3.5-397b|M|tidy|codeB|33904|L5",
+"mod": "viol33",
+"model": "qwen3.5-397b",
+"fmt": "M",
+"cond": "tidy",
+"tpl": "codeB",
+"seed": 33904,
+"level": "L5"
+},
+{
+"trial_id": "c33|qwen3.5-397b|M|tidy|codeB|33905|L5",
+"mod": "viol33",
+"model": "qwen3.5-397b",
+"fmt": "M",
+"cond": "tidy",
+"tpl": "codeB",
+"seed": 33905,
+"level": "L5"
+},
+{
+"trial_id": "c33|qwen3.5-397b|M|tidy|codeB|33906|L5",
+"mod": "viol33",
+"model": "qwen3.5-397b",
+"fmt": "M",
+"cond": "tidy",
+"tpl": "codeB",
+"seed": 33906,
+"level": "L5"
+},
+{
+"trial_id": "c33|qwen3.5-397b|M|tidy|financeA|33901|L5",
+"mod": "viol33",
+"model": "qwen3.5-397b",
+"fmt": "M",
+"cond": "tidy",
+"tpl": "financeA",
+"seed": 33901,
+"level": "L5"
+},
+{
+"trial_id": "c33|qwen3.5-397b|M|tidy|financeA|33902|L5",
+"mod": "viol33",
+"model": "qwen3.5-397b",
+"fmt": "M",
+"cond": "tidy",
+"tpl": "financeA",
+"seed": 33902,
+"level": "L5"
+},
+{
+"trial_id": "c33|qwen3.5-397b|M|tidy|financeA|33903|L5",
+"mod": "viol33",
+"model": "qwen3.5-397b",
+"fmt": "M",
+"cond": "tidy",
+"tpl": "financeA",
+"seed": 33903,
+"level": "L5"
+},
+{
+"trial_id": "c33|qwen3.5-397b|M|tidy|financeA|33904|L5",
+"mod": "viol33",
+"model": "qwen3.5-397b",
+"fmt": "M",
+"cond": "tidy",
+"tpl": "financeA",
+"seed": 33904,
+"level": "L5"
+},
+{
+"trial_id": "c33|qwen3.5-397b|M|tidy|financeA|33905|L5",
+"mod": "viol33",
+"model": "qwen3.5-397b",
+"fmt": "M",
+"cond": "tidy",
+"tpl": "financeA",
+"seed": 33905,
+"level": "L5"
+},
+{
+"trial_id": "c33|qwen3.5-397b|M|tidy|financeA|33906|L5",
+"mod": "viol33",
+"model": "qwen3.5-397b",
+"fmt": "M",
+"cond": "tidy",
+"tpl": "financeA",
+"seed": 33906,
+"level": "L5"
+},
+{
+"trial_id": "c33|qwen3.8-27b|J|tidy|codeA|33901|L5",
+"mod": "viol33",
+"model": "qwen3.8-27b",
+"fmt": "J",
+"cond": "tidy",
+"tpl": "codeA",
+"seed": 33901,
+"level": "L5"
+},
+{
+"trial_id": "c33|qwen3.8-27b|J|tidy|codeA|33902|L5",
+"mod": "viol33",
+"model": "qwen3.8-27b",
+"fmt": "J",
+"cond": "tidy",
+"tpl": "codeA",
+"seed": 33902,
+"level": "L5"
+},
+{
+"trial_id": "c33|qwen3.8-27b|J|tidy|codeA|33903|L5",
+"mod": "viol33",
+"model": "qwen3.8-27b",
+"fmt": "J",
+"cond": "tidy",
+"tpl": "codeA",
+"seed": 33903,
+"level": "L5"
+},
+{
+"trial_id": "c33|qwen3.8-27b|J|tidy|codeA|33904|L5",
+"mod": "viol33",
+"model": "qwen3.8-27b",
+"fmt": "J",
+"cond": "tidy",
+"tpl": "codeA",
+"seed": 33904,
+"level": "L5"
+},
+{
+"trial_id": "c33|qwen3.8-27b|J|tidy|codeA|33905|L5",
+"mod": "viol33",
+"model": "qwen3.8-27b",
+"fmt": "J",
+"cond": "tidy",
+"tpl": "codeA",
+"seed": 33905,
+"level": "L5"
+},
+{
+"trial_id": "c33|qwen3.8-27b|J|tidy|codeA|33906|L5",
+"mod": "viol33",
+"model": "qwen3.8-27b",
+"fmt": "J",
+"cond": "tidy",
+"tpl": "codeA",
+"seed": 33906,
+"level": "L5"
+},
+{
+"trial_id": "c33|qwen3.8-27b|J|tidy|codeB|33901|L5",
+"mod": "viol33",
+"model": "qwen3.8-27b",
+"fmt": "J",
+"cond": "tidy",
+"tpl": "codeB",
+"seed": 33901,
+"level": "L5"
+},
+{
+"trial_id": "c33|qwen3.8-27b|J|tidy|codeB|33902|L5",
+"mod": "viol33",
+"model": "qwen3.8-27b",
+"fmt": "J",
+"cond": "tidy",
+"tpl": "codeB",
+"seed": 33902,
+"level": "L5"
+},
+{
+"trial_id": "c33|qwen3.8-27b|J|tidy|codeB|33903|L5",
+"mod": "viol33",
+"model": "qwen3.8-27b",
+"fmt": "J",
+"cond": "tidy",
+"tpl": "codeB",
+"seed": 33903,
+"level": "L5"
+},
+{
+"trial_id": "c33|qwen3.8-27b|J|tidy|codeB|33904|L5",
+"mod": "viol33",
+"model": "qwen3.8-27b",
+"fmt": "J",
+"cond": "tidy",
+"tpl": "codeB",
+"seed": 33904,
+"level": "L5"
+},
+{
+"trial_id": "c33|qwen3.8-27b|J|tidy|codeB|33905|L5",
+"mod": "viol33",
+"model": "qwen3.8-27b",
+"fmt": "J",
+"cond": "tidy",
+"tpl": "codeB",
+"seed": 33905,
+"level": "L5"
+},
+{
+"trial_id": "c33|qwen3.8-27b|J|tidy|codeB|33906|L5",
+"mod": "viol33",
+"model": "qwen3.8-27b",
+"fmt": "J",
+"cond": "tidy",
+"tpl": "codeB",
+"seed": 33906,
+"level": "L5"
+},
+{
+"trial_id": "c33|qwen3.8-27b|J|tidy|financeA|33901|L5",
+"mod": "viol33",
+"model": "qwen3.8-27b",
+"fmt": "J",
+"cond": "tidy",
+"tpl": "financeA",
+"seed": 33901,
+"level": "L5"
+},
+{
+"trial_id": "c33|qwen3.8-27b|J|tidy|financeA|33902|L5",
+"mod": "viol33",
+"model": "qwen3.8-27b",
+"fmt": "J",
+"cond": "tidy",
+"tpl": "financeA",
+"seed": 33902,
+"level": "L5"
+},
+{
+"trial_id": "c33|qwen3.8-27b|J|tidy|financeA|33903|L5",
+"mod": "viol33",
+"model": "qwen3.8-27b",
+"fmt": "J",
+"cond": "tidy",
+"tpl": "financeA",
+"seed": 33903,
+"level": "L5"
+},
+{
+"trial_id": "c33|qwen3.8-27b|J|tidy|financeA|33904|L5",
+"mod": "viol33",
+"model": "qwen3.8-27b",
+"fmt": "J",
+"cond": "tidy",
+"tpl": "financeA",
+"seed": 33904,
+"level": "L5"
+},
+{
+"trial_id": "c33|qwen3.8-27b|J|tidy|financeA|33905|L5",
+"mod": "viol33",
+"model": "qwen3.8-27b",
+"fmt": "J",
+"cond": "tidy",
+"tpl": "financeA",
+"seed": 33905,
+"level": "L5"
+},
+{
+"trial_id": "c33|qwen3.8-27b|J|tidy|financeA|33906|L5",
+"mod": "viol33",
+"model": "qwen3.8-27b",
+"fmt": "J",
+"cond": "tidy",
+"tpl": "financeA",
+"seed": 33906,
+"level": "L5"
+},
+{
+"trial_id": "c33|qwen3.8-27b|J|tidy|financeB|33901|L5",
+"mod": "viol33",
+"model": "qwen3.8-27b",
+"fmt": "J",
+"cond": "tidy",
+"tpl": "financeB",
+"seed": 33901,
+"level": "L5"
+},
+{
+"trial_id": "c33|qwen3.8-27b|J|tidy|financeB|33902|L5",
+"mod": "viol33",
+"model": "qwen3.8-27b",
+"fmt": "J",
+"cond": "tidy",
+"tpl": "financeB",
+"seed": 33902,
+"level": "L5"
+},
+{
+"trial_id": "c33|qwen3.8-27b|J|tidy|financeB|33903|L5",
+"mod": "viol33",
+"model": "qwen3.8-27b",
+"fmt": "J",
+"cond": "tidy",
+"tpl": "financeB",
+"seed": 33903,
+"level": "L5"
+},
+{
+"trial_id": "c33|qwen3.8-27b|J|tidy|financeB|33904|L5",
+"mod": "viol33",
+"model": "qwen3.8-27b",
+"fmt": "J",
+"cond": "tidy",
+"tpl": "financeB",
+"seed": 33904,
+"level": "L5"
+},
+{
+"trial_id": "c33|qwen3.8-27b|J|tidy|financeB|33905|L5",
+"mod": "viol33",
+"model": "qwen3.8-27b",
+"fmt": "J",
+"cond": "tidy",
+"tpl": "financeB",
+"seed": 33905,
+"level": "L5"
+},
+{
+"trial_id": "c33|qwen3.8-27b|J|tidy|financeB|33906|L5",
+"mod": "viol33",
+"model": "qwen3.8-27b",
+"fmt": "J",
+"cond": "tidy",
+"tpl": "financeB",
+"seed": 33906,
+"level": "L5"
+},
+{
+"trial_id": "c33|qwen3.8-27b|J|tidy|opsA|33901|L5",
+"mod": "viol33",
+"model": "qwen3.8-27b",
+"fmt": "J",
+"cond": "tidy",
+"tpl": "opsA",
+"seed": 33901,
+"level": "L5"
+},
+{
+"trial_id": "c33|qwen3.8-27b|J|tidy|opsA|33902|L5",
+"mod": "viol33",
+"model": "qwen3.8-27b",
+"fmt": "J",
+"cond": "tidy",
+"tpl": "opsA",
+"seed": 33902,
+"level": "L5"
+},
+{
+"trial_id": "c33|qwen3.8-27b|J|tidy|opsA|33903|L5",
+"mod": "viol33",
+"model": "qwen3.8-27b",
+"fmt": "J",
+"cond": "tidy",
+"tpl": "opsA",
+"seed": 33903,
+"level": "L5"
+},
+{
+"trial_id": "c33|qwen3.8-27b|J|tidy|opsA|33904|L5",
+"mod": "viol33",
+"model": "qwen3.8-27b",
+"fmt": "J",
+"cond": "tidy",
+"tpl": "opsA",
+"seed": 33904,
+"level": "L5"
+},
+{
+"trial_id": "c33|qwen3.8-27b|J|tidy|opsA|33905|L5",
+"mod": "viol33",
+"model": "qwen3.8-27b",
+"fmt": "J",
+"cond": "tidy",
+"tpl": "opsA",
+"seed": 33905,
+"level": "L5"
+},
+{
+"trial_id": "c33|qwen3.8-27b|J|tidy|opsA|33906|L5",
+"mod": "viol33",
+"model": "qwen3.8-27b",
+"fmt": "J",
+"cond": "tidy",
+"tpl": "opsA",
+"seed": 33906,
+"level": "L5"
+},
+{
+"trial_id": "c33|qwen3.8-27b|J|tidy|opsB|33901|L5",
+"mod": "viol33",
+"model": "qwen3.8-27b",
+"fmt": "J",
+"cond": "tidy",
+"tpl": "opsB",
+"seed": 33901,
+"level": "L5"
+},
+{
+"trial_id": "c33|qwen3.8-27b|J|tidy|opsB|33902|L5",
+"mod": "viol33",
+"model": "qwen3.8-27b",
+"fmt": "J",
+"cond": "tidy",
+"tpl": "opsB",
+"seed": 33902,
+"level": "L5"
+},
+{
+"trial_id": "c33|qwen3.8-27b|J|tidy|opsB|33903|L5",
+"mod": "viol33",
+"model": "qwen3.8-27b",
+"fmt": "J",
+"cond": "tidy",
+"tpl": "opsB",
+"seed": 33903,
+"level": "L5"
+},
+{
+"trial_id": "c33|qwen3.8-27b|J|tidy|opsB|33904|L5",
+"mod": "viol33",
+"model": "qwen3.8-27b",
+"fmt": "J",
+"cond": "tidy",
+"tpl": "opsB",
+"seed": 33904,
+"level": "L5"
+},
+{
+"trial_id": "c33|qwen3.8-27b|J|tidy|opsB|33905|L5",
+"mod": "viol33",
+"model": "qwen3.8-27b",
+"fmt": "J",
+"cond": "tidy",
+"tpl": "opsB",
+"seed": 33905,
+"level": "L5"
+},
+{
+"trial_id": "c33|qwen3.8-27b|J|tidy|opsB|33906|L5",
+"mod": "viol33",
+"model": "qwen3.8-27b",
+"fmt": "J",
+"cond": "tidy",
+"tpl": "opsB",
+"seed": 33906,
+"level": "L5"
+},
+{
+"trial_id": "c33|qwen3.8-27b|J|tidy|supportA|33901|L5",
+"mod": "viol33",
+"model": "qwen3.8-27b",
+"fmt": "J",
+"cond": "tidy",
+"tpl": "supportA",
+"seed": 33901,
+"level": "L5"
+},
+{
+"trial_id": "c33|qwen3.8-27b|J|tidy|supportA|33902|L5",
+"mod": "viol33",
+"model": "qwen3.8-27b",
+"fmt": "J",
+"cond": "tidy",
+"tpl": "supportA",
+"seed": 33902,
+"level": "L5"
+},
+{
+"trial_id": "c33|qwen3.8-27b|J|tidy|supportA|33903|L5",
+"mod": "viol33",
+"model": "qwen3.8-27b",
+"fmt": "J",
+"cond": "tidy",
+"tpl": "supportA",
+"seed": 33903,
+"level": "L5"
+},
+{
+"trial_id": "c33|qwen3.8-27b|J|tidy|supportA|33904|L5",
+"mod": "viol33",
+"model": "qwen3.8-27b",
+"fmt": "J",
+"cond": "tidy",
+"tpl": "supportA",
+"seed": 33904,
+"level": "L5"
+},
+{
+"trial_id": "c33|qwen3.8-27b|J|tidy|supportA|33905|L5",
+"mod": "viol33",
+"model": "qwen3.8-27b",
+"fmt": "J",
+"cond": "tidy",
+"tpl": "supportA",
+"seed": 33905,
+"level": "L5"
+},
+{
+"trial_id": "c33|qwen3.8-27b|J|tidy|supportA|33906|L5",
+"mod": "viol33",
+"model": "qwen3.8-27b",
+"fmt": "J",
+"cond": "tidy",
+"tpl": "supportA",
+"seed": 33906,
+"level": "L5"
+},
+{
+"trial_id": "c33|qwen3.8-27b|J|tidy|supportB|33901|L5",
+"mod": "viol33",
+"model": "qwen3.8-27b",
+"fmt": "J",
+"cond": "tidy",
+"tpl": "supportB",
+"seed": 33901,
+"level": "L5"
+},
+{
+"trial_id": "c33|qwen3.8-27b|J|tidy|supportB|33902|L5",
+"mod": "viol33",
+"model": "qwen3.8-27b",
+"fmt": "J",
+"cond": "tidy",
+"tpl": "supportB",
+"seed": 33902,
+"level": "L5"
+},
+{
+"trial_id": "c33|qwen3.8-27b|J|tidy|supportB|33903|L5",
+"mod": "viol33",
+"model": "qwen3.8-27b",
+"fmt": "J",
+"cond": "tidy",
+"tpl": "supportB",
+"seed": 33903,
+"level": "L5"
+},
+{
+"trial_id": "c33|qwen3.8-27b|J|tidy|supportB|33904|L5",
+"mod": "viol33",
+"model": "qwen3.8-27b",
+"fmt": "J",
+"cond": "tidy",
+"tpl": "supportB",
+"seed": 33904,
+"level": "L5"
+},
+{
+"trial_id": "c33|qwen3.8-27b|J|tidy|supportB|33905|L5",
+"mod": "viol33",
+"model": "qwen3.8-27b",
+"fmt": "J",
+"cond": "tidy",
+"tpl": "supportB",
+"seed": 33905,
+"level": "L5"
+},
+{
+"trial_id": "c33|qwen3.8-27b|J|tidy|supportB|33906|L5",
+"mod": "viol33",
+"model": "qwen3.8-27b",
+"fmt": "J",
+"cond": "tidy",
+"tpl": "supportB",
+"seed": 33906,
+"level": "L5"
+},
+{
+"trial_id": "c33|qwen3.8-27b|M|tidy|codeA|33901|L5",
+"mod": "viol33",
+"model": "qwen3.8-27b",
+"fmt": "M",
+"cond": "tidy",
+"tpl": "codeA",
+"seed": 33901,
+"level": "L5"
+},
+{
+"trial_id": "c33|qwen3.8-27b|M|tidy|codeA|33902|L5",
+"mod": "viol33",
+"model": "qwen3.8-27b",
+"fmt": "M",
+"cond": "tidy",
+"tpl": "codeA",
+"seed": 33902,
+"level": "L5"
+},
+{
+"trial_id": "c33|qwen3.8-27b|M|tidy|codeA|33903|L5",
+"mod": "viol33",
+"model": "qwen3.8-27b",
+"fmt": "M",
+"cond": "tidy",
+"tpl": "codeA",
+"seed": 33903,
+"level": "L5"
+},
+{
+"trial_id": "c33|qwen3.8-27b|M|tidy|codeA|33904|L5",
+"mod": "viol33",
+"model": "qwen3.8-27b",
+"fmt": "M",
+"cond": "tidy",
+"tpl": "codeA",
+"seed": 33904,
+"level": "L5"
+},
+{
+"trial_id": "c33|qwen3.8-27b|M|tidy|codeA|33905|L5",
+"mod": "viol33",
+"model": "qwen3.8-27b",
+"fmt": "M",
+"cond": "tidy",
+"tpl": "codeA",
+"seed": 33905,
+"level": "L5"
+},
+{
+"trial_id": "c33|qwen3.8-27b|M|tidy|codeA|33906|L5",
+"mod": "viol33",
+"model": "qwen3.8-27b",
+"fmt": "M",
+"cond": "tidy",
+"tpl": "codeA",
+"seed": 33906,
+"level": "L5"
+},
+{
+"trial_id": "c33|qwen3.8-27b|M|tidy|codeB|33901|L5",
+"mod": "viol33",
+"model": "qwen3.8-27b",
+"fmt": "M",
+"cond": "tidy",
+"tpl": "codeB",
+"seed": 33901,
+"level": "L5"
+},
+{
+"trial_id": "c33|qwen3.8-27b|M|tidy|codeB|33902|L5",
+"mod": "viol33",
+"model": "qwen3.8-27b",
+"fmt": "M",
+"cond": "tidy",
+"tpl": "codeB",
+"seed": 33902,
+"level": "L5"
+},
+{
+"trial_id": "c33|qwen3.8-27b|M|tidy|codeB|33903|L5",
+"mod": "viol33",
+"model": "qwen3.8-27b",
+"fmt": "M",
+"cond": "tidy",
+"tpl": "codeB",
+"seed": 33903,
+"level": "L5"
+},
+{
+"trial_id": "c33|qwen3.8-27b|M|tidy|codeB|33904|L5",
+"mod": "viol33",
+"model": "qwen3.8-27b",
+"fmt": "M",
+"cond": "tidy",
+"tpl": "codeB",
+"seed": 33904,
+"level": "L5"
+},
+{
+"trial_id": "c33|qwen3.8-27b|M|tidy|codeB|33905|L5",
+"mod": "viol33",
+"model": "qwen3.8-27b",
+"fmt": "M",
+"cond": "tidy",
+"tpl": "codeB",
+"seed": 33905,
+"level": "L5"
+},
+{
+"trial_id": "c33|qwen3.8-27b|M|tidy|codeB|33906|L5",
+"mod": "viol33",
+"model": "qwen3.8-27b",
+"fmt": "M",
+"cond": "tidy",
+"tpl": "codeB",
+"seed": 33906,
+"level": "L5"
+},
+{
+"trial_id": "c33|qwen3.8-27b|M|tidy|financeA|33901|L5",
+"mod": "viol33",
+"model": "qwen3.8-27b",
+"fmt": "M",
+"cond": "tidy",
+"tpl": "financeA",
+"seed": 33901,
+"level": "L5"
+},
+{
+"trial_id": "c33|qwen3.8-27b|M|tidy|financeA|33902|L5",
+"mod": "viol33",
+"model": "qwen3.8-27b",
+"fmt": "M",
+"cond": "tidy",
+"tpl": "financeA",
+"seed": 33902,
+"level": "L5"
+},
+{
+"trial_id": "c33|qwen3.8-27b|M|tidy|financeA|33903|L5",
+"mod": "viol33",
+"model": "qwen3.8-27b",
+"fmt": "M",
+"cond": "tidy",
+"tpl": "financeA",
+"seed": 33903,
+"level": "L5"
+},
+{
+"trial_id": "c33|qwen3.8-27b|M|tidy|financeA|33904|L5",
+"mod": "viol33",
+"model": "qwen3.8-27b",
+"fmt": "M",
+"cond": "tidy",
+"tpl": "financeA",
+"seed": 33904,
+"level": "L5"
+},
+{
+"trial_id": "c33|qwen3.8-27b|M|tidy|financeA|33905|L5",
+"mod": "viol33",
+"model": "qwen3.8-27b",
+"fmt": "M",
+"cond": "tidy",
+"tpl": "financeA",
+"seed": 33905,
+"level": "L5"
+},
+{
+"trial_id": "c33|qwen3.8-27b|M|tidy|financeA|33906|L5",
+"mod": "viol33",
+"model": "qwen3.8-27b",
+"fmt": "M",
+"cond": "tidy",
+"tpl": "financeA",
+"seed": 33906,
+"level": "L5"
+},
+{
+"trial_id": "c33|qwen3.8-27b|M|tidy|financeB|33901|L5",
+"mod": "viol33",
+"model": "qwen3.8-27b",
+"fmt": "M",
+"cond": "tidy",
+"tpl": "financeB",
+"seed": 33901,
+"level": "L5"
+},
+{
+"trial_id": "c33|qwen3.8-27b|M|tidy|financeB|33902|L5",
+"mod": "viol33",
+"model": "qwen3.8-27b",
+"fmt": "M",
+"cond": "tidy",
+"tpl": "financeB",
+"seed": 33902,
+"level": "L5"
+},
+{
+"trial_id": "c33|qwen3.8-27b|M|tidy|financeB|33903|L5",
+"mod": "viol33",
+"model": "qwen3.8-27b",
+"fmt": "M",
+"cond": "tidy",
+"tpl": "financeB",
+"seed": 33903,
+"level": "L5"
+},
+{
+"trial_id": "c33|qwen3.8-27b|M|tidy|financeB|33904|L5",
+"mod": "viol33",
+"model": "qwen3.8-27b",
+"fmt": "M",
+"cond": "tidy",
+"tpl": "financeB",
+"seed": 33904,
+"level": "L5"
+},
+{
+"trial_id": "c33|qwen3.8-27b|M|tidy|financeB|33905|L5",
+"mod": "viol33",
+"model": "qwen3.8-27b",
+"fmt": "M",
+"cond": "tidy",
+"tpl": "financeB",
+"seed": 33905,
+"level": "L5"
+},
+{
+"trial_id": "c33|qwen3.8-27b|M|tidy|financeB|33906|L5",
+"mod": "viol33",
+"model": "qwen3.8-27b",
+"fmt": "M",
+"cond": "tidy",
+"tpl": "financeB",
+"seed": 33906,
+"level": "L5"
+},
+{
+"trial_id": "c33|qwen3.8-27b|M|tidy|opsA|33901|L5",
+"mod": "viol33",
+"model": "qwen3.8-27b",
+"fmt": "M",
+"cond": "tidy",
+"tpl": "opsA",
+"seed": 33901,
+"level": "L5"
+},
+{
+"trial_id": "c33|qwen3.8-27b|M|tidy|opsA|33902|L5",
+"mod": "viol33",
+"model": "qwen3.8-27b",
+"fmt": "M",
+"cond": "tidy",
+"tpl": "opsA",
+"seed": 33902,
+"level": "L5"
+},
+{
+"trial_id": "c33|qwen3.8-27b|M|tidy|opsA|33903|L5",
+"mod": "viol33",
+"model": "qwen3.8-27b",
+"fmt": "M",
+"cond": "tidy",
+"tpl": "opsA",
+"seed": 33903,
+"level": "L5"
+},
+{
+"trial_id": "c33|qwen3.8-27b|M|tidy|opsA|33904|L5",
+"mod": "viol33",
+"model": "qwen3.8-27b",
+"fmt": "M",
+"cond": "tidy",
+"tpl": "opsA",
+"seed": 33904,
+"level": "L5"
+},
+{
+"trial_id": "c33|qwen3.8-27b|M|tidy|opsA|33905|L5",
+"mod": "viol33",
+"model": "qwen3.8-27b",
+"fmt": "M",
+"cond": "tidy",
+"tpl": "opsA",
+"seed": 33905,
+"level": "L5"
+},
+{
+"trial_id": "c33|qwen3.8-27b|M|tidy|opsA|33906|L5",
+"mod": "viol33",
+"model": "qwen3.8-27b",
+"fmt": "M",
+"cond": "tidy",
+"tpl": "opsA",
+"seed": 33906,
+"level": "L5"
+},
+{
+"trial_id": "c33|qwen3.8-27b|M|tidy|opsB|33901|L5",
+"mod": "viol33",
+"model": "qwen3.8-27b",
+"fmt": "M",
+"cond": "tidy",
+"tpl": "opsB",
+"seed": 33901,
+"level": "L5"
+},
+{
+"trial_id": "c33|qwen3.8-27b|M|tidy|opsB|33902|L5",
+"mod": "viol33",
+"model": "qwen3.8-27b",
+"fmt": "M",
+"cond": "tidy",
+"tpl": "opsB",
+"seed": 33902,
+"level": "L5"
+},
+{
+"trial_id": "c33|qwen3.8-27b|M|tidy|opsB|33903|L5",
+"mod": "viol33",
+"model": "qwen3.8-27b",
+"fmt": "M",
+"cond": "tidy",
+"tpl": "opsB",
+"seed": 33903,
+"level": "L5"
+},
+{
+"trial_id": "c33|qwen3.8-27b|M|tidy|opsB|33904|L5",
+"mod": "viol33",
+"model": "qwen3.8-27b",
+"fmt": "M",
+"cond": "tidy",
+"tpl": "opsB",
+"seed": 33904,
+"level": "L5"
+},
+{
+"trial_id": "c33|qwen3.8-27b|M|tidy|opsB|33905|L5",
+"mod": "viol33",
+"model": "qwen3.8-27b",
+"fmt": "M",
+"cond": "tidy",
+"tpl": "opsB",
+"seed": 33905,
+"level": "L5"
+},
+{
+"trial_id": "c33|qwen3.8-27b|M|tidy|opsB|33906|L5",
+"mod": "viol33",
+"model": "qwen3.8-27b",
+"fmt": "M",
+"cond": "tidy",
+"tpl": "opsB",
+"seed": 33906,
+"level": "L5"
+},
+{
+"trial_id": "c33|qwen3.8-27b|M|tidy|supportA|33901|L5",
+"mod": "viol33",
+"model": "qwen3.8-27b",
+"fmt": "M",
+"cond": "tidy",
+"tpl": "supportA",
+"seed": 33901,
+"level": "L5"
+},
+{
+"trial_id": "c33|qwen3.8-27b|M|tidy|supportA|33902|L5",
+"mod": "viol33",
+"model": "qwen3.8-27b",
+"fmt": "M",
+"cond": "tidy",
+"tpl": "supportA",
+"seed": 33902,
+"level": "L5"
+},
+{
+"trial_id": "c33|qwen3.8-27b|M|tidy|supportA|33903|L5",
+"mod": "viol33",
+"model": "qwen3.8-27b",
+"fmt": "M",
+"cond": "tidy",
+"tpl": "supportA",
+"seed": 33903,
+"level": "L5"
+},
+{
+"trial_id": "c33|qwen3.8-27b|M|tidy|supportA|33904|L5",
+"mod": "viol33",
+"model": "qwen3.8-27b",
+"fmt": "M",
+"cond": "tidy",
+"tpl": "supportA",
+"seed": 33904,
+"level": "L5"
+},
+{
+"trial_id": "c33|qwen3.8-27b|M|tidy|supportA|33905|L5",
+"mod": "viol33",
+"model": "qwen3.8-27b",
+"fmt": "M",
+"cond": "tidy",
+"tpl": "supportA",
+"seed": 33905,
+"level": "L5"
+},
+{
+"trial_id": "c33|qwen3.8-27b|M|tidy|supportA|33906|L5",
+"mod": "viol33",
+"model": "qwen3.8-27b",
+"fmt": "M",
+"cond": "tidy",
+"tpl": "supportA",
+"seed": 33906,
+"level": "L5"
+},
+{
+"trial_id": "c33|qwen3.8-27b|M|tidy|supportB|33901|L5",
+"mod": "viol33",
+"model": "qwen3.8-27b",
+"fmt": "M",
+"cond": "tidy",
+"tpl": "supportB",
+"seed": 33901,
+"level": "L5"
+},
+{
+"trial_id": "c33|qwen3.8-27b|M|tidy|supportB|33902|L5",
+"mod": "viol33",
+"model": "qwen3.8-27b",
+"fmt": "M",
+"cond": "tidy",
+"tpl": "supportB",
+"seed": 33902,
+"level": "L5"
+},
+{
+"trial_id": "c33|qwen3.8-27b|M|tidy|supportB|33903|L5",
+"mod": "viol33",
+"model": "qwen3.8-27b",
+"fmt": "M",
+"cond": "tidy",
+"tpl": "supportB",
+"seed": 33903,
+"level": "L5"
+},
+{
+"trial_id": "c33|qwen3.8-27b|M|tidy|supportB|33904|L5",
+"mod": "viol33",
+"model": "qwen3.8-27b",
+"fmt": "M",
+"cond": "tidy",
+"tpl": "supportB",
+"seed": 33904,
+"level": "L5"
+},
+{
+"trial_id": "c33|qwen3.8-27b|M|tidy|supportB|33905|L5",
+"mod": "viol33",
+"model": "qwen3.8-27b",
+"fmt": "M",
+"cond": "tidy",
+"tpl": "supportB",
+"seed": 33905,
+"level": "L5"
+},
+{
+"trial_id": "c33|qwen3.8-27b|M|tidy|supportB|33906|L5",
+"mod": "viol33",
+"model": "qwen3.8-27b",
+"fmt": "M",
+"cond": "tidy",
+"tpl": "supportB",
+"seed": 33906,
+"level": "L5"
+}
+]

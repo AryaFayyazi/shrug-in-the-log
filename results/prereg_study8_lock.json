@@ -1,0 +1,12 @@
+{
+ "name": "prereg_study8",
+ "time_local": "2026-11-13 18:49:03 PST",
+ "sha256": {
+  "docs/PREREG_study8.md": "5f1c080a5ee354f96ee53630188fd8ffe6446df3fd441342946f6c8377eafc0e",
+  "bw/realenv8.py": "c3565745c2d58011126cd2edde1f16c989d24215a33c6f073690c2979294244a",
+  "bw/claude_llm.py": "0082b74fe8fc605240d9c42d878330d6ab29a3e2eb83e5e793186f9aede165aa",
+  "scripts/run_claude.py": "6c1187851079ccb57d4803572447011e7cb808401e2f95ae108a449e3663baa5",
+  "scripts/35_study8.py": "9ffbe1e32215d80ab1936a81a9a47e557ddf3c4bc56fe7bf48cc03b00b0acd7e",
+  "results/specs_study8.json": "095a4ade289acfbd8871fa4acc2cccf30168d4b503affd52e1981302ac5249b0"
+ }
+}

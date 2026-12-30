@@ -1,0 +1,13 @@
+{
+ "name": "prereg_study2",
+ "time_local": "2026-11-13 18:01:19 PST",
+ "sha256": {
+  "docs/PREREG_study2.md": "ed884783a69b340339b0d9c61ea5a67d4e8f39da2f4d5e3cbb9b507577be9ef1",
+  "bw/agentic.py": "e29ccf7f06fbe1bdb9ca980c8bf09e3ccabff8b634bae0dd8723c98502738429",
+  "bw/scen.py": "66dc24bb511b9f01f0d6360cbd6d319e3a62fa29ccb3c398e11d30b51d41d9ff",
+  "bw/llm.py": "8a01e641426cf6c124de5c29157e57f986ba37e0203c24430cc4a21f7d33ca51",
+  "scripts/run.py": "c20dd726ed92b20410b1fbabaa56d6a35eac0fbb787489ee42dcca69704ec52a",
+  "scripts/31_study2.py": "e985a762721f5b5de88014ce03126f5d123576773e46e728baaf90570865c451",
+  "results/specs_study2.json": "cea6b7fc38f524bf75d612a3567b4a85f5139684ec4263b1a00b4ff4d883223a"
+ }
+}
